@@ -1,158 +1,210 @@
 {
     "AI_Tech": [
         {
-            "title": "日 NTT, 로봇 행동 전에 미래 예측하는 피지컬 AI 기술 개발",
+            "title": "삼성전자, 핵심 AI 연구인력 로봇 사업에 투입…휴머노이드 '두뇌' 개발 본격화",
             "points": [
-                "일본의 거대 통신 및 기술 기업 NTT가 로봇 AI 분야에서 혁신적인 기술을 개발했습니다. 이는 주요 글로벌 기업의 획기적인 기술 발표에 해당합니다.",
-                "로봇이 행동하기 전에 미래를 예측하는 '피지컬 AI' 기술은 단순한 반응을 넘어선 지능형 로봇 개발의 핵심 돌파구입니다. 이는 로봇이 더 안전하고 효율적으로 복잡한 환경에서 작동할 수 있게 하여, 자율 로봇의 실용화에 크게 기여할 것입니다."
+                "글로벌 빅테크 기업인 삼성전자가 미래 핵심 사업으로 로봇, 특히 인간형 로봇(휴머노이드) 개발에 집중하는 전략적 움직임입니다. 이는 AI가 단순 소프트웨어를 넘어 물리적 세계와 상호작용하는 '체화된 AI(Embodied AI)' 시대로 진입하고 있음을 보여줍니다.",
+                "AI 연구 인력을 로봇 사업에 대거 투입하는 것은, 로봇의 움직임과 판단을 제어하는 '두뇌' 역할을 하는 고성능 AI 개발에 박차를 가하겠다는 의미입니다. 이는 로봇이 더욱 지능적이고 자율적으로 인간의 삶에 통합될 수 있는 기술적 돌파구를 마련할 잠재력을 가집니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoVUZCT19aU3Qydk83NU5mMC0xd3BNdTZ3NnItVlJBY1hTTWN3QzNnTVgteWhlV2VKR2RYQ0k1X2xBTjFkeUt4UldnRnlaS2RkMVc3OWxwaEJsMXYtNlU2TUlnQlBZZ1c0MzRMRw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EV2xWR1FHSUpKakhXMlpuUmNncjFpWnlwbTlRaHBnZEQxdW9tR0JkbndLZmNQeEgyZWptYjB1UVRGMjhKaW84MjJQS1k3WXVYdkJfTURodFpIREY3UEphbTZ0U0xkTjJHNWFlQWtZQzNiWDRHZEZN?oc=5",
             "category": "AI_Tech",
-            "published": "2026-11-30T02:16:07.103818"
+            "published": "2026-12-01T09:37:13.173235"
         },
         {
-            "title": "KAIST, SSD에서 AI 연산 처리하는 기술 개발…개인정보 보호·속도 두 마리 토끼 잡는다 (연구)",
+            "title": "한화시스템, 국방 특화 초거대 AI(LLM) 사업 수주…차세대 국군 지휘통제체계(KCCS)에 탑재",
             "points": [
-                "국내 최고 연구기관인 KAIST의 연구 성과로, AI 연산 처리 방식의 근본적인 변화를 가져올 수 있는 중요한 기술 개발입니다. 이는 유명 대학 연구소의 획기적인 발표 기준에 부합합니다.",
-                "SSD(솔리드 스테이트 드라이브) 내에서 직접 AI 연산을 처리하는 기술은 데이터를 외부로 전송하지 않고 연산이 가능해 개인정보 보호를 강화하고, 처리 속도를 획기적으로 높일 수 있습니다. 이는 엣지 AI(기기 자체에서 AI 처리)와 데이터 보안 분야에 혁신적인 발전을 가져올 잠재력을 가집니다."
+                "국내 주요 방산 기업인 한화시스템이 국방 분야에 특화된 초거대 AI, 즉 LLM(Large Language Model)을 개발하여 차세대 국군 지휘통제체계에 적용하는 사업을 수주했습니다. 이는 LLM 기술이 일반적인 대화나 정보 검색을 넘어, 고도의 전문성과 보안이 요구되는 국방 분야에서도 핵심적인 역할을 할 수 있음을 보여주는 중요한 사례입니다.",
+                "군 지휘통제체계에 AI가 탑재되면, 방대한 전장 데이터를 실시간으로 분석하고, 복잡한 상황 판단을 지원하며, 의사결정 속도와 정확성을 획기적으로 향상시킬 수 있습니다. 이는 마치 군사 전문가가 수많은 정보를 빠르게 학습하고 분석하여 최적의 전략을 제시하는 '디지털 참모'를 얻는 것과 같습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QWkcwWjJ2T0RWUUVQQ0t0cnN6MUJFbXBfY0xsTGprWVpJOFJXWWo4b1NHYkdjTW15UVpYRnNVNzNDYW9XNzNod0VzZGpJT3FScmtYTVJvYnlPT01zajVUal94T0szd3h3MTZqUg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WVVZBUm5vU3JnMDFZSDI3TzN3YW52MDVuSTZ0NTBxLXdlSk95QkZsTTNsWThaVWpVVHlPMlM5Qmt2OE9tVjMyUVBPSF9KUQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-11-30T02:16:07.103826"
+            "published": "2026-12-01T09:37:13.173243"
         },
         {
-            "title": "루닛, AI 솔루션 RSNA서 '추천연구' 선정…\"암 검출률 99%\"",
+            "title": "아주대의대, 대만·하버드의대와 AI 기반 정밀의료 국제 공동연구 추진",
             "points": [
-                "국내 의료 AI 분야의 선두 기업인 루닛이 세계 최대 영상의학 학술대회인 RSNA에서 '추천 연구'로 선정되며 기술력을 인정받았습니다. 이는 국내 AI 빅테크 기업의 중요한 성과이자 글로벌 의료 AI 트렌드를 이끄는 소식입니다.",
-                "99%에 달하는 암 검출률을 보이는 AI 솔루션은 의료 진단의 정확도를 혁신적으로 높여 환자의 생명을 구하고 의료 효율성을 개선하는 데 직접적인 기여를 합니다. 이는 AI가 실제 인류 문제 해결에 기여하는 가장 강력한 사례 중 하나입니다."
+                "아주대학교 의과대학이 세계적인 명문 하버드 의과대학 등과 함께 AI 기반 정밀의료 분야에서 국제 공동연구를 시작합니다. 이는 AI가 질병 진단, 치료법 개발, 개인 맞춤형 의료 등 의료 전반에 혁신을 가져올 핵심 기술로 인정받고 있으며, 세계 유수 연구기관들이 이 분야의 발전을 위해 협력하고 있음을 보여줍니다.",
+                "정밀의료는 환자 개개인의 유전체 정보, 생활 습관, 의료 기록 등을 AI가 분석하여 가장 효과적인 치료법을 찾아내는 미래 의료의 핵심입니다. 이번 공동연구는 AI를 활용해 환자 데이터를 더욱 정교하게 분석하고, 개인에게 최적화된 의료 서비스를 제공하는 기술적 토대를 마련하는 데 기여할 것입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKa2M0N3ZBTGo0RzRUZzZ2MDJhRkd4YnNzTGtaR0dwSEJuYnc4M3cxNVhTNG9JYXd3dXFpdXYybzJ5TVNXc182WmxsdGFCZ01NV1M2eUxpcGtLejVhMU55alZtQldndkVWTmpSblNid9IBb0FVX3lxTFBKa2M0N3ZBTGo0RzRUZzZ2MDJhRkd4YnNzTGtaR0dwSEJuYnc4M3cxNVhTNG9JYXd3dXFpdXYybzJ5TVNXc182WmxsdGFCZ01NV1M2eUxpcGtLejVhMU55alZtQldndkVWTmpSblNidw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5fVWtGbU80LXpULXFZRWdMRXY0U0NTaWtqaG5aX2ZPS2tUYjZkRUxNcU9CRmpPNkNjLW5oblUwNjJ5SzRZ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-11-30T02:16:07.103827"
+            "published": "2026-12-01T09:37:13.173245"
         },
         {
-            "title": "현대차, 전북대병원과 새만금 임직원 의료지원·피지컬 AI 연구 협력",
+            "title": "농협은행, 기업뱅킹에 생성형 ‘AI 에이전트’ 은행권 최초 도입",
             "points": [
-                "글로벌 대기업인 현대차가 전북대병원과 협력하여 '피지컬 AI 연구'를 진행하는 것은 단순한 의료 지원을 넘어 AI 기술 개발에 대한 전략적 투자를 의미합니다. 이는 주요 글로벌 기업의 AI 기술 개발 참여를 보여주는 중요한 사례입니다.",
-                "'피지컬 AI'는 로봇이나 자율주행차와 같이 물리적 세계와 상호작용하는 AI를 의미하며, 현대차의 핵심 사업 분야와 직결됩니다. 이번 협력은 미래 모빌리티 및 로봇 기술 발전에 중요한 기반이 될 획기적인 연구의 시작을 알리며, AI가 실제 산업에 적용되는 방식을 혁신할 잠재력을 가집니다."
+                "농협은행이 국내 은행권 최초로 기업 뱅킹 서비스에 생성형 AI 에이전트를 도입했습니다. 이는 최신 AI 기술인 생성형 AI가 단순한 챗봇을 넘어, 복잡한 기업 금융 업무를 지원하고 고객 경험을 혁신하는 실제 비즈니스 환경에 적용되고 있음을 보여주는 중요한 사례입니다.",
+                "AI 에이전트는 기업 고객의 문의에 실시간으로 응답하고, 필요한 정보를 제공하며, 복잡한 금융 절차를 안내하는 등 마치 전문 금융 상담사처럼 작동합니다. 이는 기업 고객의 업무 효율성을 높이고, 은행은 인력 부담을 줄이면서도 고품질 서비스를 제공할 수 있게 하는 '디지털 비서' 역할을 수행합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NZFBqS0JNVFhaQXYwMEQtckctQTJ4aFVwTFFyVGVabjF6T1BjNXJiZ3JfNm03YlhLd3VWdkc0TG5TVGhBNXRpZWdTRWN3b1VpaTRzenJNYTJKLXd6azJqcjJQbkM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMGNiNU96X1JhSUtRUTc3TDdES2lLUF9JZW8yRGRid1podkh3SW50aUdBWlRtMVc0ZklhSGtSeExQOEZiMVRRQV9XcmxVbThSTDgxVVVtTFJySkVocjVzcEo4c2syWWU1S3Z3?oc=5",
             "category": "AI_Tech",
-            "published": "2026-11-30T02:16:07.103827"
+            "published": "2026-12-01T09:37:13.173245"
         },
         {
-            "title": "삼성전자, CTO 직속 헬스AI그룹 신설…로봇·AI 선행연구도 재편",
+            "title": "의료데이터가 AI 만나 암 연구 바꾼다…3개 기관 '맞손'",
             "points": [
-                "글로벌 기술 대기업 삼성전자가 CTO 직속으로 '헬스AI그룹'을 신설하고 로봇 및 AI 선행 연구 조직을 재편한 것은, AI 분야에 대한 막대한 전략적 투자와 미래 기술 주도 의지를 보여주는 매우 중요한 발표입니다. 이는 글로벌 AI 테크 트렌드를 이끄는 메이저 기업의 핵심 전략 변화입니다.",
-                "헬스케어와 로봇 분야는 AI 기술의 가장 큰 파급력을 가질 것으로 예상되는 영역입니다. 삼성전자가 이 분야의 선행 연구를 강화하는 것은 차세대 AI 기술 혁신을 이끌고, 스마트 기기 및 서비스의 미래를 재정의할 잠재력을 가지며, 이는 전 세계 기술 시장에 큰 영향을 미칠 것입니다."
+                "세 기관이 협력하여 의료 데이터를 AI와 결합해 암 연구에 혁신을 가져오려는 시도입니다. 암은 전 세계적으로 가장 심각한 질병 중 하나이며, AI는 방대한 의료 데이터를 분석하여 암의 조기 진단, 맞춤형 치료법 개발, 신약 발굴 등에서 획기적인 발전을 이끌 잠재력을 가지고 있습니다.",
+                "이 뉴스는 AI가 단순히 정보를 처리하는 도구를 넘어, 복잡한 과학 연구 분야에서 인간의 한계를 뛰어넘는 통찰력을 제공하며, 인류의 난제를 해결하는 데 기여하는 '지능형 연구 동반자'로서의 가치를 보여줍니다. 이는 글로벌 AI 기술 트렌드 중 하나인 'AI for Science'의 중요한 한 축입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kanpKVklWQklNOU1TS1F5Q3pWMVJKUGxabThqcG1neDVnazBUaXZJVjNmb2Z5WmVwdUNESldEeEdoeTdOQzBjc3ZqMVBWZjBibFY4UC1QNVREZw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xVmY0dVBldW52MGZfU25kRFV2OV9ZN1p6d1lwYUI3LXA1aERLZjhxZDRpTVBMYkI0SUNCVDNBNzFhYldGS3FjNUlUVk1IZ1dtNlVURXlGZFo2bVh3VkNhOTNWNlZ3MG4tWnNSYUpTbw?oc=5",
             "category": "AI_Tech",
-            "published": "2026-11-30T02:16:07.103828"
+            "published": "2026-12-01T09:37:13.173246"
+        }
+    ],
+    "IT_Biz": [
+        {
+            "title": "\"SK하이닉스는 강화학습 시대의 엔비디아\"...월가의 이단아가 찍은 이유는 - 조선일보",
+            "points": [
+                "월가 전문가가 SK하이닉스를 AI 시대의 핵심 기업인 엔비디아에 비유하며, 반도체 산업 내 SK하이닉스의 전략적 중요성과 성장 잠재력을 강조하는 분석 기사입니다.",
+                "강화학습 및 AI 기술 발전과 함께 고성능 메모리 반도체의 수요가 급증하는 시장 변화 속에서 SK하이닉스의 기술 리더십과 투자 가치가 재평가되고 있음을 시사합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjRYMFE2VGtaN1BnQnNGQzFDRGZJN2FvNTZJN3lkLWhaTlh4dmVQY2t6M2VqU0lUZGZzMTdGaFJudUt3ZGU3VVhualpYUlZaTkpmN21ROUtjNXJ4WUNtNVdUMkNpc0k1R3U3ZDE5a0hMX3pDOTNpTkhpdVp4ZmxjUXJ4Yw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-01T09:37:39.018497"
+        },
+        {
+            "title": "AWS, AI가 문서·자료 쓰는 ‘퀵 독스’로 MS·구글에 도전장 - 조선일보",
+            "points": [
+                "클라우드 시장의 선두 주자인 AWS가 AI 기반 문서 작성 서비스 '퀵 독스'를 출시하며, 마이크로소프트와 구글 등 경쟁사와의 AI 서비스 경쟁을 본격화하는 소식입니다.",
+                "기업 생산성 도구 시장에서 AI 기술을 활용한 새로운 서비스 경쟁이 심화되고 있으며, 이는 AI 기반 협업 및 문서 작성 솔루션의 발전과 시장 확대를 가속화할 것입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjZHaEdUQ1hTZVh5VXFhLWpXVTNNWnNLSlg2YjlsNk1raFhlMVprUGwwWXU5UVJCQzIzSGxIVl9STXVVSGR6NDlxZklPX1VBWmJhYjc3UDJpbW84MjFUZnFFeDZxdktwTFZGUDVvOEM4dHNoYzZRd0xyYmR2RnQ3azhHOA?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-01T09:37:39.018504"
+        },
+        {
+            "title": "삼성전자도 참전…식어가던 로봇주, 캐즘의 강 건너나 [2027년 대전망] - 한국경제",
+            "points": [
+                "글로벌 IT 공룡인 삼성전자가 로봇 시장에 본격적으로 뛰어들면서, 한때 침체되었던 로봇 산업에 새로운 활력을 불어넣고 시장의 성장 가능성을 높이는 중요한 투자 소식입니다.",
+                "삼성전자의 대규모 투자를 통해 로봇 기술 개발 및 상용화가 가속화될 것으로 예상되며, 이는 미래 산업의 핵심 동력인 로봇 기술의 대중화와 산업 생태계 확장에 큰 영향을 미칠 것입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfeW44dC1kNjE0eEhyOUVwUF8wUGFtb2dYam91UzcxUEIxX0hFdEoxTHE3TU80SWhwYzhfZ0RTTUpXM2tBU0JEQWlaSWpMcXYyeEg5dENKM2l3Zw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-01T09:37:39.018505"
+        },
+        {
+            "title": "삼성SDI, ‘소듐 배터리’ 수명 18배로…초박막 코팅 효과 확인 - 이데일리",
+            "points": [
+                "삼성SDI가 차세대 배터리로 주목받는 소듐 배터리의 수명을 획기적으로 늘리는 초박막 코팅 기술을 개발하여, 배터리 기술 혁신을 선도하고 있음을 보여주는 중요한 연구 성과입니다.",
+                "이 기술은 전기차, 에너지 저장 시스템(ESS) 등 다양한 분야에서 배터리 성능과 안정성을 크게 향상시켜, 차세대 배터리 시장의 판도를 바꿀 잠재력을 가지며 관련 산업 발전에 기여할 것입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnlqNERuUnJrMl83Y2tWNm43WWJ6RXhRODJjUlFOaTRYNFpYZjEyYVM3Uk41ekFoTm1aWUNXYko0NFgweHFOQXhaOFczamtOWlJpbVp0YU5YajQ2YlJFR0NwWVIxbnppbVE5c0tQOWpISnJDdC1sOGswdjJhXzV1RA?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-01T09:37:39.018506"
+        },
+        {
+            "title": "협력사 위해 9천억 쏘는 SK하이닉스…분석 센터 이어 테스트베드도 구축 - 지디넷코리아",
+            "points": [
+                "SK하이닉스가 반도체 생태계 강화를 위해 협력사에 9천억 원 규모의 대규모 투자를 단행하고, 분석 센터 및 테스트베드를 구축하는 상생 협력 및 산업 인프라 강화 소식입니다.",
+                "이는 국내 반도체 산업의 경쟁력을 높이고 공급망 안정성을 확보하는 데 기여하며, 협력사와의 동반 성장을 통해 전체 반도체 생태계의 기술 발전과 혁신을 촉진할 것입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZUJuRTNGbGx0anpPNU5ORzJMVk1BVnc1X0g5WEl6WXNIR1puT0NmbmUxRG40NTh6dC1oeFotOGpLTjk0VzRsa3pfNW1HS3NGNDN4TVd3?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-01T09:37:39.018506"
         }
     ],
     "Economy": [
         {
-            "title": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 - MBC 뉴스",
+            "title": "엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제",
             "points": [
-                "국내 경제의 핵심 지표인 산업생산, 소비, 투자가 동반 하락하여 경기 침체 우려를 심화시키는 중대한 소식입니다.",
-                "이는 기업 활동 위축, 고용 불안정, 가계 소비 여력 감소 등 광범위한 경제적 파급 효과를 가져올 수 있습니다."
+                "미국이 중국에 대한 반도체 수출 규제를 강화하며 AI 연산 능력까지 통제하려는 움직임은 글로벌 반도체 산업의 공급망과 기술 경쟁 구도에 막대한 영향을 미칠 주요 정책 변화입니다.",
+                "이는 엔비디아와 같은 주요 반도체 기업의 전략은 물론, AI 기술 개발 및 확산 속도에도 직접적인 영향을 주어 전 세계 IT 및 경제 판도를 바꿀 수 있는 핵심 사안입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TzhKVWVUTnBRRWVlbHV0bzlEbXJXRVpnOVNUcEZja1I0aUluTXo1MTA2bURlQWdNZ0JKVnhNSVVUM2NXSkhKY3k3cUlpVE5LMGpyUWctckZ5SEg1Ti1aSm14cDZKWVNyRzVLWklvQ3c?oc=5",
             "category": "Economy",
-            "published": "2026-11-30T02:16:52.927277"
+            "published": "2026-12-01T09:38:06.945972"
         },
         {
-            "title": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보) - 연합인포맥스",
+            "title": "산업부, 美 301조 과잉생산 관세 대응 민관합동 TF 회의 개최",
             "points": [
-                "글로벌 원유 공급량과 가격에 직접적인 영향을 미치는 OPEC+의 생산 정책 결정이 연기되면서 국제 유가 및 에너지 시장의 불확실성이 증폭되고 있습니다.",
-                "이는 전 세계 인플레이션 압력, 각국 경제 성장률, 지정학적 안정성 등에 광범위한 영향을 미칠 수 있는 중요한 경제적 변동 요인입니다."
+                "미국의 301조 과잉생산 관세 부과 움직임은 한국의 주요 수출 산업에 직접적인 영향을 미칠 수 있는 국제 통상 현안으로, 정부의 대응 방안 마련은 국내 경제에 중요한 파급력을 가집니다.",
+                "민관합동 TF 회의는 통상 마찰에 대한 정부와 기업의 공동 대응 전략을 모색하는 자리로, 국내 산업 보호 및 수출 경쟁력 유지에 필수적인 정책적 노력을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xenJPQ0xMeUh6X2xJTFdCRXpscDJHcFR2ci1lNDE2bDhLWHRVQXJQS3ZVNV96dm1SaVJzX1puLTdQc2wzSEhTcEgxRUxjSlk1c3VMelV6bENad01IVGk1NUpsWGY0ZGd5LWRDeVJJNmg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05RFpqYzFoZkx2ck1JUnczVGh3c3pwc2d5WENXMWlSeS00cVRicHJyRFlPMVBnNTZaTEcxNHpWYzhsdU1EXzdfeTkwZ2lGU2tGRk0xa0lHdWVUcngyeXJMbG9qbGVhNENfTGExMDFn?oc=5",
             "category": "Economy",
-            "published": "2026-11-30T02:16:52.927285"
+            "published": "2026-12-01T09:38:06.945979"
         },
         {
-            "title": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토” - 한겨레",
+            "title": "11월 수출 1216억달러로 또 역대 최대…올해 누적 1조 518억달러",
             "points": [
-                "정부가 주택 시장의 급격한 하락에 대비하여 공공 매입을 검토한다는 소식은 부동산 시장 안정화 및 가계 부채 문제 해결을 위한 중요한 정책적 개입 가능성을 시사합니다.",
-                "이는 주택 가격 변동성, 건설 경기, 금융 시스템 안정성 등 국내 경제 전반에 막대한 영향을 미칠 수 있는 핵심 정책 변화입니다."
+                "역대 최대 수출액 기록은 한국 경제의 핵심 동력인 수출이 견조한 성장세를 이어가고 있음을 보여주는 중요한 거시경제 지표입니다.",
+                "이는 글로벌 경기 둔화 우려 속에서도 한국 제품의 경쟁력을 입증하며, 국내 기업들의 실적 및 고용 시장에 긍정적인 영향을 미칠 수 있는 핵심 경제 뉴스입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjZaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53cFJCWnQzeS1MWWdPQ3dZQmpVaU13YzlobkdqTWV1bktqNWFEaFhNZnZDTHhtRzNYSWVrQ25NX3o1Z2lIZjU1S0tPeEU0U0dOTVFiN0FKeF96c3pHNlE2WDdrUzBYdw?oc=5",
             "category": "Economy",
-            "published": "2026-11-30T02:16:52.927286"
+            "published": "2026-12-01T09:38:06.945980"
         },
         {
-            "title": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 - 연합인포맥스",
+            "title": "금값, 11월 낙폭 10년 만에 최대…美 금리인상 앞두고 약세",
             "points": [
-                "증권시장 안정 펀드(증안펀드)의 가동 가능성 논의는 국내 금융 시장의 불안정성에 대한 정부의 대응 의지를 보여주는 중요한 신호입니다.",
-                "이는 증권주와 은행주 등 금융권 전반의 주가 흐름에 직접적인 영향을 미치며, 시장의 유동성 공급 및 투자 심리 회복에 기여할 수 있는 정책적 변화입니다."
+                "금값의 급격한 변동은 글로벌 인플레이션, 통화 정책, 안전자산 선호 심리 등 복합적인 경제 요인에 의해 발생하며, 전 세계 투자 시장에 큰 영향을 미칩니다.",
+                "특히 미국 금리 인상 기조와 맞물린 금값 약세는 달러 강세 및 다른 자산 시장의 흐름을 예측하는 중요한 신호로 작용하며, 투자자들의 포트폴리오 전략에 변화를 가져올 수 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajNubEtVTUx0OExlbzJfX1BkQ2c1SW5TN2x2dDI5LTViNVhaM2tsLUJRR0RMVTF1VWRFYkswWS1QWmxSS0F4eFR5MmVCTE9vZjlNRFpYTllQNmIzMmYyeFJJaklON0J1cEw4elFoLUVXT2g0dmF2NVcyNmp4a3Y3VA?oc=5",
             "category": "Economy",
-            "published": "2026-11-30T02:16:52.927286"
+            "published": "2026-12-01T09:38:06.945981"
         },
         {
-            "title": "'신성장 동력인데'…美USTR 로보틱스 지목에 삼성·LG전자 '긴장' - 연합인포맥스",
+            "title": "김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박",
             "points": [
-                "미국 무역대표부(USTR)가 로보틱스 분야를 주시하면서 한국의 주요 기업인 삼성과 LG전자에 잠재적인 무역 장벽 또는 규제 강화 가능성에 대한 긴장감을 조성하고 있습니다.",
-                "이는 미래 핵심 산업인 로보틱스 분야의 글로벌 경쟁 구도와 한국 기업들의 해외 시장 전략에 큰 영향을 미칠 수 있는 국제 무역 정책 변화의 전조입니다."
+                "반도체 산업의 초과세수 활용 방안에 대한 논의는 국가 재정 운용과 특정 산업의 경제적 기여도, 그리고 그 이익의 사회적 분배에 대한 중요한 정책적 논쟁입니다.",
+                "이는 K-보너스 등 구체적인 정책 제안과 맞물려 국민 경제 전반에 미칠 영향과 재정 건전성, 그리고 산업 육성 방향에 대한 사회적 합의를 형성하는 데 중요한 역할을 합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSKhoTEJqSXhrUDZkcUhLdHJCbW1UZFNmcjg1ZFE3M0gzaENobFdCTVJFNTNHZWgxVHIzZnNvSjhJYnR4ZF9jQXJlemxjeUtmUUxlblNDN3FzcEFaZ21adENWMzRxTjBDRjRPMU02NVA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxT004c3BISjZXNWVMTkhBa3ZKVGR4Ym5HLTQ4MHhqcU9Rdk0zdUlqVDJJMTNQOFNUbk1IanhnTF8xbTIwbHdic3ZjbW45OU1GLUMtaE5UZ19yei1MUU03WDBDeXUxSHNiZ1VOLXh6bUhkR1pN?oc=5",
             "category": "Economy",
-            "published": "2026-11-30T02:16:52.927287"
+            "published": "2026-12-01T09:38:06.945982"
         }
     ],
     "World": [
         {
-            "title": "[속보] 中 \"김정은, 시진핑 초청으로 중국 국빈 방문 예정\" - MBC 뉴스",
+            "title": "[속보] 시진핑, 베이징 인민대회당서 김정은 국빈 방중 환영식 개최 - MBC 뉴스",
             "points": [
-                "북한 최고 지도자의 중국 국빈 방문은 동북아시아 정세 및 국제 외교 관계에 중대한 영향을 미치는 외교적 이벤트입니다.",
-                "북중 관계 강화는 미국, 한국, 일본 등 주변국과의 역학 관계에 변화를 가져올 수 있으며, 한반도 비핵화 논의에도 영향을 미칠 수 있습니다."
+                "북한과 중국 간의 최고위급 회담으로, 동북아시아 정세 및 국제 안보에 중대한 영향을 미칠 수 있는 외교적 이벤트입니다.",
+                "두 국가 간의 관계 강화는 한반도 비핵화 협상, 지역 안보 질서, 그리고 국제 사회의 대북 제재 기조에 변화를 가져올 수 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9icG5RSVlmU0FYeG1uX1BDTXFrbzQ1Tl95amZ3XzNEbUFrdGJUTWJkNkFLcTFXVmZBaXNicEVySzZPSFF0enNSWU5XV05Mdjh3dmM4MmNkUjAyZVV6ZHVKcktNdXB2TlFZVXQ4a3JYLURqNEFt0gF0QVVfeXFMT21uVHBvUkllTzgzTEJBX2kydnFmSmFkc0FEWEdIWHVraGRQRzMxV3RMRUpwM0N1eERiTFZ1Tjh0THRsOWlFODVPTGVuZWZXZHgxUjNsNW03VGlPQzk3ODdPY1FPUjF0SUFVVmRsSTk2NFdzeks?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UbHJFV1F4ZjFJY1ZETEdEenYzcHpnckhkUHJLams3cXV5Y0dxeHo1T0JYZ2F0UTBic3RGSUtraWpnSnFKbDdJU1oyNUc4ZklMeUpRYlZUYkVSYy1LUnQ5bUZyZ180VnNrNkJiaHBmcDhad3dM0gF0QVVfeXFMUDhQQXQyc2w5cFYySmRyWUVXTnJEMTZWR0VkUW9JVVYzUjkzM3RWWThRQUhPSUEtV3BWQ0JpalUwWE1oTlNBY2NTYnV1bW85eHphMVFHYTFaV210YWtoN0RDYTJ1S1hydG9pZWE0OHNYNGhVSUU?oc=5",
             "category": "World",
-            "published": "2026-11-30T02:17:17.274875"
+            "published": "2026-12-01T09:38:33.929052"
         },
         {
-            "title": "젤렌스키, 푸틴 자존심 짓밟나…“완전히 파괴하라” 크림대교 저격 명령 [배틀라인] - 서울신문",
+            "title": "이란 안보 수장 “전쟁 재개하면 중동 내 미국 데이터센터 공격할 것” - 한겨레",
             "points": [
-                "러시아-우크라이나 전쟁의 주요 전략적 목표물인 크림대교에 대한 공격 명령은 전황의 중대 변화를 예고하며, 러시아의 보복을 유발할 수 있습니다.",
-                "이러한 군사적 행동은 전쟁의 확전 가능성을 높이고, 국제사회의 개입 및 에너지 시장 등 경제적 파급 효과를 가져올 수 있습니다."
+                "이란 고위 관계자의 직접적인 미국 시설 공격 위협은 중동 지역의 군사적 긴장을 최고조로 끌어올릴 수 있는 매우 심각한 발언입니다.",
+                "이는 단순한 군사적 충돌을 넘어 사이버 공격을 통한 핵심 인프라 마비를 시사하며, 글로벌 경제와 안보에 광범위한 영향을 미칠 수 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mM1VWeDZKenFRTHpSejRKRmlDa0VLNm42aDliR0t5N2doYWIxTVVCbzF1TkdGcEtrczUySlFyZ3o0bmpRVFhSSVpGdENtU3VFYmxVbTNKTzE2MmtTSUU2N2FjZEhFSFRIWkhoMTdsRThtcnZmb1pZ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0REcWRfSUNaUDVjVkVaS3VKUS0tUXgwYk1XeFcwMFl5cmpEMjBlV3Z0NVUzUGZUSmE2b1ZuWGwtS1Z5R3FHVWpkTE1rSXhvWjBJQlVRZDdKVU9ZTDNCYXR4aXBOUGVabFhiXzV1eHZtcEZjTDBMWXFTRW9HNzJoanl3?oc=5",
             "category": "World",
-            "published": "2026-11-30T02:17:17.274882"
+            "published": "2026-12-01T09:38:33.929059"
         },
         {
-            "title": "스페인 주거난·이민 문제에 우향우…8년 만에 정권교체 확실시(종합) - 연합뉴스",
+            "title": "“나토 회의 기다릴 시간 없다”…폴란드, 러 도발 시 ‘특수부대 즉각 투입’ 초강수 [밀리터리노트] - 서울신문",
             "points": [
-                "스페인의 정권 교체는 유럽연합(EU) 내 정치 지형에 변화를 가져올 수 있으며, 이민 정책 및 경제 정책 방향에 영향을 미칠 것입니다.",
-                "주거난과 이민 문제 등 사회적 이슈가 선거 결과에 결정적인 영향을 미쳤다는 점에서 유럽 전반의 사회 문제 해결 방식에 대한 논의를 촉발할 수 있습니다."
+                "폴란드의 강경한 대응 방침은 러시아와 나토(NATO) 간의 군사적 긴장이 심화되고 있음을 보여주며, 동유럽 안보 환경에 직접적인 영향을 미칩니다.",
+                "나토의 집단 방위 체제와 별개로 독자적인 군사 행동을 시사하는 것은 유럽 안보 정책의 변화 가능성과 지역 분쟁의 확산 위험을 높입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHS2VGTDVvR0o2UEpqdGVhR055dXNuOGRIOV9Gb3I0WG9QQlR0V1B4eTVHX2Qxbk5pUjBHWDk2OW14enpaNXg4NHRhdWZCaENlOTk4aU9wODZqbU3SAWBBVV95cUxQbGd2Znhncmp2cU5ZR3JCdW52aWlqc2sxcHJ6OFZZTVZHWFVrV09WX2xKZlBZNlo0MWFlQk9ITVVXbUF2QnZRbF92YTBnanNwUGNlS2h1Wm9kX0o5Ni1STzQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2tvNnd6bFB5MlBZT0xxYVRvUDl0N1lzQWMzMjVEVVQ2azJTOThwWE5TcUxma2dzOTlwcXZHaEhLUEExVDVmVDg4QUdtblJ6VmhSOFFnNHpEM01Odzl0ZTdOSUlCbElHdWtORGxSVW1fS09aOHB4QzR0d2RmZXcxaA?oc=5",
             "category": "World",
-            "published": "2026-11-30T02:17:17.274883"
+            "published": "2026-12-01T09:38:33.929060"
         },
         {
-            "title": "예멘 후티 반군 \"사우디 제2도시 제다 항구·가스시설 타격\" - 뉴스핌",
+            "title": "중국서 사업하다 보복당할 수도…美 정부의 심상찮은 경고 - 한국경제",
             "points": [
-                "예멘 후티 반군의 사우디 주요 시설 공격은 중동 지역의 지정학적 불안정성을 심화시키고, 국제 에너지 시장에 직접적인 영향을 미칠 수 있습니다.",
-                "사우디아라비아와 이란의 관계, 그리고 미국 등 서방 국가들의 중동 정책에도 영향을 미치는 중요한 안보 이슈입니다."
+                "미국 정부의 경고는 미중 간의 경제 및 기술 패권 경쟁이 심화되고 있음을 나타내며, 글로벌 기업들의 대중국 투자 및 사업 전략에 큰 변화를 요구합니다.",
+                "이는 글로벌 공급망 재편을 가속화하고, 기업들의 지정학적 리스크 관리를 더욱 중요하게 만들며, 세계 경제에 장기적인 영향을 미칠 수 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhOHpNWGY3eVozeTZRSXBYT3JRelVNWW1ndzV1LV9JSDQ5dU5VaGxPcnZpdXJ4NGlPNUhpVUxtMHF6VTZlZHdONDE1d0NuSWxCLUhqUURsdE8yVzZu?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYWRDeTdQU0RrSkJCZGd3eUxfQmwzS2hOa2F3TVhlWlktZVVqZjAxZnplTmgzdUk1dktzT3drRVdPMzdtRzktM0VmWi1qTmxmRmtTRWhrcHNjZw?oc=5",
             "category": "World",
-            "published": "2026-11-30T02:17:17.274883"
+            "published": "2026-12-01T09:38:33.929061"
         },
         {
-            "title": "스위스 무기수출 규제완화 국민투표 가결 - VOA 한국어 홈페이지",
+            "title": "‘유럽 진보의 기수’ 스페인 산체스 퇴장…거세지는 유럽 우경화 - 한겨레",
             "points": [
-                "스위스의 무기 수출 규제 완화는 전통적인 중립국 지위에 변화를 가져올 수 있으며, 국제 무기 시장 및 유럽 안보 환경에 영향을 미칠 수 있습니다.",
-                "이 결정은 우크라이나 전쟁 등 국제 분쟁 상황에서 스위스의 역할에 대한 새로운 논의를 촉발하고, 방위 산업의 경제적 측면에도 영향을 줄 것입니다."
+                "스페인 정치 지형의 변화는 유럽 전반에 걸쳐 나타나는 우경화 흐름을 상징하며, 이는 유럽연합(EU)의 정책 방향과 회원국 간의 협력 구도에 영향을 미칩니다.",
+                "주요 유럽 국가들의 정치적 변화는 이민 정책, 경제 정책, 그리고 국제 외교 등 다양한 분야에서 유럽의 미래를 결정짓는 중요한 요소로 작용할 것입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JdjhPWWtOdEZ4eUtSQU9zV2szTENpUllVN1dMbmROcDdja0hNQUtyQ1ItUDlnMHkyU2NFa0U4NmFkbkQ4YjhlWWQyTHlazoz10gFTQVVfeXFMTmdiUWNhRWx1UGVGbkVCT0o4UGZSU2hHbEJhU2xMMXVMcjFPejRFcy0yQnpmVnQ1WUtHajFaQWdUaWpXbHdESkdrME1ZZ2loMUJSMVk?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbDNPWTJiMlZpM0p5R2tRMmtBNWtjSk9Gd0RZbHRqQ2dUZi1JUU5PRFpoOWdpQ1o4ZTZ4VjMwaVI3dDhlUmFFTTc2SENFY0h3c292MFRfQ1ZGcGJuelN2YkJnTkRsVkE0cnRlcXpEUy1rcE5nYU5sZmZpTFg0SmhFUVh3?oc=5",
             "category": "World",
-            "published": "2026-11-30T02:17:17.274884"
+            "published": "2026-12-01T09:38:33.929061"
         }
     ]
 }
