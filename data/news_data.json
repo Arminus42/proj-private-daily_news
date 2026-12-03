@@ -1,158 +1,158 @@
 {
     "AI_Tech": [
         {
-            "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+            "title": "미 정부, 오픈AI·앤트로픽 연구 결과에 암호화 기술 관련 경고",
             "points": [
-                "데이터를 암호화된 상태 그대로 연산하는 '완전동형암호' 기술을 대형언어모델(LLM)에 적용한 혁신적인 사례입니다.",
-                "사용자의 프롬프트나 기업 기밀이 AI 개발사 서버에서도 노출되지 않아, 보안과 프라이버시 문제를 원천적으로 해결하는 기술적 돌파구입니다."
+                "오픈AI와 앤트로픽 같은 글로벌 탑티어 AI 기업의 연구 성과에 대해 미 정부가 직접 개입하여 보안 경고를 날린 중대한 안보/기술 이슈입니다.",
+                "AI 모델의 고도화가 암호화 체계에 미칠 잠재적 위험을 경고한 것으로, 향후 AI 규제 및 보안 표준에 큰 파장을 일으킬 사안입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wVEhUQjl3RkJ2VWVMVnhnNC1PeGloUlZSLTFya2VlVnljZkRpNHRTd0VfSjhiNXdRYUpTeEdKMExNcVlqU3dlbURkVk9fMjBhRVRiUjF5SXU2OTI5OTlQUjdzNEFuSTU4X1E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZGVKQXBLZjVwNzZJTjNsa0hfbzNuLTRZRllqNUF6UDM4Q2xGWDZDbkU0d0lCVndhdjVWWEZQNmRmOHpOZzRuLU9SdmtNX0st?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-02T16:26:57.166443"
+            "published": "2026-12-03T20:45:43.176257"
         },
         {
-            "title": "OXMV — 생성형 AI 환각방지 기술과 소버린 AI의 새로운 신뢰 기반",
+            "title": "쓰리빌리언, 세계 3대 AI 학회 ‘뉴립스 2026’서 신약 표적 탐색 AI 에이전트 ‘모디파인더’ 공개",
             "points": [
-                "생성형 AI의 고질적인 문제인 '환각 현상(Hallucination)'을 방지하기 위한 차세대 기술을 다루고 있습니다.",
-                "국가나 기업의 자체 주권 AI(Sovereign AI) 구축에 필수적인 신뢰성과 정확성을 높이는 핵심 기술적 진보를 보여줍니다."
+                "세계 최고 권위의 AI 학회인 뉴립스(NeurIPS)에서 국내 기업이 독자적인 신약 개발 AI 에이전트를 선보인 글로벌 수준의 학술/기술적 성과입니다.",
+                "AI가 복잡한 바이오 데이터를 분석하여 신약 개발의 핵심인 타겟 물질을 정밀하게 찾아내는 획기적인 기술적 돌파구를 제시했습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wUnhUVFZicTZ2T1VhNlBFZDJ2clNQM1NUaXVUazNPV25kdXYxbFpWamkzLXNuV203UHluNHU0QkVWemJwdHh3QTYtVFV3SmRINTJ6NGFKRS1rdENOazRWQ0Jua19yajZnd29uVkhGS28?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTFJ0VXZuZk5NQUx1cTdXVnA3RUJrNDlvUGVocEtER2pxV0Q5eHBZaU1zN0dzbUhzRnY2UDhkTUlLUkU5d29Gb1MxYy1CV3F4dlZZUEhBVUoyRkFqcERZajA1cnZNVEQ1d0U0TE5TRnV3ZE11WEVnYmRjN2ZlTkhqb1h2cDQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-02T16:26:57.166452"
+            "published": "2026-12-03T20:45:43.176267"
         },
         {
-            "title": "ETRI, KOSA와 피지컬 AI 표준화·공동연구 협력",
+            "title": "SK하이닉스, 미국 빅테크 전담조직 신설…AI메모리 전열 정비",
             "points": [
-                "디지털 공간을 넘어 현실 세계를 이해하고 상호작용하는 '피지컬 AI(Physical AI)' 분야의 표준화를 선도하기 위한 국가 연구기관과 산업계의 협력입니다.",
-                "AI가 로봇, 모빌리티, 스마트제조 등 실물 하드웨어와 결합하는 차세대 메가트렌드의 기틀을 다지는 중요한 소식입니다."
+                "NVIDIA, 구글 등 글로벌 AI 빅테크들과의 협력을 강화하기 위해 SK하이닉스가 미국 현지에 대규모 전담 조직을 신설한 핵심 경제 뉴스입니다.",
+                "폭발적으로 성장하는 AI 인프라 시장에서 맞춤형 AI 메모리(HBM 등) 주도권을 잡기 위한 강력한 기술 및 영업 전략의 변화를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zMU5naE1ZNWdTbVd1dXdVQUlHUExYN09Ld1BMVGtEMGpqM3ZCczVlUXZhVzk2a1hBQ1RVbHQtS1VnTnVycDQ1X1RPVUppRmFobHV4SVZzb3lGSmNqTkhjR2wtMnF2VjJzZVdVSw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80X0FVeU9Xd2RFWnIwd2lVdnV1S3drdmtIcHlnRnRQanBoU1NnYXV2MU5iMXhoaHRsOGU5UlRiX2RQQW5KUkkwd3FHZlNCT25WSHRYNEVzLUtfUFIxTFZjQtIBYEFVX3lxTE80X0FVeU9Xd2RFWnIwd2lVdnV1S3drdmtIcHlnRnRQanBoU1NnYXV2MU5iMXhoaHRsOGU5UlRiX2RQQW5KUkkwd3FHZlNCT25WSHRYNEVzLUtfUFIxTFZjQg?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-02T16:26:57.166453"
+            "published": "2026-12-03T20:45:43.176268"
         },
         {
-            "title": "AI가 혈관 찾고 로봇이 바늘 찌른다…채혈 자동화 기술 개발",
+            "title": "이탈리아 인공지능연구소, '피지컬 AI 연구센터' 출범…산업용 로봇 지능 고도화 추진",
             "points": [
-                "AI와 정밀 로봇 공학이 융합하여 의료 현장의 반복적이고 숙련도가 필요한 업무를 대체하는 혁신적인 피지컬 AI 적용 사례입니다.",
-                "의료 서비스의 효율성을 극대화하고 인간의 실수 가능성을 줄이며 바이오헬스케어 분야의 기술적 도약을 증명합니다."
+                "최근 AI 트렌드의 최전선인 '피지컬 AI(Physical AI, 디지털 지능이 물리적인 로봇과 결합하는 기술)' 분야의 대규모 연구 거점이 신설된 소식입니다.",
+                "순수 소프트웨어를 넘어 산업용 로봇이 스스로 판단하고 움직이게 만드는 로봇 지능의 기술적 한계를 돌파하기 위한 중요한 글로벌 동향입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aNllBQkpoMUxQVTFmMFFlUld4Ukpsc3dUTzV6aDF0UWp5T1FvaVNmTHBGeHlNbDhKTVdsNVBuMVZOWnpSRWJnbk1NNk9mOTZlcjRfRg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RRDBGXzV1N2dqNFdRUUZBMll1UlJHZ043ZFlLT05VaExkZnFQcjBNc1ZGSDlqTWVLdlhzOVFxM2NnSndEakQ5dkJteHhCUFZ2REc0aXZZZ3hmdGE4ZlhITThSS0kzaVJUZXNLVA?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-02T16:26:57.166454"
+            "published": "2026-12-03T20:45:43.176269"
         },
         {
-            "title": "AI 기술에서 서비스 경쟁력으로…‘AI서비스 G1 대한민국’ 추진본부 출범",
+            "title": "아이티센엔텍, 국방 '초거대 AI 기반 지휘통제체계 기술' 개발 참여",
             "points": [
-                "원천 기술 확보를 넘어 실제 국민과 기업이 체감할 수 있는 'AI 서비스 상용화'에 국가적 역량을 집중하기 위한 추진본부 출범 소식입니다.",
-                "글로벌 AI 경쟁 속에서 한국이 AI G1(일류 국가)로 도약하기 위한 산업 생태계 조성과 정책적 방향성을 보여줍니다."
+                "국가 안보의 핵심인 국방 시스템에 최첨단 '초거대 AI' 기술을 이식하는 대규모 국책 프로젝트 참여 소식입니다.",
+                "방대한 전장 데이터를 실시간으로 분석하고 판단하는 지휘통제체계에 생성형 AI 기술이 적용되는 중대한 기술 융합 사례입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tQjJyMHJWdlBMd201R1hJVVM3MHo5WU5mZ1czSnQ2djhac3k1Qlhxc3VFUDl1SnpsRkR0UHVaTUlOdzJyLUlNNGRBLXJOODRhRUNlUkEtZm9NdjhRWGNWX1BLbUxaR05NN1hCRmln?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92bWNGWkhXR0M4MjJjM1E5MXB5N0QwUkFuaHlqZkI2eE9sRmhudF9UbjdoTmQwcFhacnQ3cWY0SWZtSWZ1R29NTE1KTTBUQQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-02T16:26:57.166455"
+            "published": "2026-12-03T20:45:43.176269"
         }
     ],
     "IT_Biz": [
         {
+            "title": "앤스로픽 AI가 '양자내성 암호' 흔들었다…비트코인 '종말론' 확산",
+            "points": [
+                "AI 기술의 발전이 기존 블록체인과 암호화 체계에 미치는 잠재적 위협을 다룬 전 세계적 관심사입니다.",
+                "비트코인을 비롯한 암호화폐 시장 전반에 거대한 패러다임 전환과 보안 기준 재정립을 요구하는 핵심 이슈입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnhRMDhYbnJfQURFMkxJYzFfd05iRFRjMl82aTdJTk9idmdEYk9xZHRURjBwdENPeXdSU2RkOGRKcE5NSGtsRWZsWGlLLUhFNmVIVXhxaVlrdG9LVWdZM0ljb0NrRm5zNlJpcjRDZFg1WDhad21QbExGU1dQRDJFRg?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-03T20:45:52.301808"
+        },
+        {
             "title": "엔비디아, AI 전력난 해결에 '핵융합 30배 가속 혁명' 청사진 공개…韓 핵심 공급망 '들썩'",
             "points": [
-                "글로벌 AI 선두주자인 엔비디아가 AI 인프라의 최대 걸림돌인 전력난 해소를 위한 핵융합 가속 기술을 공개하여 전 세계 산업계에 막대한 파급력을 가짐",
-                "한국의 핵심 공급망과 연계되어 있어 국내 관련 산업 및 주식시장에 미치는 영향이 매우 큼"
+                "AI 인프라 확장에 따른 고질적인 전력난 문제를 해결하기 위한 혁신적인 기술 청사진을 제시했습니다.",
+                "글로벌 AI 선두 주자의 행보가 국내 반도체 및 관련 공급망 산업 전체에 지대한 경제적 파급 효과를 미칩니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oWHNiMi1fWkFKYlpoZ0xjaEhJQjF6LVQ4S1Zodjl3YlZPVzhzeHZwdzJLMkZjdWR5WGZKLW9LVExWd1JDTENsQUZhTTRqTDZQSjlvdjFHSGF2M2pzeXBlZjRBbw?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-02T16:27:07.404134"
+            "published": "2026-12-03T20:45:52.301816"
         },
         {
-            "title": "빅테크 ‘AI 디바이스’ 경쟁 막 올랐다… 메타, 299달러 ‘뮤즈 참’ 출시",
+            "title": "[르포] 로봇이 만드는 GV90… 현대차 ‘미래 공장’ 가보니",
             "points": [
-                "메타가 보급형 AI 디바이스를 시장에 선보이며 본격적인 웨어러블 및 엣지 AI 시장 경쟁의 포문을 열었음",
-                "소비자용 AI 하드웨어의 가격 경쟁력과 대중화 가능성을 보여주는 주요 산업적 변곡점임"
+                "국내 대표 제조 대기업의 스마트 팩토리 전환과 첨단 로보틱스 도입 현장을 심층적으로 보여줍니다.",
+                "자동차 산업의 제조 공정 혁신 및 미래 모빌리티 생산 체계의 판도를 바꿀 중요한 이정표입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1BVT0dYeTNvdlI3RTM5SDZFY0NwVktTQ2hUemVNakRHNGRuMnVXSWZxRXdlUnlaZ2RMc1hzV1NTVFQyWl9FeFpyUE5VTlp1WThfdlV5aGpmemlDckZ5eEVDbEpRcFZxVkV2cHBtSEZTTzFFdTBTZ0p0aDQ0Q1FaX2NnYw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xc1NYWlNxa0Q4dFNGbThNNG9lVm9VN3FFNEZQLTExWVV5NmhrekVnRjRPXzZVWFY5OHlmT2V3VFRGc3pRTElPaUNvM0RrLWVfNThEZEEzOEs3MzJPRmZUbDFiY2JXeUgxMzNMbUJuaHBmQ1lBNWtFdHBCYVJWbnfSAZMBQVVfeXFMTVduVTZ2anptWE5pdGUwcTRMUERzRk1lYVZRMTA0cXp3WkNvbkpId2cxVVdqcGlUNGxKMFZUVDJxNG1PMy1BRTIxMkJQMnFKQUxKUVRaVVMwZHpYeHQzakZRMldXbkJNZU52VlNKS0gyTHBaQzFVelpYWFhWTXBTQ2RlTl9FeHZ0SzRzREd1WmFyVTNZ?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-02T16:27:07.404141"
+            "published": "2026-12-03T20:45:52.301817"
         },
         {
-            "title": "軍 커넥티드카 지침에 中전기차 직격… BYD·지커 주요 부대 출입 통제",
+            "title": "스페이스X 위성 100만기에 HBM 4.8억개... 머스크 덕에 삼전닉스 웃을까",
             "points": [
-                "안보 및 보안 문제와 직결된 군사 시설의 커넥티드카 지침으로 인해 글로벌 전기차 시장(특히 중국산)의 국내 진입에 직접적인 제동이 걸림",
-                "자동차 산업의 데이터 보안 규제 강화 및 지정학적 리스크를 보여주는 대표적인 정책 사례임"
+                "우주 항공 산업과 고대역폭 메모리(HBM) 등 최첨단 반도체 산업 간의 대규모 시너지 가능성을 조명했습니다.",
+                "글로벌 빅테크 기업의 초대형 투자가 국내 핵심 반도체 제조업체들의 실적과 미래 전략에 직결되는 사안입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mMHRiZUJwNUNIdXczdGx4bk9RVHpieTFKbDlvRDJQY3BCSlFCLXp6WHlxR1owdng3ZEhDY2ZLV2pYak1qNmd1S0tUdWtaUzBEVFNLbEFrRkVKY0lzUllWT0RrVWJPQ19KX0dHblBMRThWU2hCcWlWamhKeUFrNDTSAZMBQVVfeXFMTVNJNVcxSWg0dFJkYWRFbTB3Y0RONFQ4R0V6OEE0WTE5WS1aOXFmS2F5RzZEd0dteWNNdTB5MENCZmZHQ1NjWVBVNEpwa3IwVkliSUt3X0RTSjd2Mm8xMUJnRkFaaTlJbGNVVW9yUGhTZzdCcmhWUFF2aHVPVmFwQjRxaVpwTThKdFJsVnFQSTB1WTFV?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWlU2TlViU1ZRX0xxMVRvNGFCc0xJMWxRdnU0WXRtMWtKZVBTalQzTjJTdDhyX0VreUJVNmh1Z0xPZnUzUWljOXJnQ1ZpSExicUNzT01qU3p4WmJoRGZTN1Q0aHNqa2oyQW13UnJFSEFaOHk5bUY5UjRSemo3ZUMzUUpBQQ?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-02T16:27:07.404143"
+            "published": "2026-12-03T20:45:52.301817"
         },
         {
-            "title": "‘4조 GPU 중국으로 밀수'...앨리스 황 추적",
+            "title": "식당 예약에 뉴스 검색까지… AI 비서 ‘피클’ 제미나이 제쳤다",
             "points": [
-                "미국의 대중국 반도체 제재 속에서 조 단위 규모의 고성능 GPU가 불법 밀수되는 국제적 공급망 우회 사건을 다룸",
-                "글로벌 AI 반도체 통제망의 허점과 암시장 실태를 적나라하게 보여주는 국제 보안 및 경제 뉴스임"
+                "생성형 AI 시장에서 기존 빅테크의 서비스를 위협하는 새로운 혁신 서비스의 등장과 판도 변화를 보여줍니다.",
+                "실생활과 밀접한 AI 에이전트 서비스의 경쟁 격화와 소비자 효용 증대를 이끌어내는 주요 소프트웨어 뉴스입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaU4xbEg3OGI5UGFDMWh0YV9NUUNyOWhYa19TcWpLZlB4blBTNTFjMmJSY1lhbzlfMjhleWMzNGpFOGs1ZWZIMlNITTlrQUhNa2c?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3JWazJ4U0FGNW4zaU9hVGtDTEZ5TVczb25ZU0V1Mmx0MklvcFNadmFCZFlhV0ZwTU1yTWZFR3RjOE5Jc0VBN2VRWXpqSXp5T25tRUVxODJaNGxOdnR3d0xOZnpZanp3QndFXzhaaktaOVVFeWNhQWstU0tVM214SW5uNA?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-02T16:27:07.404144"
-        },
-        {
-            "title": "국산 전기차 많이 타게...정부, 보조금 제도 개편하고 세액공제 혜택도 부여",
-            "points": [
-                "정부가 국내 전기차 산업 생태계 강화를 위해 보조금 제도를 전면 개편하고 세액공제 혜택을 제공하는 국가적 정책 변화임",
-                "국내 완성차 및 배터리 업계의 경쟁력에 직접적인 영향을 미치는 거시 경제 정책임"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSU5vdG00cGdLWFF4U0JxVVNSTXNmalRqaWQ2eGhRak9pSTVjYkM0eERJZmRsY3E4Q3dhd3lqQWJoRGdFeVpCR0RSdEdtNXBOUjFfVTJYTW9FbEJsOXRwSWduRTRFcU5vSHByS3IzdWd2ZzhyenY4Ymx1WFpxV1ktRlBJTE5KTnQwa2hZLUVn?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-02T16:27:07.404145"
+            "published": "2026-12-03T20:45:52.301818"
         }
     ],
     "World": [
         {
-            "title": "중국 ‘권력 심장부’ 첫 방문한 김정은…트럼프와 동급 예우 - 한겨레",
+            "title": "김정은, 첫 중국 국빈 방문 종료‥톈진 떠나 북한 복귀 중 - MBC 뉴스",
             "points": [
-                "북중 외교 및 한반도를 둘러싼 국제 정세에 중대한 변화를 시사하는 고위급 외교 행보",
-                "미국 트럼프 행정부와의 관계 설정 및 동아시아 지정학적 구도에 미치는 파급력이 매우 큼"
+                "한반도 지정학적 리스크와 동북아 외교 판도를 좌우하는 북중 정상 간 외교 행보를 다룬 중대 사안임.",
+                "북한 고위급 인사의 연속된 러시아 및 중국 방문을 통해 급변하는 북·중·러 외교 지형을 보여줌."
             ],
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PVUo0dVowd2N4SHk0NEJzTXp6MWdkRlF0UXV3dzZvQUpOZG5iUXFVODdERFNnQmNrNjFpbjhWd1BHeVhRY2RnQ0NpNjJiTHljYklEemV5ZHlQYjJXMGNRS1BmVlFzN1lFc2s4QlRVYzltS19a?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zTmRXa1RDamNuVjlaS0Q2Uk9yWHhaOFlwUnVuVXI5ckZ3blRqOE5FMWZxdlZBZGlxOHo5ZGxZSXZVOElKMVVPQUNtUWFFbTQ0bkwxV2s5MHpKR2lGcDFYQ1FvZzNoc0c3cU00RmVTRWVxWEht0gF0QVVfeXFMT1ZvWVRaVl9kQmtNUlJBNC1GcU5DZGhyRGx6VDRUYkNzeGRBN20tV3o2UnBBc0Q0Mkd1a0NOcGZRS0VVaXhUeFktVXdpSlVILUVoc1VDcTZxTkxRaEVsNS1ySUVfWUx0Z1pQcEpuX3ZDd2c0X18?oc=5",
             "category": "World",
-            "published": "2026-12-02T16:27:22.583172"
+            "published": "2026-12-03T20:46:07.146108"
         },
         {
-            "title": "루비오 美국무, 우크라 전쟁 나토 영토로 확산 가능성 경고 - 한국경제",
+            "title": "WSJ '루비오 러시아, 우크라이나 평화에 진지하지 않아' - 뉴스핌",
             "points": [
-                "러시아-우크라이나 전쟁이 북대서양조약기구(NATO) 회원국으로 확전될 위험성에 대한 미국 고위 당국자의 공식 경고",
-                "글로벌 안보 태세와 서방 국가들의 군사적 대응 전략에 직접적인 영향을 미치는 중대 뉴스"
+                "미국 주요 외교 라인의 대러시아 전략 기조 변화와 우크라이나 전쟁의 향방을 가늠할 수 있는 핵심 보도임.",
+                "글로벌 안보 및 경제에 막대한 영향을 미치는 러·우 전쟁의 평화 협상 가능성과 국제 사회의 반응을 전달함."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcVFjMzlpSzJHWTdtS2RJa1BZblI5SmhITnZvOVJaRFNRbHp3aWpvMjNFLURPMFlKVVlHZ25rcDVoVEp5V3k0aXRVLUlGcWdfMjF1Y0VpTUFOUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSmZLUWtTcXRRbzBETXNIejB2NEpCMTQ1a1Nfb2dqMDFLZDBHa1hWVjc1TjFSTkswV3c1YkwwRm5RWnVKVWMxa2xpSU9mSXhmMkV5TDc1TldseGNs?oc=5",
             "category": "World",
-            "published": "2026-12-02T16:27:22.583179"
+            "published": "2026-12-03T20:46:07.146115"
         },
         {
-            "title": "네타냐후 실각 임박…트럼프마저 “난 아이젠코트와 생각 같아” - 경향신문",
+            "title": "우크라, 러 맹공에 드론 900대 ’맞불’…확전 위험 고조 - 연합뉴스TV",
             "points": [
-                "중동 정세의 핵심 인물인 이스라엘 총리의 정치적 입지 변화를 다룬 중대한 국제 정치 뉴욕",
-                "미국 차기 행정부 유력 인사의 발언이 중동 정책과 이스라엘 정계 재편에 미칠 파장"
+                "우크라이나와 러시아 간의 전면전 양상이 첨단 드론 중심으로 급변하고 있음을 보여주는 대규모 군사 충돌 소식임.",
+                "확전 위험이 고조됨에 따라 글로벌 에너지 및 공급망 안정성에 직접적인 타격을 줄 수 있는 사안임."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01eDdERDVRM0hmRnh4M28xcFhCSUl3LWV3OFVlZGJGYmh0VW9CRTBWUnVVLU9kWk1FZWNuVHFnaEloRFRDemhXcEZQbWstZEZyUm1PV2NrVE1JQdIBX0FVX3lxTFBzMlBTQThQSjFGemdrVVNuRWw3T0w1TEdiSnN0VmxGdVk5WnJrZFFJNlRXSkJvdmxFdlZCTlZhLXBBZzcwTnJNODBLTWZGc2xsdWk5eTFEeWhqZnpJRXZz?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44MGIzVVRDaDk4V0dTVTVCT19yVE5aNTNFWnVvOXE1MjhxMEpodWdhdEdfYU90eG1lUW41SDl0S2tjOVdieU94SG9fc3BSS0dNbk43R0p2VV84V2NxQW9OT3dIM0lSVEE?oc=5",
             "category": "World",
-            "published": "2026-12-02T16:27:22.583180"
+            "published": "2026-12-03T20:46:07.146116"
         },
         {
-            "title": "발트 3국, 러 위협 대비 방어력 속속 강화…국경 폐쇄·병력 증강 - 뉴스1",
+            "title": "중국군 '日도발에 전투대비순찰' 이례적 발표…日정부 반박 - 연합뉴스",
             "points": [
-                "러시아와 국경을 맞댄 발트 3국의 실질적인 군사 안보 태세 강화 조치",
-                "유럽 전역의 방위비 지출 증가 및 동유럽 지정학적 긴장 고조를 보여주는 대표적 사례"
+                "아시아 태평양 지역의 패권 경쟁과 맞물려 중·일 간 군사적 긴장감이 최고조에 달했음을 보여주는 중대 외교·안보 뉴스임.",
+                "동북아시아의 해양 안보 및 글로벌 공급망에 직결되는 양국 간의 군사적 대치 상황을 다룸."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1weGhySUh6MlhBZ0h4Z2RHaGJaVnp3YkpOWF8wT3FHYmtXYVQwZ0N0eVFGZVlJNUphUTc0VklGcnFuWHo2OTlCa0VaRkp4NVpmZnpj?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMi1CY195dUtqZVVPNGJZSmw0MEpMcHRzQ0FsdjdCbzlWakRDMVdoalk0blV1NjJGRVhJOHc3NUJMbHdHQy13bHUzeVFacktmeFM3OHk5TllSaVU?oc=5",
             "category": "World",
-            "published": "2026-12-02T16:27:22.583181"
+            "published": "2026-12-03T20:46:07.146116"
         },
         {
-            "title": "'6천명 사망' 민주콩고서 신종에볼라 전용백신 첫 시험 - 연합뉴스",
+            "title": "미 육군, 포트후드 총격범 총살형 5일 집행 예고 - VOA 한국어 홈페이지",
             "points": [
-                "대규모 인명 피해를 낸 치명적 감염병에 대응하기 위한 신종 백신 임상 시험 개시",
-                "글로벌 보건 의료 분야와 팬데믹 예방 체계에서 중요한 과학적 진전"
+                "미국 연방 차원의 사형 집행 정책과 군사 사법 제도의 중대한 집행 사례를 다룬 사회적 파급력이 큰 뉴스임.",
+                "과거 대형 총기 참사와 관련해 미국 법 집행 시스템의 엄정함을 보여주는 상징적인 사건임."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWjRGUE1LYVV5ZW5PaS1XazZpdXJjak04RE93YTdfWHBGOHpPNXdzNDJmWm5FcW9KNHpxcGRTYzdVeXo1UHM0RU5idEl1MmdKQWhBREdLeDdLMzTSAWBBVV95cUxOREp6ZU1hR1lSR0hfS1NLbTZlTkxDaFBDREVEVEM0UUd1OWMyT0ppeElZR3d3b09nV052WDlNbjN4TlFsNEduYTJWYkxPOGFnemg2RVdkUUUxYXlQeHNJRWo?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52akYxTXpBcDNDbWVVcG5TR0J5UmtVT29yN2I1ZnVkOHlCSnVZelhQbXZad2I3dmxjNTBBWWRxVGVweU51Z3RHQ3k1ZzRyWmh3a1ZRQnFNenpUbUVSN0FJMFdPWndZeHJIXzVEXzBB0gFwQVVfeXFMUEttdXJCa3dGUVJkcXU4M3JwSmxrSGhad3JLSkNsTXNnWlhCdGtvU1c2N2lyZXJ1c2t5bFNtbkp0UmVxZnczN1JwVU1BSGVUdGtaRk5hdXFkQXk4dndvV3VsVEFqLTdieGVHVi1za1h1dw?oc=5",
             "category": "World",
-            "published": "2026-12-02T16:27:22.583182"
+            "published": "2026-12-03T20:46:07.146117"
         }
     ]
 }
