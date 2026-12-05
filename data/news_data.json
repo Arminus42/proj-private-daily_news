@@ -1,54 +1,210 @@
 {
     "AI_Tech": [
         {
-            "title": "딥노이드, 세계 최고 AI 학회서 2년 연속 논문 채택…병리 영상 생성 기술 ‘스포트라이트’",
+            "title": "“이번엔 과학·공학 난제 도전”…'인간 과학자' 대신 '연구하는 AI' 나오나 - 머니투데이",
             "points": [
-                "세계 최고 수준의 인공지능 학회인 NeurIPS에 2년 연속으로 논문이 채택되며 글로벌 차원에서 기술력을 인정받은 메이저 소식입니다.",
-                "의료 현장에서 활용도가 높은 병리 영상 생성 AI 기술의 학술적·기술적 돌파구를 제시하여 의료 AI 분야의 신뢰도를 크게 높였습니다."
+                "단순한 챗봇을 넘어 과학 및 공학적 난제를 스스로 탐구하고 해결하는 '연구하는 AI'의 등장을 다룬 메이저 트렌드 뉴스입니다.",
+                "AI가 방대한 논문과 데이터를 분석해 새로운 가설을 세우고 실험을 주도함으로써, 인류의 R&D(연구개발) 속도를 폭발적으로 가속화할 획기적인 기술적 전환점을 의미합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VTm9GWVJaZGZlb1JOSG4xMkxaRWFJWlB0YnFUaHhUaEtBNGs4NTdERUY1eGtIRFlXaTRzOVBMeDFEdUxBVG1wZlRnYzF6X2RtQ05fQ2pzZmNwaHlEb09JcWMzU09DanB4NkHSAW9BVV95cUxOOV9hQ0RsME9tREZaZkRTX3VBSkNZRHBibW5LRmJFY0hTTk12M1NLMTNLMDFuRnZBeFc4dTBpLWpoT0ZkWlMzU2F0am5hdk1SalZIOHQ2NXl3bk9EbFM2Nm1GVG9SNXB2MTBhLTFTSE0?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-05T02:42:36.645129"
+        },
+        {
+            "title": "딥노이드, 세계 최고 AI 학회서 2년 연속 논문 채택…병리 영상 생성 기술 ‘스포트라이트’ - 바이오타임즈",
+            "points": [
+                "글로벌 최고 수준의 AI 학회에서 국내 의료 AI 기업의 연구 성과가 연이어 인정받은, 기술 신뢰도가 매우 높은 뉴스입니다.",
+                "의료 진단의 정확도를 높이는 '병리 영상 생성 AI' 기술의 발전으로, 환자의 조직 검사 및 암 진단 프로세스에 큰 혁신을 가져올 핵심 기술적 돌파구입니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiNWZhVDNDUC1mUE1WYzJueFY1S3BKMjh3ZS1qVWowNEVkcmoxaWpfVFpqUFMyYXpkeDZBRkhZNE9MRkJEQlNTNk5wRDcxd3hNeEFKd1lvSk5aZnNxcjFOakQ5WGwycTVKcHhFNQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-04T10:27:03.866968"
+            "published": "2026-12-05T02:42:36.645137"
         },
         {
-            "title": "한성대, LG전자와 피지컬 AI 핵심기술 개발…로봇 데이터팩토리 연구 참여",
+            "title": "한성대, LG전자와 피지컬 AI 핵심기술 개발…로봇 데이터팩토리 연구 참여 - 교수신문",
             "points": [
-                "국내 대표 글로벌 빅테크 기업인 LG전자가 대학과 손잡고 미래 로보틱스 산업의 핵심인 '피지컬 AI' 기술 개발에 나선 중대한 협력 소식입니다.",
-                "디지털 공간을 넘어 현실 세계의 물리적 법칙과 상호작용하는 로봇 AI 기술을 고도화하여, 제조업 및 로봇 산업의 혁신적인 변화를 이끌어낼 잠재력이 큽니다."
+                "국내 주요 대기업인 LG전자와 대학이 손잡고 차세대 화두인 '피지컬 AI(Physical AI)' 기술 개발에 나선 주요 산업 소식입니다.",
+                "AI가 가상 공간을 넘어 로봇 등 물리적 실체와 결합하여 실제 산업 현장에서 스스로 판단하고 움직이는 하드웨어-소프트웨어 융합의 핵심 진전을 보여줍니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Y3pfbVdvNnpXMFdLcTViQ21vWlhSZmdMU1ItSk1ycG14NFQ1SW1DYXBndnFMLWZucFFTTExoV2JrOUFEUmpHTkZ3SFJzQ1M4VXVHYzJQM2JoNmJ1TU1lYVhkbXBqOXM?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-04T10:27:03.866979"
+            "published": "2026-12-05T02:42:36.645138"
         },
         {
-            "title": "네사-고려대 정보보호대학원, 개인정보 보호하는 암호화 AI 공동 연구한다",
+            "title": "네사-고려대 정보보호대학원, 개인정보 보호하는 암호화 AI 공동 연구한다 - 부산일보",
             "points": [
-                "고려대학교 정보보호대학원과 전문 기업이 협력하여 AI 시대의 가장 큰 난제 중 하나인 '개인정보 보호' 문제를 정면으로 다루는 연구 소식입니다.",
-                "데이터를 암호화한 상태 그대로 연산하는 최첨단 보안 AI 기술을 통해, 향후 의료·금융 등 민감한 데이터를 다루는 산업 전반에 필수적인 기술적 기반을 제공합니다."
+                "유명 대학원과 글로벌 암호화 AI 전문 기업이 협력하여, 생성형 AI 시대의 가장 큰 걸림돌인 프라이버시 문제를 해결하려는 고신뢰 연구 뉴스입니다.",
+                "데이터를 암호화한 상태 그대로 연산하는 동형암호 등 최신 기술을 적용해, 개인정보 유출 우려 없이 안전하게 고성능 AI를 학습·활용할 수 있는 보안적 돌파구를 제시합니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IaDRvSHRfM3A0Y01SOTY2OXVaTk9qOEV2T3JtU29DQ2VzX3dKUHRKSmFWTVdVa3ZTbzNTNXY2TW01U3dnYVQxMmE5Q2QwYUNnS25abXBBbW45Z1ZHQ1NHNHJZV2NTLTE5ZFFVWGdURVh2NWwt?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-04T10:27:03.866980"
+            "published": "2026-12-05T02:42:36.645139"
         },
         {
-            "title": "YH데이타베이스-KAIST, AI 기반 금융보안·사이버위협 대응 기술협력 MOU",
+            "title": "YH데이타베이스-KAIST, AI 기반 금융보안·사이버위협 대응 기술협력 MOU - 전자신문",
             "points": [
-                "대한민국 최고 과학기술 연구 기관인 KAIST와 전문 보안 기업이 결합하여 국가적 안보와 직결되는 금융보안·사이버 위협 대응 AI를 개발하는 주요 소식입니다.",
-                "진화하는 고도화된 사이버 공격에 맞서 실시간으로 위협을 예측하고 방어하는 지능형 보안 체계를 구축함으로써 금융 산업의 디지털 신뢰성을 높입니다."
+                "최고급 기술 인력을 보유한 KAIST와 보안 전문 기업이 협력하여 국가 핵심 인프라와 금융 시스템을 보호하는 AI 기술을 개발하는 중요 뉴스입니다.",
+                "점차 고도화되는 지능형 사이버 위협에 맞서 AI가 실시간으로 이상 징후를 탐지하고 방어체계를 구축하는 차세대 보안 패러다임을 보여줍니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jTlZOenhONkI2WDJZOXJOZnd0MlNYSlJjSVpvcVBjMUNhVmVsN3h6X1BpLXlTRWpHT2gweVNBTGx5WUo3djJMQ2ZPZ2FjUQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-04T10:27:03.866981"
+            "published": "2026-12-05T02:42:36.645139"
+        }
+    ],
+    "IT_Biz": [
+        {
+            "title": "[단독] 군 정찰위성 소생 또 ‘실패’…“내년 4월 보상 청구”한다지만 - KBS 뉴스",
+            "points": [
+                "국가 안보와 직결되는 핵심 IT·위성 사업의 연속된 실패와 정책적 대응을 다룬 중대 사안임",
+                "방위산업 및 첨단 우주 기술 프로젝트의 실책과 재발 방지 대책을 보여주는 신뢰도 높은 보도임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMVJOMGt4M3ZhWXltTWRKTmpnVzA1bGdaZE0tRXhMUVhMNDUxYjBmTm9MTG9kYmd6VFVXOVRJdTZPSU5iMmpaSzAxTVRoczM2SDdlMVIwSnBJYzQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-05T02:42:52.995309"
         },
         {
-            "title": "2027년 정부 R&D 예산 39.4조 원 확정… AI·반도체·미래 전략기술 투자 확대",
+            "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 근접\"...성사 땐 최대 규모 해외 M&A - 조선일보",
             "points": [
-                "국가 차원에서 AI, 반도체 등 미래 핵심 전략 기술에 막대한 재정을 투입하는 거시적이고 파급력 있는 정책 뉴스입니다.",
-                "확대된 예산 지원을 바탕으로 국내 AI 빅테크 및 연구소들이 글로벌 경쟁력을 갖추고 기술 주도권을 확보하는 데 강력한 동력으로 작용할 것입니다."
+                "글로벌 AI 인프라 시장에서 핵심으로 떠오른 냉각 기술 확보를 위한 대규모 해외 M&A 추진 뉴스임",
+                "삼성전자의 전략적 투자 방향과 글로벌 IT 산업의 인프라 트렌드 변화를 가늠할 수 있는 대형 경제 뉴스임"
             ],
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RQ3VsSjREVWZ0TncwbWNYZ2Zacnc1N2ZndmNMSS1TbVhjTnp2eFEzMXpqZHQzeWFKQzJNU0pNWS0yR0ZzZWlybHJxMkR2UWg3aF9nLWhlbHdncFJ4MkE3S29kdmJ0SUlWSFVhdkJWLXNpZ9IBckFVX3lxTE9RQ3VsSjREVWZ0TncwbWNYZ2Zacnc1N2ZndmNMSS1TbVhjTnp2eFEzMXpqZHQzeWFKQzJNU0pNWS0yR0ZzZWlybHJxMkR2UWg3aF9nLWhlbHdncFJ4MkE3S29kdmJ0SUlWSFVhdkJWLXNpZw?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-04T10:27:03.866982"
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbC0wblRMWW5IaWN4QXl3VUp5ZUN0SnZaNi1feU1URTJhaUdienVobGEwY2tvUk92MU9VbXVWQ0hVYXZreUozalBkUXE3NUc5VjgxbkRBV0t3Zng4ekNyUDZFaHhpN3VlcmxNWFFtdms3Z0FtTUR1YWNxb09FQWtKdEVtRQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-05T02:42:52.995316"
+        },
+        {
+            "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화 - 조선일보",
+            "points": [
+                "완전 자율주행 기술의 상용화 단계 진입을 보여주는 글로벌 모빌리티 시장의 핵심 마일스톤임",
+                "현대차그룹의 미래 기술 투자가 실제 서비스 상용화로 이어진 산업적 파급력이 큰 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-05T02:42:52.995317"
+        },
+        {
+            "title": "테슬라 추격하는 사이 벤츠까지… 안방서 자율주행 속도전 내몰린 현대차 - Chosunbiz",
+            "points": [
+                "글로벌 완성차 업체 간 첨단 자율주행 기술 경쟁이 국내 시장으로 본격화되고 있음을 보여줌",
+                "자동차 산업의 패러다임 전환기 속에서 국내 완성차 업계의 전략적 대응과 위기감을 진단한 분석 기사임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QV2N2SmhUR19PeUU4eUh5c0J1VTVBd25RdTk5OVE1YmVwNmtNXzJ0V045QWV5ajFGcWdVZUFmQ3lqdlVYVXNKSk1CTi1POVRERTVHMkRyWElnWmkzVjhoTzRPZTZTd2dHalJ6eFphcmpiVTVlVms0bDJpbENKSWvSAZMBQVVfeXFMTnNiWTFNWWJxb0FLM1FtYTBYLXlObGhBMzk1ZFhrOGp4UFVqMHZ6MGQtZktNX2RfTDZxazR4akZYMUlMbHg5bXU1bEhSQ1NpZ0NuWEhvSzg4SV9nUi1OdFloQlpnUHh5SmdOb0hQSjdYd1FreExMRTBMUmpPQTA0dGNqRE9hQUtxZlVNaVVFdEZHZ3RR?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-05T02:42:52.995318"
+        },
+        {
+            "title": "오픈AI는 포항, 앤트로픽은 동해… 데이터센터 유치전, 계약은 ‘산 넘어 산’ - Chosunbiz",
+            "points": [
+                "AI 인프라의 핵심인 대규모 데이터센터 국내 유치와 관련된 전력·부지 인프라 현황을 다룸",
+                "글로벌 AI 기업들의 인프라 확장 전략과 국내 지자체들의 유치 경쟁이라는 거시적 경제 이슈를 담고 있음"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYi1yS0V0R3NpSW0tcjR1ZC11VjBMTy05Q1pWRzZyTXc5T0E3SWNvQmYxRTBFYXpWb0lFclpzckRETm95WEtpZlB1ZkhoYU5MWGJDa1dJZS14WmNNMFZIazI2VWJfM3JPVHVFYU1GS29acWUwMmdEemtmYi1DcjlQcjVNOGhuZVNCVWfSAZ4BQVVfeXFMTlVRMzBUVnRONm43cTNTMWhubS1Gd0syV05jaFREdlFITlRjQU14UlU3ZC1UNE9uTmI5clhwWDVGb0R4R2Joa1NYU2M1QzMxdkdubS12bzFYSGxwUkRUS2Fka0swTWVPeDViMjctS3JQR1JfcVNpQTZLMmxnSXRMeU8xZTUxUHpsNkstZS1kcGwtMXk0UW1RN3d6N1NfY0E?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-05T02:42:52.995319"
+        }
+    ],
+    "Economy": [
+        {
+            "title": "엔비디아, 분기보고서 제출 연기‥\"재무통제 중대결함\"",
+            "points": [
+                "글로벌 시가총액 최상위권인 엔비디아의 재무 관련 리스크와 분기보고서 제출 연기라는 대형 이슈로 글로벌 증시에 미치는 파급력이 매우 큼.",
+                "젠슨 황 관련 의혹 및 수출통제 조사 등과 맞물려 반도체 및 IT 산업 전반의 불확실성을 키우는 핵심 뉴스임."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzdGIxd3BvMEFpaElvUmZDQkh0a1pjTW8zWVhaMHlhMkp4M3VxYmNqdDJiUGVydktQMzlRcGk4QWdLU1ZYanZhZkhsQzlac0VzVDVMWW42Zl9pUGRzbjRqVTJRRGlhZ3FmSWVTbHl6Mzc1XzVQ0gF0QVVfeXFMTVgyNzBCMmY5cFQ3Qk56ZkNiX2Rqbzg0a1hmMDhzaWo2bTBjNG5tR1dqUUZZbWk2NVlSOVdvRFFHNDE4MzV6WWlfeTVPQW9vaGowWGp2T0ZvN2IyZU1IZm5oZnU1ZS1vZEZNSE5NbzJvYkVnRHg?oc=5",
+            "category": "Economy",
+            "published": "2026-12-05T02:43:08.898502"
+        },
+        {
+            "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락 - 한국경제",
+            "points": [
+                "60조 원 규모의 초대형 해외 투자 계획 철회로 국내 반도체 대기업의 전략 수정과 글로벌 공급망 변화를 보여주는 중대한 사건임.",
+                "주가 하락 및 투자자들의 즉각적인 반응을 이끌어내며 국내 경제 및 증시에 직접적인 타격을 준 비중 있는 소식임."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRWpYakZtOWZLeVoxOFE0S09fbm1LdkRUMHFsODFwWVNIaFZadGlKNkhxcnNUT2Z4VEcySDVaWEFUQlFfS0stYjU0aFlGUW5xWUFxVzcxQjVJdw?oc=5",
+            "category": "Economy",
+            "published": "2026-12-05T02:43:08.898510"
+        },
+        {
+            "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카 - 머니투데이",
+            "points": [
+                "글로벌 AI 빅테크의 충격이 국내 증시 전체에 폭락을 불러일으키며 코스닥 매도 사이드카 발동 등 시장 전반에 거대한 파장을 일으킴.",
+                "AI 산업의 변동성이 국내 거시경제와 주식시장에 미치는 직접적인 영향력을 적나라하게 보여주는 대표적 경제 뉴스임."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5",
+            "category": "Economy",
+            "published": "2026-12-05T02:43:08.898511"
+        },
+        {
+            "title": "“삼성전자, 미국 냉각업체 모덱서스 20조 원 인수 막바지” - KBS 뉴스",
+            "points": [
+                "삼성전자가 AI 데이터센터 핵심 인프라인 냉각 기술 확보를 위해 20조 원 규모의 초대형 M&A를 추진하는 중대한 산업적 행보임.",
+                "AI 인프라 시장의 급성장에 대응하기 위한 국내 최고 기업의 전략적 투자 방향을 보여주는 핵심 경제 뉴스임."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JT3Zxd29ieWlRQUhESHR1dzg3dXdjT1FpZXlkUFBiUFF3SmE5T0lVcW9ReFI5NmVlamhHOGNZZDkzbnpJenVYY1FTbkl0U1RJczJKWEZWZVFfS1U?oc=5",
+            "category": "Economy",
+            "published": "2026-12-05T02:43:08.898512"
+        },
+        {
+            "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치] - 한국경제",
+            "points": [
+                "미국 연방준비제도(Fed)의 통화정책 방향은 글로벌 금융시장과 환율, 금리에 절대적인 영향을 미치는 최고 수준의 거시경제 이슈임.",
+                "고용 지표와 금리 인상 스탠스의 괴리를 분석하며 향후 글로벌 유동성 흐름을 예측할 수 있는 핵심 지표를 제공함."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVDNDOHNfdUJWeC11cFZpLUpkc3ZNTndDTWVEdjlZaFB6TVk0Y2hTaGl1VGJmSW12eTFKTENBMVdRQjRmeHNLNUV0MFhTbDRvc3hEajU4Ty05dw?oc=5",
+            "category": "Economy",
+            "published": "2026-12-05T02:43:08.898512"
+        }
+    ],
+    "World": [
+        {
+            "title": "\"SK하이닉스, 美뉴욕주 60조 규모 낸드 공장 철회\" - 티제이비",
+            "points": [
+                "글로벌 반도체 공급망과 대규모 해외 투자의 방향을 바꾸는 중대한 산업적 결정입니다.",
+                "SK하이닉스의 대규모 투자 철회가 미치는 미국 지역 경제 및 글로벌 메모리 반도체 시장의 파급력을 다룹니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zZW85ZHByYW5RWXVVZGNNNTh2ZEZQZ1BHdHFmaWU5VEVUYXlTcmd5T2FpeTZPSGh4TEZaWTRkbnV2bWdCd3QyOWZOekxEdzVzcGpEb2dpbk93WTd2cW1wMFFlTGJCMU54dzB3Vw?oc=5",
+            "category": "World",
+            "published": "2026-12-05T02:43:21.018636"
+        },
+        {
+            "title": "트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀 - 한겨레",
+            "points": [
+                "미국 대선 주자의 향후 외교 정책 및 한반도 정세에 직접적인 영향을 미치는 중대 발언입니다.",
+                "미·중 관계와 북한을 둘러싼 외교적 역학관계의 변화 가능성을 보여줍니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NUk5mOUdzRTd5Vl9Oa2FqSy03bmdHZkVUNmtGQ25ZRkxCOGxUcEtPeVJ6TG9MVmxCaDlQTnBHekhza3JxNlhCRVZPUWQ0SlYtZU9RMmR4VjJPelZndVRDTU9rNnBCZXRZeVNEaldvQQ?oc=5",
+            "category": "World",
+            "published": "2026-12-05T02:43:21.018643"
+        },
+        {
+            "title": "가짜 녹취록에 영국·프랑스 대사 초치... 나토와 긴장 높이는 러시아 - 한국일보",
+            "points": [
+                "러시아와 나토(NATO) 간의 지정학적 긴장 고조를 보여주는 핵심 국제 안보 뉴스입니다.",
+                "허위 정보(가짜 녹취록)를 통한 외교전과 서방 동맹국들의 공동 대응 양상을 다룹니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0ZXRfbUlxY3ZpY1BzbXBVTEtIWkVKWjU5bHBtYkVqS3Y1U183U1dYRXkwek51SWJLYkg1Tm5Db05uZjNadkNoZ2Vqb3l5OVBoRmJld3diUkZDZ0ZxcmZqNGNGSloxVmc1emN3Q1B30gFzQVVfeXFMTlR6aWwxZTlpVzdPcE51MVNyMFhzY09CdnNYWURQWW43OWdycUVRUjV0dDBEMGlETEhWaGpTZmh1QnlQRnJQQjFGcE45SVN6cFkzclpYRDZwd1lJLTREdExCNUhodU5oMWRnZmhkUGVUSjEyQQ?oc=5",
+            "category": "World",
+            "published": "2026-12-05T02:43:21.018644"
+        },
+        {
+            "title": "1.5조달러 국방비 절실한 트럼프…레이건 내세워 공화결집 호소 - 연합뉴스",
+            "points": [
+                "미국의 향후 국방 예산 편성과 글로벌 안보 전략에 막대한 영향을 미치는 국내외 정책 뉴습니다.",
+                "초대형 국방비 증액을 위한 정치적 결집과 재정 정책의 변화 방향을 설명합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSkdrV3JYMm54M1lMWWZRcU1Tdmg1SjRyU3ZBekhjUDBGWC1ObjRZSW9Rdmljd2RkcW5kUlh0RVBfMHBURlBOaHcwNUF6X19OVHRtTHNFUFd3bkHSAWBBVV95cUxNMVZJSjNvTjRFN21QN0VVc1lsaExIeVRjMG9wN2xKanBlNmNINzFIa1BzOWZYY3NCX3IwTzZ4RkZjZUZyVGpUcXBmRzBnU0xjdW9iRmxGLTNxdTI3aEExTEw?oc=5",
+            "category": "World",
+            "published": "2026-12-05T02:43:21.018645"
+        },
+        {
+            "title": "대사관 앞마당에 러시아 드론 떨어지자 ‘발끈’…독일, 우크라에 방공망 지원 - 매일경제",
+            "points": [
+                "러·우 전쟁의 확전 위험과 서방 진영의 군사적 지원 공조를 보여주는 중요 사안입니다.",
+                "독일의 추가 방공망 지원 결정 등 유럽 주요국의 안보 대응 체계 변화를 다룹니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCejRaNnlRMWZiMEh4cE02X1RtQ1hPY2ZPNm00R0lzbWNwMGxzU0VYd2JaLV9zdUtLYTB5V3FFWU9qX3hBbGF1NGhkU2J0STg2VFE?oc=5",
+            "category": "World",
+            "published": "2026-12-05T02:43:21.018646"
         }
     ]
 }
