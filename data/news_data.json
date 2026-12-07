@@ -1,54 +1,210 @@
 {
     "AI_Tech": [
         {
-            "title": "오픈AI·앤트로픽, 인터넷 암호 보안 취약점 발견…2027년 상반기 차세대 보안체계 구축",
+            "title": "미 NSA 'AI 암호학 연구' 제동…중국 기술 유출 차단",
             "points": [
-                "오픈AI와 앤트로픽 등 글로벌 빅테크 기업들이 AI를 활용해 인터넷 암호 체계의 약점을 발견하고 차세대 보안 체계 전환을 예고한 초대형 보안 관련 뉴스입니다.",
-                "AI 기술의 발전이 기존의 사이버 보안 인프라를 근본적으로 뒤흔들고 재구축하는 전환점을 보여주는 중요한 기술적 돌파구입니다."
+                "미국 국가안보국(NSA) 등 주요 안보 기관이 AI를 활용한 암호 해독 및 암호화 기술 연구에 제동을 걸며, 글로벌 패권 경쟁 속 기술 안보의 중요성을 보여주는 중대한 사건입니다.",
+                "AI가 기존의 암호 체계를 위협할 수 있는 수준으로 발전함에 따라, 국가 차원에서 민간 AI 기업의 연구 방향에 개입하는 중대한 정책적 변화를 시사합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpOXoybUxqWkxDTnh0d21YbmFfa3VYRFk3ajdPamFrSktCb2RVQTdobE1DM09MaE94NFNUX1BrMDJKYXNod0xjMXJVNFRVWmpQMm13TVFSWUxJcmhXUWhFaHhTNFFCQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZjlWZW9aS3lqQmJiNzBza2NLNTZWZk1taWpqVUltS0hOdWF0VWNsSm9iS2tSZnhyNXdfTmlOVDF3eVRJMmlFOFp2dlhPLU1BLTRaNk92NVZSdUxOMW1oUkJ6a1pmVUE?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-06T01:57:03.753293"
+            "published": "2026-12-07T02:07:35.889566"
         },
         {
-            "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+            "title": "카카오·KAIST, 수학·코딩 등 전문 AI 모델 통합 기술 연구…뉴립스 채택",
             "points": [
-                "영국의 명문 옥스퍼드대와 임페리얼 칼리지 런던이 AI를 도입해 과학 연구 및 논문 검토 시간을 획기적으로 단축(385시간 -> 20시간)한 혁신 사례입니다.",
-                "단순 챗봇 활용을 넘어 학술 연구 프로세스 전반을 AI가 자동화하여 과학계의 연구 속도를 극적으로 끌어올리는 패러다임의 변화를 보여줍니다."
+                "국내 대표 빅테크 기업 카카오와 명문 대학인 KAIST의 공동 연구 성과가 세계 최고 권위의 AI 학회 '뉴립스(NeurIPS)'에 채택되며 글로벌 수준의 기술력을 입증했습니다.",
+                "수학, 코딩 등 서로 다른 전문 영역의 AI 능력을 하나로 매끄럽게 통합하는 기술적 난제를 해결하여, 향후 고도화된 범용인공지능(AGI) 연구에 디딤돌이 될 핵심 기술입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SMzVRWXc2X0ltU2RwbEhtdWNuRm82M01kWU82YnVZVVI1VEd2bHlsb0QzZ3BpdGQ3Y05hdVJzREpPVGtXVkR4YmQ1UG1OUVhiZ1lKejI0ci01Q2RLWTZCU0tVOHVHMVU?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sb3lRTXFqYXdrYzV0VDF1XzZCYWwxV0JQbWtMWkVfdDJqamVxNHdoLURNdHhfSFAtNEN0WUQ3Vmc4STlPZ21kS0JTTHJPQQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-06T01:57:03.753302"
+            "published": "2026-12-07T02:07:35.889573"
         },
         {
-            "title": "\"이번엔 과학·공학 난제 도전\"…'인간 과학자' 대신 '연구하는 AI' 나오나",
+            "title": "크래프톤·카카오, 뉴립스서 AI 연구 성과…자체 언어모델 고도화 속도",
             "points": [
-                "인간의 영역으로 여겨졌던 과학·공학 분야의 복잡한 난제를 AI가 직접 해결하는 '연구하는 AI'로 진화하고 있음을 다룬 심층 뉴스입니다.",
-                "AI가 단순 정보 처리를 넘어 가설을 세우고 실험을 검증하는 실질적인 연구 주체로 자리잡아가며 산업과 학계 전반에 미칠 파급력이 매우 큽니다."
+                "국내 주요 기업들이 글로벌 최고 권위의 인공지능 학회인 뉴립스(NeurIPS)에서 잇따라 연구 성과를 발표하며 자체 언어 모델(LLM)의 기술적 완성도를 높이고 있습니다.",
+                "단순한 서비스 적용을 넘어 기초 AI 알고리즘과 모델 구조 자체를 개선하는 원천 기술 확보에 집중함으로써, 글로벌 빅테크와의 기술 격차를 좁히는 중요한 전환점이 됩니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VTm9GWVJaZGZlb1JOSG4xMkxaRWFJWlB0YnFUaHhUaEtBNGs4NTdERUY1eGtIRFlXaTRzOVBMeDFEdUxBVG1wZlRnYzF6X2RtQ05fQ2pzZmNwaHlEb09JcWMzU09DanB4NkHSAW9BVV95cUxOOV9hQ0RsME9tREZaZkRTX3VBSkNZRHBibW5LRmJFY0hTTk12M1NLMTNLMDFuRnZBeFc4dTBpLWpoT0ZkWlMzU2F0am5hdk1SalZIOHQ2NXl3bk9EbFM2Nm1GVG9SNXB2MTBhLTFTSE0?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xOTAtS09HdXFwZzZCazY2UGJTcHRaRlJFeHdGZVRuN3ZPRmFkdW12YlFnWFl1VXJiVzJzZTEwRDduOTJZdDZueko1cl9NUmlWUmhPRXRvWE0?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-06T01:57:03.753303"
+            "published": "2026-12-07T02:07:35.889575"
         },
         {
-            "title": "알리바바, ‘큐원’ 기반 과학 연구 AI 시스템 전 세계 과학자에 개방",
+            "title": "신한투자증권, 금융 특화 자체 개발 AI 기술 3건 특허 등록",
             "points": [
-                "글로벌 빅테크인 알리바바가 자사의 고성능 AI 모델 '큐원(Qwen)'을 기반으로 한 과학 연구용 AI 시스템을 전 세계 연구자들에게 전격 개방했습니다.",
-                "글로벌 오픈소스 생태계 확장과 더불어, 전 세계 과학자들이 AI를 활용해 연구 효율성을 높일 수 있는 강력한 인프라가 대중화되는 계기입니다."
+                "금융 산업에서 자체 개발한 생성형 AI 및 질의응답 기술이 공식 특허로 등록되며, 금융권 AI 기술의 실질적인 상용화와 지식재산권 확보 사례를 보여줍니다.",
+                "단순 챗봇을 넘어 복잡한 투자 정보 탐색과 기업 간의 기술적 연결고리를 분석하는 그래프 신경망(GNN) 등 고도화된 AI 알고리즘을 금융 서비스에 접목했다는 점에서 가치가 큽니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdHBndDQzZzBwYmhOUzdPTVFEN1IzN2N5Sm5abVB6MGROSW9Id2FPd2lIQ3JfYVdWcU1oUERjRWx3X1VCRURzN1FzeUVkUUxIVTdaQ2ZIZG0zY3owV2QxaGtDV3JHZlEyQ2JENGRram80Zkl3dFU5dmd2bTFCQXhJODh3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRdEJTaWU2S296RTVORDZiMlFMWUtTQWp1R0ttRTJQUVM1V0RHcmhPa1RqNXFDQVVSNC1QcFZ2MmE0aGtyYjRtZmtxUTJtSnRKM0RnT0g4bzBXdElCaHZQRUtOVE5DanNiQzFj?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-06T01:57:03.753304"
+            "published": "2026-12-07T02:07:35.889576"
         },
         {
-            "title": "인공지능(AI)이 설계하는 동물백신…가축전염병 대응 새 길 열린다",
+            "title": "제이엘케이, 독자 영상분석 기술로 차세대 의료 AI 경쟁력 강화",
             "points": [
-                "AI를 활용해 가축 전염병 대응을 위한 동물 백신 및 항원을 설계하는 바이오-AI 융합 기술의 실현을 보여줍니다.",
-                "디지털 기술이 제약 및 백신 개발 주기를 획기적으로 단축시켜 보건·안전 분야의 난제를 해결하는 실질적인 가치를 입증하고 있습니다."
+                "의료 AI 분야에서 독자적인 영상 분석 기술을 고도화하며 정밀 진단 능력을 향상시켰습니다.",
+                "방대한 의료 데이터와 고도화된 컴퓨터 비전 기술을 결합하여 실제 임상 현장에서의 진단 효율성을 극대화하고 의료 AI 시장에서의 글로벌 경쟁력을 다지는 중요한 진전입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15eXY4MFpvSGx0UEVINnFpQ0ttSG9nOFBNZFcxdzlsLWxaYWxkdW1KUGg4X3RRMkwwLUNqV04wNnBkeDlYTXh4eFJZT2NmV2tZbTNqbThDMTNwWTF0NzlDSTVEU08?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTGY5RHotTTVIVjhuVE1vT1VzQWhDZGJjbjlhVmdBYkNBQ3NoSVJBdnNDNm9XTUxaN2h6ZG5kYl9jcnVEZHlQUWRqN0JYVF9ibWt2N1NvbzhjWHVIM2xLNNIBeEFVX3lxTE41YzNFVzMtSEhabGRNT2ZGWEx4aDRRT0RMSDBGdW05YldxSFpwMGhTUVdZRjN6ZjVreHNKaXFody1JVm5EaW1kR2xfcE43WVAwcEFEY3ZYMlUyZUdxd3d6dUNKOC0xQmRCUmoxNGZfdjRqdGxBM1QzcQ?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-06T01:57:03.753304"
+            "published": "2026-12-07T02:07:35.889577"
+        }
+    ],
+    "IT_Biz": [
+        {
+            "title": "SK하이닉스·TSMC, 엔비디아 의존 줄이기…젠슨 황 사태 여파 - 이데일리",
+            "points": [
+                "글로벌 반도체 생태계의 핵심인 SK하이닉스와 TSMC가 엔비디아 의존도를 낮추는 공급망 다변화 전략을 추진하며 산업 전반에 큰 파장을 일으키고 있음",
+                "AI 반도체 시장의 독점력 구조 변화와 주요 제조사들의 리스크 관리 행보를 보여주는 중대한 경제/기술 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMElfdHN1WS0tSVB6TUhtNzFEMHp2V0h3dldLX0NiMDVlcVZ0MWVXUi14akdUU1NPV2JaOVVnRkFrbnhjT0UxYXFHV0ZxOTc4MVJkWlhDSWxEMXNEd2NmUlNrM0VVNmxsMVhwLWM0eUxORFl0eWVZVTVwb1NqT2NMaQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-07T02:07:45.402241"
+        },
+        {
+            "title": "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데 - 매일경제",
+            "points": [
+                "가상자산 시장 전반에 큰 충격을 준 비트코인 폭락 사태로, 주요 투자자와 시장 참여자들의 대규모 포지션 정리를 다룸",
+                "글로벌 금융 시장과 암호화폐 생태계의 거시경제적 변동성을 보여주는 대표적인 경제 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOEFSTGI1dU9OZmp3bFJ2Z1BpTFlRcy0wX2M3Y1R6UlV0cWhOWHlEVTl1TnZTQzN1U2xXVGVNZU5GQWl3NjU4VnNfUTZKV2gwREE?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-07T02:07:45.402247"
+        },
+        {
+            "title": "[르포] AI가 로봇 동선 짜고, 택배 상자 크기까지 결정… 아마존 로보틱스 물류센터 가보니 - Chosunbiz",
+            "points": [
+                "세계 최대 유통 기업 아마존이 물류 혁신을 위해 AI와 로보틱스를 결합한 차세대 물류 시스템을 전면 도입하는 현장을 보도함",
+                "제조 및 유통 물류 산업에서 인공지능이 가져오는 자동화와 생산성 혁신의 방향성을 제시하는 핵심 IT Biz 소식임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmFKTnNlRmZpY1dnSjR2eWt5UVVFYWhYN3RTUndYWVRlMmJvaHZqQjUyNUpWd2hyRWZ1Z0JRdW04OThyOVJxdDZON05MRzdxVW41SDctQ29hcjI4amotSy12R0MtbFNmSkpBcDM2djA4YVJQSUVraVlvcmtQSUxlczNn0gGWAUFVX3lxTE9ZUndPdTBiSTVnZ1UtZkM5Y0VaX3VSWG4yS0YzUHlUQ3haUjNnRGpHYk44am1VOXJJVXAtbUd0SlE1UzFubnFpN1BBbURkT3FaVi1XZG53NjVGME9mVDgxMXl0YzI0UF9EUTQwMmdYWV80WW1jR20xeWVnRFN2T25fVFNmQ2Z0TFhMbUlMSFQxNzVVODRvdw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-07T02:07:45.402249"
+        },
+        {
+            "title": "中, 인공위성서 무기 쏴 미사일 요격 시도…‘스타워즈’ 현실로? - 조선일보",
+            "points": [
+                "중국이 우주 공간의 인공위성을 활용한 미사일 요격 및 무기 체계 실험에 나서며 글로벌 안보 및 우주 기술 경쟁을 심화시킴",
+                "미·중 간의 우주 패권 경쟁과 첨단 방위 산업 기술의 판도를 바꿀 수 있는 중대한 지정학적/기술적 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3lKSEhpaW1YZUtOelRXQTZGc01jQzRsZnY5S2R0R2JaeXdsQW9lQ2tzOWlpTF9OODh3N19Hb0owdGRITlNIaWVYd3BlZFZVWkJXYlZ6T0RpWUFNUW5zSExGblVTNUNmTGRIRE1uY1lqZ1pVMEFNMHozSDJBajNZejM4TQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-07T02:07:45.402250"
+        },
+        {
+            "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단 - 노컷뉴스",
+            "points": [
+                "글로벌 배터리 선도 기업인 LG에너지솔루션이 외부의 사이버 공격 대응을 위해 전사 시스템을 차단한 대형 보안 사고임",
+                "주요 첨단 제조업의 사이버 보안 리스크 관리와 기간산업망 보호의 중요성을 일깨우는 중대한 산업계 이슈임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WNmt6RUZod1ZxbVFDbzRYRDFrR1Zzd3lQRklRVWtoaV9BMWQ4ZkZnclczTU9VaThrWE5aN0JsdHlfY2k1N3FrNzVJdU5qaFZ0ZHc?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-07T02:07:45.402251"
+        }
+    ],
+    "Economy": [
+        {
+            "title": "LG에너지솔루션 \"글로벌 생산활동 중단…외부 사이버 공격 확인\" - 연합인포맥스",
+            "points": [
+                "글로벌 배터리 선도 기업의 생산 중단 및 사이버 공격 피해로 공급망 전반에 미치는 파급력이 큼",
+                "글로벌 IT 및 제조업 보안의 취약점과 이에 따른 경제적 손실 우려를 시사함"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdThPSllpYVdTYTRNcFQ2T1hDS2gzYjhxV3NCcGtiaEQ4OGdBOUdrNE1wY0NPMjZxOHd2SE5CUkpxemVXMk11bG9DYU9GTi1SZl9lVDNtNTUyVjVkT1lESnBfNUVkTllMZHdIeTFFMk_SAXRBVV95cUxPR1Z6ZHQtRmJkU1lPVmR5NWhoRkEzWThvVDJHTXlLVFhZTEFtZ25Cd3N2VzcxWVlUcGljMVUzNy02UnBuSXl6WjVvTFpLWVllMUNjVDRfZl9DYVBYeGdrbk85RWNBdmM4MU9BMkRpMUpRR04wMQ?oc=5",
+            "category": "Economy",
+            "published": "2026-12-07T02:07:54.662232"
+        },
+        {
+            "title": "미 법무장관, ‘젠슨황 리스크’ 방어…“범죄혐의 조사 아냐” - KBS 뉴스",
+            "points": [
+                "글로벌 AI 반도체 패권을 쥔 엔비디아 CEO 관련 이슈로 IT 및 금융 시장 전체에 지대한 영향력을 가짐",
+                "미국 정부 고위 당국자의 공식적인 리스크 방어 발언으로 글로벌 증시 불확실성 해소에 기여"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaa21FajY0Z1B3U01mWVhyaG9QUVNmLWNnemlDY2RZUnBNNEUtQlNMV09Pa3ktaGkyTDdUQ1RpTF9QS0kzNE12dUpYd1FUUTIwcjZGRFVaWVFTUnM?oc=5",
+            "category": "Economy",
+            "published": "2026-12-07T02:07:54.662239"
+        },
+        {
+            "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\" - JTBC",
+            "points": [
+                "미국 차기 행정부 정책 방향 및 연방준비제도(Fed)의 통화정책 독립성에 대한 중대한 정치·경제적 이슈",
+                "글로벌 환율, 금리, 자산 시장 전반에 즉각적인 변동성을 유발할 수 있는 파급력 강한 발언"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
+            "category": "Economy",
+            "published": "2026-12-07T02:07:54.662240"
+        },
+        {
+            "title": "코스피, 반등 지속 시험대…美 기준금리, 소비자물가 발표되는 ‘수퍼 목요일’이 관건 - Chosunbiz",
+            "points": [
+                "미국의 핵심 경제 지표(CPI) 발표와 기준금리 결정이 맞물려 국내 증시 및 글로벌 금융시장의 향방을 결정할 중요 이벤트",
+                "국내 투자자 및 글로벌 거시경제 분석가들이 주목하는 주간 최대의 경제 뉴스"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnYzRW1Rdmh5aXNfdkRBejdjSlEwR3lLdUZseWxmemVFaEthRGczVE5peWNlekRmOXVpUHZOcHBBOFR4S2NRXzhuUFYyYjUycnR1Z0o0RFBzV0YzR0dkRVhIWkNjSEVOTkJOMm5pNzR5VjkzOTE3bzIwbm5CcWN5a1luYTM1aTRr?oc=5",
+            "category": "Economy",
+            "published": "2026-12-07T02:07:54.662241"
+        },
+        {
+            "title": "중국 훔쳐갈라‥\"미 AI기업들, 정부 요청에 암호학 연구 중단\" - MBC 뉴스",
+            "points": [
+                "미·중 기술 패권 경쟁 속에서 AI 및 암호학 분야의 국가 안보적 조치를 다룬 중대한 국제 이슈",
+                "글로벌 빅테크 기업들의 연구개발 방향과 국가 간 기술 통제 정책의 변화를 보여주는 핵심 사례"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRMzJUejdDM1gxZVJkUXE5b3ZaOGo3R2pUcTZBSEtCV19nX2xVV01Tc2F4VEdENTZFbVRSLVJOT0FNZ0VzSGhOeFdNZnhuSHZhb3dqSDFuTUpTa2VpTmNZYjh5bHl6S2FNREZTeWtjYWYtQ2Vf0gF0QVVfeXFMTl93dTc3QXdPamhORHpKMG5SSVVJZXg0SkdCTklLM0RRSTVpUzN4OTVIRnMtUjdoZjViT3hoRHhjMWxkaGEyNXYwQlNzTUpWNzZjYUk5UzZHTEliWGFnaUV2bXI1VS15RjE5RGY0N2ctY3o3WEM?oc=5",
+            "category": "Economy",
+            "published": "2026-12-07T02:07:54.662242"
+        }
+    ],
+    "World": [
+        {
+            "title": "미군 “오만만서 ’이란 봉쇄 위반’ 유조선 1척 무력화“ - 연합뉴스TV",
+            "points": [
+                "중동 지정학적 리스크와 직접적으로 연관된 중대 군사·외교적 사건입니다.",
+                "오만만에서의 유조선 무력화 조치는 글로벌 에너지 공급망과 국제 원유 가격에 지대한 영향을 미칩니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZm1KMUkyUnVNR0h2TGc2emlpanJWZXNZaFJtYTdnaEpwc0hrRk43WEpyemwzZ0lvb2d6N1Q0UHc5YVYxbk1pZFlCRzRmV0Fhc3dxelVmYm5KTWVHLVY3ZlJvMjU0Y3M?oc=5",
+            "category": "World",
+            "published": "2026-12-07T02:08:03.526700"
+        },
+        {
+            "title": "美공화·민주, '이란 공격 제한' 조건으로 국방예산 증액 논의 - 뉴스1",
+            "points": [
+                "미국 초당파적 합의를 통해 중동 정책과 대규모 국방 예산 편성에 직접적인 변화를 예고하는 정책 뉴스입니다.",
+                "미국의 대외 군사 개입 전략과 의회의 예산 통제권 행사에 중대한 전환점이 될 수 있습니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ocEt1Y0h0MFNKTlpsSmNGQURCbmF4dzZfRjMwc243OERHOUFrdEJtWV95d3M2d3pNbUUzYXhhVmo5SGtkN2h6YTk0R2JhYmZzNDRXYWVQTmI?oc=5",
+            "category": "World",
+            "published": "2026-12-07T02:08:03.526707"
+        },
+        {
+            "title": "이스라엘 아이젠코트, 연정 구성…네타냐후 퇴진 가시화 - 한겨레",
+            "points": [
+                "중동 정세의 핵심 축인 이스라엘의 정권 교체 및 정치 지형 변화를 다룬 최고 수준의 국제 뉴스입니다.",
+                "네타냐후 정권의 퇴진 가능성은 향후 팔레스타인과의 전쟁 및 중동 평화 협상에 결정적인 변수로 작용합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5",
+            "category": "World",
+            "published": "2026-12-07T02:08:03.526708"
+        },
+        {
+            "title": "미군, 81년 만에 총살형 집행…‘테러 선전 이용될 *우려도* - 한겨레",
+            "points": [
+                "미국 군사 사법 역사상 81년 만에 재개된 사형 집행으로 전 세계 인권 및 법조계의 이목을 집중시킨 사안입니다.",
+                "군사 재판과 사형 제도의 정당성, 테러리즘 연루 범죄에 대한 국가적 대응 방식을 보여주는 중대 사건입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1abS1HNVNjM2t0d0FRc2hnTHpJaEtTMXdtUDdyWkdINVJnTlJIRG9JZTZZaFZ1OTYxQ3dtT0ZJTHpmRVZpUnZtajRMbEhzd0ZMalZtYzZvTXhyQlRTTE4zUEFRYmk2X3Q3Tk5zR0pYTQ?oc=5",
+            "category": "World",
+            "published": "2026-12-07T02:08:03.526709"
+        },
+        {
+            "title": "나이지리아 무장 공격 사망자 80명으로 늘어…“대부분 기독교인” - VOA 한국어 홈페이지",
+            "points": [
+                "아프리카 대륙 내 종교적·민족적 갈등으로 인한 대규모 인명 피해를 다룬 국제 시사 뉴스입니다.",
+                "국제 사회의 인도주의적 대응과 아프리카 지역 안보 불안정을 가늠할 수 있는 주요 지표입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Qalg0ajljOWZoSGhITmpibF9MWXFLbW1oNUhyTGhJalRtdk1pU3VTTmpQSldTR01QVk5GWV9mMzl6cHFIaFp3VnYyMEd5M1Fh0gFTQVVfeXFMTWgxVzZsWUxiUHdpbHBURmpGOGs3amJ1LVFWcHJvT2ZpY04wc0lHNW9oaWJqcEtrSng3T09pc2ZjMTNMSUU5NFJBV01LNTFuLW5YSU0?oc=5",
+            "category": "World",
+            "published": "2026-12-07T02:08:03.526710"
         }
     ]
 }
