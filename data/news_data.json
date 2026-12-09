@@ -1,106 +1,54 @@
 {
     "AI_Tech": [
         {
-            "title": "KT, 엔비디아와 피지컬 AI 겨냥한 6G 기술개발 맞손",
+            "title": "KT, 엔비디아와 AI 기반 6G 기술개발 협력",
             "points": [
-                "국내 통신 빅테크인 KT와 글로벌 AI 하드웨어 선두 주자인 엔비디아가 손잡고 미래 인프라를 구축하는 중대한 협력 소식입니다.",
-                "AI가 로봇이나 자율주행 등 물리적 실체와 결합하는 '피지컬 AI' 시대를 대비해 6G 네트워크와 GPU 기술을 융합하는 핵심 기술적 돌파구를 제시합니다."
+                "글로벌 AI 반도체 패권을 쥔 엔비디아와 국내 대표 통신사 KT가 손을 잡고 차세대 네트워크 기술인 6G 분야에서 협력한다는 점에서 파급력이 매우 큽니다.",
+                "AI와 통신망을 결합하는 지능형 네트워크 구현을 앞당기고, 향후 글로벌 통신 표준 경쟁에서 우위를 점할 수 있는 핵심 기술적 돌파구를 마련할 것으로 기대됩니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TWTY1dmh3a05nR0pFRWlMclFsTUpTM2VtUGF2MURrZFBJczF0STRaRXBNZG1FajdvYmNWTWVTQ2dYM0lTQWluNk1HM2ttNktiX3BWeFF2SDgwZWRNMkp0M29pRE0?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEV2ZJaEZFeDZTN05DRVI1cDhJWTVESHZaWnBXOEdZUmpBQVBKRU9ndHpJcXhqclVlQ1RlemlPLXNQRHc0X1RobDBxSVRWOFh5NmJv?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-08T06:55:29.451609"
+            "published": "2026-12-09T05:10:30.325225"
         },
         {
-            "title": "KAIST, AI는 왜 엉뚱한 답을 할까…답을 만드는 ‘판단 경로’ 찾았다",
+            "title": "美 NSA, AI 암호 해독 연구 제동설 일축…\"기술 발전 늦추지 않아\"",
             "points": [
-                "국내 최고 명문 연구소인 KAIST에서 생성형 AI의 고질적인 문제인 환각 현상(할루시네이션)의 원인을 추적할 수 있는 기술을 개발했습니다.",
-                "AI의 '블랙박스'로 불리던 의사결정 경로를 역추적함으로써, AI 모델의 신뢰성과 안전성을 획기적으로 높일 수 있는 학술적·기술적 진전입니다."
+                "미국 국가안보국(NSA) 등 주요 안보 기관과 글로벌 AI 빅테크 기업들이 얽힌 'AI 기반 암호 해독 및 보안 규제' 이슈는 전 세계 AI 업계의 최대 관심사입니다.",
+                "AI 기술의 급격한 발전이 국가 안보에 미치는 영향과 이에 대한 정부의 개입 방향을 가늠할 수 있는 중대한 정책적·기술적 전환점을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZ1RMeUIyQkZkdHN6bGxEQjk0cF84b2dBNEFBNktnWEhmWEJmcWpPLXV3a2hCWVg5Rjk2OTNQZ19UX3lqMHFNSTRVNnNOYjhSZkFTWDhmZE9FZ3V6Y3VsZTd1ZW5YUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55SC1uSmtMNFpvNm0zb0oyT0pYajhKT1RSR2F1MEM5cHNtVG9tZ3pKbkFrWGNDOXJiWml6aWNqVW9xeGwwVlcwTi12R3ZWQW4wMlhpZXlsazhMSk5nQXdHQg?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-08T06:55:29.451618"
+            "published": "2026-12-09T05:10:30.325234"
         },
         {
-            "title": "AI 기술에 국가안보 규제 검토하는 미국…민간 연구 자율성 위축 우려",
+            "title": "LG유플러스, 6G 시대 청사진…자율 통신망·피지컬 AI 기술 공개",
             "points": [
-                "글로벌 AI 기술 패권의 중심인 미국의 국가 정책 변화를 다룬 메이저 안보/기술 뉴스입니다.",
-                "AI가 국가 안보에 미치는 영향이 커짐에 따라 정부 차원의 규제가 민간의 혁신과 연구 자율성에 어떤 파장을 낳을지 가늠할 수 있는 중요한 지표입니다."
+                "국내 주요 빅테크 기업이 차세대 6G 네트워크와 물리적 세계와 상호작용하는 '피지컬 AI'의 융합 청사진을 구체적으로 제시했습니다.",
+                "단순한 소프트웨어 AI를 넘어 현실 세계의 모빌리티, 자율주행, 스마트시티 등에 직접 적용되는 실질적인 기술적 진화를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yZHFpaW10M1U1VGZ4UmYybFUtdHg0OGtQdXZaUkMyRnB6VDlONU51NWFSSWdTR2FlMnd6a1hQZXBaTUZlVG1udFNIUXhrNlJXV0tCQXFMYzlBSjB6dnNFSTBmWkd1NTV5Yjh5RzdHYzZZajQy0gF0QVVfeXFMTXJkcWlpbXQzVTVUZnhSZjJsVS10eDQ4a1B1dlpSQzJGcHpUOU41TnU1YVJJZ1NHYWUyd3prWFBlcFpNRmVUbW50U0hReGs2UldXS0JBcUxjOUFKMHp2c0VJMGZaR3U1NXliOHlHN0djNllqNDI?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNllibEFsS25oMktybjVvUVpoZzMtZjhnLWlqS3Y3YnE2bkZGZXBxNGJhSWhWdEZfU2tha0UyYVE2VXlmb3N2b1VMZkZVbEpjT2dSMXI4SlA0emlBT2JPcUgyOFk0V2l1cmhZ0gFvQVVfeXFMT2VvNHhidGY5a0ZlLU9mbExBMHpoc0QzNGZqQkctSHFaZWZqX2d2R3JhM0k2ZnFYdXNZRTRGLTg4aXlKbjFvdnNHTy1vTXRjOGhyNHkydzc0cWpmMHRNMWhadnhYSnlUS0F2MWdhS1hR?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-08T06:55:29.451619"
+            "published": "2026-12-09T05:10:30.325235"
         },
         {
-            "title": "AI로 신약 개발 난제 푼다…정부, 핵심 기술·연구역량 결집",
+            "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
             "points": [
-                "국가 차원에서 바이오와 AI 기술을 결합하기 위해 대규모 역량을 결집하는 범정부적 차원의 거대 프로젝트 뉴스입니다.",
-                "막대한 시간과 비용이 드는 전통적 신약 개발 과정을 AI 알고리즘을 통해 단축시키며, 제약·바이오 산업 전반의 패러다임 전환을 이끌어낼 수 있습니다."
+                "챗GPT의 강력한 경쟁자인 오픈AI의 대항마 '앤트로픽(Anthropic)'이 AI의 암호 해독 활용을 선제적으로 금지하며 안전 장치 강화에 나섰습니다.",
+                "AI가 악용될 경우 발생할 수 있는 보안 리스크를 통제하기 위해 최고 수준의 AI 연구소가 내린 자발적 규제 조치로, 향후 글로벌 AI 안전성 표준에 큰 영향을 미칩니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40UjBrd1N5Qll1U0FhLXI3dmNLVHRWY0J2OVFkd2R5WjRhMlZZTWJlN21Yb1V5b3NMUU54RFpqaHJOaEp3eU1TRl9QZEFLM0NfZldiU2wwM2h1djNKTDkyc3p1RnpPZw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbm45WVluMGx1cTVqaUdXbXkyYU13aWp4QzdSZHJ0X0stVHpWcC1tWHdqcnBoUHpuRDJITDQ2MWVEZTNhbTR2akU0Q1JjVG1Idnc?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-08T06:55:29.451620"
+            "published": "2026-12-09T05:10:30.325236"
         },
         {
-            "title": "이노션, ‘생성형 AI 검색 최적화GEO’ 사업 본격 확대",
+            "title": "네이버·SK하이닉스·SKT, '기술·연구임원' 비중 40% 돌파",
             "points": [
-                "현대자동차그룹 계열사인 이노션이 전통적인 SEO(검색엔진 최적화)를 넘어 AI 시대에 맞춘 GEO(생성형 AI 검색 최적화) 비즈니스를 본격화한다는 소식입니다.",
-                "챗GPT나 퍼플렉시티 등 생성형 AI가 정보 검색의 주류로 떠오름에 따라, 마케팅 및 기업 디지털 전략 분야에 실질적인 비즈니스 모델 변화를 보여주는 대표적 사례입니다."
+                "네이버와 SK 등 국내 대표 AI 빅테크 기업들이 경영진의 대다수를 R&D(연구개발) 및 기술 전문가로 채우며 체질 개선에 나섰습니다.",
+                "단순한 이윤 창출을 넘어 초거대 AI와 반도체 등 핵심 기술력 확보가 기업의 생존을 좌우하는 현세대 AI 글로벌 트렌드 속에서 국내 대기업의 전략적 방향성을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcHFMSHJDYkRzX2o1a01oSkF5dUxxRHBVaktQdXloMlZxS3I1SG55Nzd0dV83Y3lLM2taMFFmT2JsQ2tTVm1EdzUxS09ZVzJTRjc1MGNWaHIta2FWRXBSekE0cGloOVlqTEVtWUpmT0dnNFdhRmtkM0kyOHYwXzB0ZHo0R2s2cnRJbUFWRU9DOEZmR0RKZ2kwUFBnNGlrQnc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NTFZGZGc4aFJrSkdKclNnMjJqbE9qM21QVmZvZEJkV0J4ejgtUkc0Nnc3Z1RyaUhJLUdja3I2VkhxRU95MjRUVXoyNFA2Q0JTTkVWUFEyZVFZQ1NkZWlZY1BESzM4M0RnR1VkcTR6clg?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-08T06:55:29.451621"
-        }
-    ],
-    "Economy": [
-        {
-            "title": "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함 - 연합뉴스TV",
-            "points": [
-                "국내 대형 핀테크 플랫폼에서 대규모 금융·민감 정보가 유출된 초대형 보안 사고로 사회적 파장이 큼",
-                "계좌번호와 주민등록번호 등 핵심 개인정보가 포함되어 향후 금융 보안 규제 강화 및 기업 책임론 확산 예상"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sN3NmUzhLVXZ3Z0NwdjBnWmFta1Y0QXdtVTZLcVVqN1o1QUVianZwOU1ldVJ3Tlc4UkI0TTlkRDNXS01HeEZvSnFXOEVmaGJOekZveXdSZFcxalN3b190cWhEQ1VtX3M?oc=5",
-            "category": "Economy",
-            "published": "2026-12-08T06:55:43.643626"
-        },
-        {
-            "title": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다 - KB Think",
-            "points": [
-                "국가 재정과 공적 연기금을 연계하여 미래 성장 산업에 대규모 자본을 공급하는 국가적 경제 정책 변화",
-                "한국 경제의 체질 개선과 첨단 산업 투자를 위한 새로운 금융·자본시장 인프라 구축의 신호탄"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1d1B5cW85V29OWFFjQU41NXJrel9RV0pzSEM1eklIdkNnaEZSbU5HOXVWTzM5MEJlZUx4OWxNWnpvdEVLZHlKMy1EaVFwSzZyTkNQT1dyeFpUeDU5LTk4Y2s5RWpEZUwwTUhVMmJDV1pvQQ?oc=5",
-            "category": "Economy",
-            "published": "2026-12-08T06:55:43.643633"
-        },
-        {
-            "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀 - 한국경제",
-            "points": [
-                "글로벌 혁신 기업인 테슬라와 스페이스X의 합병 불발로 세계 자본시장에 즉각적인 충격 발생",
-                "두 빅테크 기업 간의 기업가치 산정 이견과 향후 글로벌 모빌리티·우주 산업 판도에 미치는 영향 큼"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
-            "category": "Economy",
-            "published": "2026-12-08T06:55:43.643634"
-        },
-        {
-            "title": "엔비디아 급락에 삼전닉스도 ‘휘청’…코스피 장중 5100선 후퇴 - 매일경제",
-            "points": [
-                "글로벌 AI 반도체 대장주 엔비디아의 주가 급락이 국내 증시(삼성전자·SK하이닉스)와 코스피 지수에 직접적인 하방 압력으로 작용",
-                "글로벌 반도체 공급망 및 AI 투자 열풍의 변동성에 국내 증시가 민감하게 연동됨을 보여주는 대표적 사례"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XZHJweEgxV2NHMVhvdjR0VVB5MlRIR3dfV2V4TlktRzREY2hDaTZuSjNMQTh6d29FcjlUTVpkVzE2M01rT3diQUo4bTRFMFFrV1E?oc=5",
-            "category": "Economy",
-            "published": "2026-12-08T06:55:43.643635"
-        },
-        {
-            "title": "\"앤트로픽·구글도 중단\" 美안보국 'AI 암호 연구' 제동…中 웃고 있다? - 머니투데이",
-            "points": [
-                "미국 국가안보국의 규제로 인해 주요 빅테크(앤트로픽, 구글 등)의 핵심 AI 암호 연구가 중단된 지정학적 이슈",
-                "AI 패권 경쟁 속에서 국가 안보와 기술 혁신 간의 충돌을 보여주며 글로벌 AI 산업 생태계에 큰 파장 예고"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZcXFQcUNWSl92Y09lTURsdXhsX1ZGUzdZUkd0X3hsZU93RDF4anctajZIc0VLN001WmFaWE1vSDJLQVVFLTRQR0FIV21feUZHTkt6MEtIdXFOU0tYMzZPOEEtaG5aWXfSAWxBVV95cUxQQU9CaDcweWpsbThfejJpMG02RmNHTDAzS3AxcVJLeThmQ1ByU0xxZXF1b3FPWm1FT3Z4Nm5BTUZXVU5SYlgxNFIxTlBGdmNPd3NCdkVHOUZ4dGxCZnF2UWNMRVRFNHVhMHFkNGE?oc=5",
-            "category": "Economy",
-            "published": "2026-12-08T06:55:43.643635"
+            "published": "2026-12-09T05:10:30.325237"
         }
     ]
 }
