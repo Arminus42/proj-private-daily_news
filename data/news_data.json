@@ -1,54 +1,54 @@
 {
     "AI_Tech": [
         {
-            "title": "KT, 엔비디아와 AI 기반 6G 기술개발 협력",
+            "title": "연세대, AI-RAN 기술 실증 및 6G 국제 공동연구 주도",
             "points": [
-                "글로벌 AI 반도체 패권을 쥔 엔비디아와 국내 대표 통신사 KT가 손을 잡고 차세대 네트워크 기술인 6G 분야에서 협력한다는 점에서 파급력이 매우 큽니다.",
-                "AI와 통신망을 결합하는 지능형 네트워크 구현을 앞당기고, 향후 글로벌 통신 표준 경쟁에서 우위를 점할 수 있는 핵심 기술적 돌파구를 마련할 것으로 기대됩니다."
+                "연세대학교가 주도하는 AI-RAN(인공지능-무선 접속망) 기술 실증 및 6G 국제 공동연구로, 차세대 통신 인프라와 AI의 결합을 이끄는 핵심 글로벌 연구 소식입니다.",
+                "통신망 운영에 AI를 도입하여 효율성을 극대화하고, 향후 6G 표준 선점을 위한 기술적 돌파구를 마련한다는 점에서 산업적 파급력이 큽니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEV2ZJaEZFeDZTN05DRVI1cDhJWTVESHZaWnBXOEdZUmpBQVBKRU9ndHpJcXhqclVlQ1RlemlPLXNQRHc0X1RobDBxSVRWOFh5NmJv?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LRUF0RzFJdFZCRmxwdkRzcG9uZmN3T25JUWlFeUVwN0Q3Wk9QSEJXR1M1RENoUC1laWhFcGRFTzVVTERHS1RJWnQ5UlJTc2lHNWZLb0x3WEZBRXNKWE5KemowbXVrX1Z2alB2RGdOTnM?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-09T05:10:30.325225"
+            "published": "2026-12-10T09:03:58.117702"
         },
         {
-            "title": "美 NSA, AI 암호 해독 연구 제동설 일축…\"기술 발전 늦추지 않아\"",
+            "title": "[AI 이슈] \"AI가 연구 제안서 작성하고 AI가 연구 평가하는 시대\"…유럽연합, 과학 연구비 지원체계 재검토",
             "points": [
-                "미국 국가안보국(NSA) 등 주요 안보 기관과 글로벌 AI 빅테크 기업들이 얽힌 'AI 기반 암호 해독 및 보안 규제' 이슈는 전 세계 AI 업계의 최대 관심사입니다.",
-                "AI 기술의 급격한 발전이 국가 안보에 미치는 영향과 이에 대한 정부의 개입 방향을 가늠할 수 있는 중대한 정책적·기술적 전환점을 보여줍니다."
+                "유럽연합(EU)이 과학 연구비 지원 체계 전반에 AI를 도입하여 제안서 작성부터 평가까지 자동화하는 방안을 검토하는 대형 정책 및 기술 트렌드입니다.",
+                "AI가 단순 보조 도구를 넘어 학술 연구 생태계의 의사결정 구조까지 깊숙이 파고드는 패러다임의 전환을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55SC1uSmtMNFpvNm0zb0oyT0pYajhKT1RSR2F1MEM5cHNtVG9tZ3pKbkFrWGNDOXJiWml6aWNqVW9xeGwwVlcwTi12R3ZWQW4wMlhpZXlsazhMSk5nQXdHQg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYXzlteVBhUTRPOG9hMjkwNGg3SzJGY2Njay02WldRZ2NmR2xQYzVneWtsaEhpeG1mU0xzQ1p1TVVVdHRfdVFBc01rZEtoWHk5SGJpWDBiMk41NFlGOXZVUGREcVJyWXM?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-09T05:10:30.325234"
+            "published": "2026-12-10T09:03:58.117708"
         },
         {
-            "title": "LG유플러스, 6G 시대 청사진…자율 통신망·피지컬 AI 기술 공개",
+            "title": "[AI 산업·경제·기술 심층분석] AI 검증기술 선점이 세계 생성형 AI 시장의 판도를 바꾼다",
             "points": [
-                "국내 주요 빅테크 기업이 차세대 6G 네트워크와 물리적 세계와 상호작용하는 '피지컬 AI'의 융합 청사진을 구체적으로 제시했습니다.",
-                "단순한 소프트웨어 AI를 넘어 현실 세계의 모빌리티, 자율주행, 스마트시티 등에 직접 적용되는 실질적인 기술적 진화를 보여줍니다."
+                "생성형 AI의 폭발적 성장 이면에 필수적인 'AI 검증 및 신뢰성 기술'의 중요성을 다룬 심층 분석 뉴스입니다.",
+                "할루시네이션(환각 현상) 방지, 보안, 윤리적 검증 등 AI 안전성 확보가 향후 글로벌 AI 시장의 주도권을 가를 핵심 열쇠임을 시사합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNllibEFsS25oMktybjVvUVpoZzMtZjhnLWlqS3Y3YnE2bkZGZXBxNGJhSWhWdEZfU2tha0UyYVE2VXlmb3N2b1VMZkZVbEpjT2dSMXI4SlA0emlBT2JPcUgyOFk0V2l1cmhZ0gFvQVVfeXFMT2VvNHhidGY5a0ZlLU9mbExBMHpoc0QzNGZqQkctSHFaZWZqX2d2R3JhM0k2ZnFYdXNZRTRGLTg4aXlKbjFvdnNHTy1vTXRjOGhyNHkydzc0cWpmMHRNMWhadnhYSnlUS0F2MWdhS1hR?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtc21MdUxfRDFSREhhcWstSEcxNDQzUWhva2pFOXY1Qi1tVkJjcDlJNEVqQ0JSMnpQd3UybGdDX25nZjlPUWl1WXk5QlZ0QjBFQ1pZdXN1aFZnQk9FdWRXWXo5MnpSUWxjcmNmTG1FS1E?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-09T05:10:30.325235"
+            "published": "2026-12-10T09:03:58.117708"
         },
         {
-            "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
+            "title": "70조원 시장 온라인 불법 도박 사이트, AI로 잡는다... KAIST·강원랜드, 추적 기술 고도화로 탐지 3.8배 증가",
             "points": [
-                "챗GPT의 강력한 경쟁자인 오픈AI의 대항마 '앤트로픽(Anthropic)'이 AI의 암호 해독 활용을 선제적으로 금지하며 안전 장치 강화에 나섰습니다.",
-                "AI가 악용될 경우 발생할 수 있는 보안 리스크를 통제하기 위해 최고 수준의 AI 연구소가 내린 자발적 규제 조치로, 향후 글로벌 AI 안전성 표준에 큰 영향을 미칩니다."
+                "KAIST와 강원랜드가 협력하여 대규모 온라인 불법 도박 사이트를 AI 기반 추적 기술로 탐지 효율을 3.8배 끌어올린 실질적인 기술 적용 사례입니다.",
+                "고도로 지능화되는 사이버 범죄에 맞서 AI가 사회적 난제를 해결하는 강력한 방어선 역할을 수행하고 있음을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbm45WVluMGx1cTVqaUdXbXkyYU13aWp4QzdSZHJ0X0stVHpWcC1tWHdqcnBoUHpuRDJITDQ2MWVEZTNhbTR2akU0Q1JjVG1Idnc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NRnlOTXRmNnlnUi1mb3d3T2RHSzdpeU9veEU3WlllbnpKLXVHOGxCUXQ4QU1nWmZyV3A5Q2lqZ1YzV1FUMFNib1p6ZXNXRU9Dc0RQYWUtaGNfUUhTbldFX2NBRWFHLVJ1T1Rr?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-09T05:10:30.325236"
+            "published": "2026-12-10T09:03:58.117709"
         },
         {
-            "title": "네이버·SK하이닉스·SKT, '기술·연구임원' 비중 40% 돌파",
+            "title": "서울시립대 학부생 연구 논문, 세계적 AI 학술대회 ‘AAAI 2027’ 채택",
             "points": [
-                "네이버와 SK 등 국내 대표 AI 빅테크 기업들이 경영진의 대다수를 R&D(연구개발) 및 기술 전문가로 채우며 체질 개선에 나섰습니다.",
-                "단순한 이윤 창출을 넘어 초거대 AI와 반도체 등 핵심 기술력 확보가 기업의 생존을 좌우하는 현세대 AI 글로벌 트렌드 속에서 국내 대기업의 전략적 방향성을 보여줍니다."
+                "국내 대학 학부생들의 연구 논문이 세계 최고 권위의 인공지능 학술대회인 AAAI에 채택된 쾌거를 다룬 학술 뉴스입니다.",
+                "국내 신진 연구 인력들의 AI 알고리즘 및 기술 연구 역량이 세계적인 수준으로 도약하고 있음을 증명합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NTFZGZGc4aFJrSkdKclNnMjJqbE9qM21QVmZvZEJkV0J4ejgtUkc0Nnc3Z1RyaUhJLUdja3I2VkhxRU95MjRUVXoyNFA2Q0JTTkVWUFEyZVFZQ1NkZWlZY1BESzM4M0RnR1VkcTR6clg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rcXd2WmtaeTA3R2NGZEFHcmtQYkcyaFRMTUpRd0FBMEtyWWVZam1vd3A4UnVQVkJnak1ERjJwTS1Fc2ZkemZYcTdwc3JaeFZKOW1BdE5aYUFQaVN2a0pIdXdjVEJyTi1SZV9PaVJiVGs?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-09T05:10:30.325237"
+            "published": "2026-12-10T09:03:58.117710"
         }
     ]
 }
