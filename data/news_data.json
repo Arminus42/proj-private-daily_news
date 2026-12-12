@@ -1,54 +1,106 @@
 {
-    "IT_Biz": [
+    "AI_Tech": [
         {
-            "title": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락 - 조선일보",
+            "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
             "points": [
-                "글로벌 경제 및 빅테크 시장에 큰 파장을 일으키는 인프라 및 부채 위기를 다룸",
-                "영국 데이터센터 좌초 악재와 일론 머스크의 경고로 인해 미 증시가 급락하는 등 거시경제적 영향력이 큼"
+                "구글의 10년 간 의료 AI 연구가 단순한 실험실 단계를 넘어, 실제 임상 현장에서 100만 건 이상의 실명 예방 검사를 달성하며 상용화와 신뢰성을 입증한 중요한 이정표입니다.",
+                "AI가 의사의 진단을 보조해 수많은 환자의 실명을 막는 실질적인 사회적 가치를 창출하고 있음을 보여주는 대표적인 헬스케어 AI 성공 사례입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3Axb2JaaVcwU1RtVHA0YjBIWlQzb1A5WGpMVUNNRTlvMHpRcG4zRmZrRzdpVEgwWjY1Z1FwRF9zVEQzcjRPRnk4M2EyWi1RZEZiRVBQWkFldi1zX0R6Wm9kRGRjbDdkYWg4QnJNcTc4cll1czgzeXNkWXdwMWFUNUtocDlkX1dVQ0hn?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-11T10:40:00.506910"
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-12T10:46:38.978203"
         },
         {
-            "title": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다 - 매일경제",
+            "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
             "points": [
-                "글로벌 AI 반도체 시장을 독점하는 엔비디아의 대중국 수출 통제 우회 차단 전략을 다룸",
-                "AI 서버 소유권 유지라는 새로운 비즈니스 모델 도입으로 글로벌 반도체 및 IT 산업 판도에 큰 영향"
+                "단순히 사용자의 질문에 답변만 하던 기존 생성형 AI를 넘어, AI가 스스로 24시간 동안 연구하고 개발을 수행하는 자율 작업 에이전트 시대로의 패러다임 전환을 보여줍니다.",
+                "오픈AI가 불과 몇 주 만에 신모델을 연달아 공개하며 프런티어 AI 시장에서 기술 격차를 더욱 벌리고 있음을 시사합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-11T10:40:00.506918"
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNDJBVFNSYWJpdDl5bGdmMVZQUkVZTDhtRTRMMnhmUUdGNTY3Qms3TEdVUkdLTkIydGNxaGIxN2p5dnA4NTdoalJxU1RhRUZ0V0VSR0J0M1F3LTU0UkJ2emIzeHJXMk0?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-12T10:46:38.978212"
         },
         {
-            "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락 - 한겨레",
+            "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
             "points": [
-                "인공지능(AI) 산업 전반에 불거진 투자 대비 수익성 우려와 '돈가뭄' 현상을 반영",
-                "국내 대표 반도체 기업인 SK하이닉스의 주가 폭락을 통해 IT 및 증시 전반에 미치는 충격을 보여줌"
+                "미국 정부가 국가 안보와 패권 유지를 위해 핵심 AI 기술과 연구진을 사실상 국가 통제 하에 두는 '연성 국유화' 전략을 비공개로 논의하고 있다는 점에서 지정학적 파장이 매우 큽니다.",
+                "글로벌 빅테크 중심의 AI 생태계에 국가 안보 규제가 강력하게 개입하는 중대한 정책적 변곡점을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-11T10:40:00.506919"
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ccjh1SmY0WlZicUdtc25KYWtUTEl6QnhhNmgxNkhWQ2p0SFY4TG9NSTNJMzBCWl8welNXbnVKd3kwRGpURmUtenlUQmlDRnRzbmc?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-12T10:46:38.978213"
         },
         {
-            "title": "“에이스직원 복사한 수준”…슬랙·MS오피스·지메일까지 척척 ‘구글비서’ - 매일경제",
+            "title": "엔비디아 ‘6G 비전 페스트 2026’서 AI 네이티브 6G 비전 제시… 국내 AI-RAN 생태계 협력 확대",
             "points": [
-                "글로벌 빅테크 기업 구글이 선보인 혁신적인 AI 에이전트 서비스 출시 소식",
-                "다양한 협업 툴과 연동되어 업무 생산성을 극적으로 바꿀 수 있는 AI 서비스의 대중화 흐름을 보여줌"
+                "AI의 거물 엔비디아가 통신 인프라인 6G와 AI를 결합한 'AI 네이티브 6G' 청사진을 제시하며 통신 분야로 영향력을 확장하고 있습니다.",
+                "국내 AI-RAN(무선 접속망) 생태계와의 협력을 본격화함으로써 차세대 통신 표준 경쟁에서 AI의 역할이 핵심으로 부상하고 있음을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01eFdVNEFraDVwaFRZR05vVlNIS05fWEprWERIeE1ua2VERjQyaGgtNllIVjlUX1phUjRNSl9oTUE3VnNXS2V1aURRRjA0Zw?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-11T10:40:00.506920"
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlYlNFSHpuVm1XazBSQS1vSUdseFl4aGVqQW1ROGNlWldQQjk3UndoTV9rcWNmYzNlZGMtRDQtNkJ4VEtveWxjeVl4ZkdDQUl3cVhaTE5NSWF1cjgzWFNTLWlydklaMGZPYUdn?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-12T10:46:38.978214"
         },
         {
-            "title": "AI에이전트 경쟁 더 격화…앤트로픽, '클로드 듀엣' 출시하며 '가세' - 이데일리",
+            "title": "고려대 이성환 교수, '2026 운당학술대상' 받아 … 뇌파로 음성 구현하는 AI·뇌공학 연구 성과 인정",
             "points": [
-                "오픈AI, 구글에 이어 주요 AI 플레이어인 앤트로픽의 신규 서비스 출시로 AI 에이전트 시장 경쟁 심화",
-                "급성장하는 생성형 AI 및 에이전트 시장의 기술 트렌드와 업계 판도를 보여주는 핵심 뉴스"
+                "인간의 뇌파를 인공지능으로 분석해 음성으로 곧바로 구현하는 '뇌-컴퓨터 인터페이스(BCI)' 분야의 세계적인 학술적 성과를 조명합니다.",
+                "의학, 공학, AI가 융합되어 신체적 제약을 극복하게 만드는 인간 중심 AI 기술의 최전선 트렌드를 잘 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMElxRG0xcmRSWVpCYlhVUG9mWm9veHhmN3ZrQ09LWHJ4UkptMEFaVWNIVmxOdjJDaFhjT1pyQThWQ3NoM1J4My1FSXFSeWwwU0VQS1dpTHFSenZfRk1sWUQxNHFHNVdVaHRFdy1pUUtHZ1lZSmlCZE1OYWtuWkRaeQ?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-11T10:40:00.506920"
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUy1OVE9XZGQwT0Q5ZkEtSkRuMG4wdEU3QWttcUYyR1A2ejZqNzNPOFllY0RNd0NwelFJSFg5LUJjejlzNTYxZTFSM1dUUV9yVXUwaFhMeHl1ZFJuTmxmYTEtX1FtQ0s2Qm5qZi1VX0d4ZlN3VFZHaFZjdHJqODlmM9IBgAFBVV95cUxOUy1OVE9XZGQwT0Q5ZkEtSkRuMG4wdEU3QWttcUYyR1A2ejZqNzNPOFllY0RNd0NwelFJSFg5LUJjejlzNTYxZTFSM1dUUV9yVXUwaFhMeHl1ZFJuTmxmYTEtX1FtQ0s2Qm5qZi1VX0d4ZlN3VFZHaFZjdHJqODlmMw?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-12T10:46:38.978215"
+        }
+    ],
+    "World": [
+        {
+            "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합) - 연합뉴스",
+            "points": [
+                "글로벌 안보 및 경제 질서에 직접적인 영향을 미치는 일본의 대규모 방위비 증액 및 증세 정책 변화를 다룸",
+                "아시아-태평양 지역의 군사력 판도 변화와 국가 재정 정책의 전환점을 보여주는 중대한 사안"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec2VrRGJoRUxzcFVHdUl5QklDeGFxdkFSbm1XZHY2ZXg2RFU5YVNfWEJodDZPQ0I3MGx3M1EwV0VSOE9OLW1CUDF6a2g1dU9CZ1kyYWZQdV9oeWs?oc=5",
+            "category": "World",
+            "published": "2026-12-12T10:46:54.954509"
+        },
+        {
+            "title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명 - BBC",
+            "points": [
+                "세계 최대 지정학적 리스크인 우크라이나-러시아 전쟁의 중대 분수령이 될 휴전 협상 가능성을 다룸",
+                "미국 정치 변화에 따른 국제 외교 및 글로벌 경제 안보의 판도를 바꿀 수 있는 핵심 뉴스"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY1I2S1NOT1ZlLVZuR2RHLWpqNFRFalcyNjZ2SkdpU1VLSHdYTkc2cXhoRTNvY1h1eFE5Yk9adEJmdThDbzE2eE1qUU9PT0xTTjdLbUZ4TzZaVlNIM2fSAWNBVV95cUxOQndNWkI4dVNqZ1BnU29tOUZqWFB2VzFoTzFQU1BzRG1lY2V3aDBiLTRESHRYd1hBY1pfNXVzXzhDQWRsdjdQQjRZUlZiUDROSHFDYmtLNUtpWnhSbGwzVzVwR0U?oc=5",
+            "category": "World",
+            "published": "2026-12-12T10:46:54.954516"
+        },
+        {
+            "title": "中, 미중 정상회담 앞두고 미국산 수수 구매 재개 - 연합뉴스TV",
+            "points": [
+                "세계 G2인 미·중 간의 무역 관계 변화와 경제 협상 분위기를 가늠할 수 있는 중요한 경제·외교 지표",
+                "글로벌 공급망과 농산물 시장에 미치는 영향이 큰 거시경제적 뉴스"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSjI1XzhNcFBBWWN1cGYyU3dzUy1GOEtvYlkzUEhmMzh4NENZUDZRS0Mzb1Z6VWx6S2xfWG92c0ZrNmtMZTRkTGw0WnN2OFJDcVY0cXgyblRjVElUUmhLNTluODMwU1U?oc=5",
+            "category": "World",
+            "published": "2026-12-12T10:46:54.954517"
+        },
+        {
+            "title": "북한 국적자 24명 美 FBI 공개수배…가상화폐 탈취·IT 위장 취업 - 동아일보",
+            "points": [
+                "미국 연방수사국(FBI)이 국가 차원의 사이버 범죄와 가상화폐 탈취 조직을 정조준한 국제 공조 수사 건",
+                "글로벌 IT 보안 및 암호화폐 시장의 보안 리스크와 직결되는 중대한 사이버 안보 이슈"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUW9jVmloWTdDaVBmakE0UTJoelFha1B6TTZ1d2pZaG5XT3N6VmRaWGlOTHVYam9GdjhEUnFvUm4zTTVJU3pXYlZzZWdpckhQcVFmbXB6TVhLcTBqT2dFb1F5TXBGSzB5UW85ZndSUEFPTHfSAWZBVV95cUxPcEpXOXdYc1pUUkNLTlJjTzcySWVMMGJSR1MwWEZfVGpHajAyZktweTVYYVlTWHFoV3BNdk5EaEczQXN4SG5fNWpXWEp6VFZqVzZGMVVGZFRQQkZINmFVbDE1ZmIzTEE?oc=5",
+            "category": "World",
+            "published": "2026-12-12T10:46:54.954518"
+        },
+        {
+            "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대 - 조선일보",
+            "points": [
+                "중동 정세의 핵심 인물인 네타냐후 총리의 정치적 변화와 이스라엘 내부의 중대한 정치적 전환점을 다룸",
+                "중동 지역의 장기적인 전쟁 종결 가능성과 국제 외교 지형 변화에 미치는 파급력이 큼"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5",
+            "category": "World",
+            "published": "2026-12-12T10:46:54.954519"
         }
     ]
 }
