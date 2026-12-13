@@ -1,106 +1,106 @@
 {
-    "AI_Tech": [
+    "IT_Biz": [
         {
-            "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+            "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배 - 이데일리",
             "points": [
-                "구글의 10년 간 의료 AI 연구가 단순한 실험실 단계를 넘어, 실제 임상 현장에서 100만 건 이상의 실명 예방 검사를 달성하며 상용화와 신뢰성을 입증한 중요한 이정표입니다.",
-                "AI가 의사의 진단을 보조해 수많은 환자의 실명을 막는 실질적인 사회적 가치를 창출하고 있음을 보여주는 대표적인 헬스케어 AI 성공 사례입니다."
+                "글로벌 AI 선두주자인 오픈AI의 차세대 모델 출시로 AI 에이전트 시장과 생성형 AI 활용도가 한 단계 도약함을 보여주는 중대 뉴스입니다.",
+                "사용량 3배 증가와 24시간 자율 근무 기능 도입은 기업 및 개인의 업무 생산성 패러다임을 바꿀 핵심 경제·기술적 변화입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-12T10:46:38.978203"
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3A5SWkwZjhncXQxMGt1bHp6cmpiRWYzeHB4dlRBLUlkN2xwZWl3VlRFYlFkang5bVpQcFdfSzdaZWJnbHdyTm9WN2dmNmkzMFFuWEI2dXBncDJKWkNIRkQ3Z3JtTnZhcVp4UWVQcmRJcmluR1ZTWjJKX0FaTTlRag?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-13T08:55:19.546334"
         },
         {
-            "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
+            "title": "엔비디아 “中밀반입 방지” AI서버 직접소유 선언…산업계 격변 예고 - 매일경제",
             "points": [
-                "단순히 사용자의 질문에 답변만 하던 기존 생성형 AI를 넘어, AI가 스스로 24시간 동안 연구하고 개발을 수행하는 자율 작업 에이전트 시대로의 패러다임 전환을 보여줍니다.",
-                "오픈AI가 불과 몇 주 만에 신모델을 연달아 공개하며 프런티어 AI 시장에서 기술 격차를 더욱 벌리고 있음을 시사합니다."
+                "미·중 기술 갈등 속에서 반도체 패권과 글로벌 공급망의 지형을 흔드는 엔비디아의 파격적인 대중국 전략 발표입니다.",
+                "AI 서버 직접 소유 방식이라는 전례 없는 유통 모델 도입으로 글로벌 AI 인프라 시장에 막대한 파장을 일으킬 사안입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNDJBVFNSYWJpdDl5bGdmMVZQUkVZTDhtRTRMMnhmUUdGNTY3Qms3TEdVUkdLTkIydGNxaGIxN2p5dnA4NTdoalJxU1RhRUZ0V0VSR0J0M1F3LTU0UkJ2emIzeHJXMk0?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-12T10:46:38.978212"
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zR0xacmg4RHlTQWU0Q0xXS0wwU1BYSWNyTHBpQ3A2WDBRVDhTbmpuSTliMHlyX1RrVFJLRUtJd1BvYnA4cUpiTl8wQnFNUQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-13T08:55:19.546344"
         },
         {
-            "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
+            "title": "\"엔비디아만 믿었는데\"…젠슨 황 돌발 선언에 날벼락 맞은 AI株 줄폭락 - 아시아경제",
             "points": [
-                "미국 정부가 국가 안보와 패권 유지를 위해 핵심 AI 기술과 연구진을 사실상 국가 통제 하에 두는 '연성 국유화' 전략을 비공개로 논의하고 있다는 점에서 지정학적 파장이 매우 큽니다.",
-                "글로벌 빅테크 중심의 AI 생태계에 국가 안보 규제가 강력하게 개입하는 중대한 정책적 변곡점을 보여줍니다."
+                "글로벌 증시를 견인하는 핵심 빅테크 및 AI 관련 주식들의 연쇄 폭락을 유발한 젠슨 황의 발언으로 전 세계 금융 시장의 이목이 집중된 뉴스입니다.",
+                "하드웨어 중심의 AI 랠리 지속 가능성에 대한 의문과 함께 글로벌 AI 투자 심리에 직접적인 타격을 준 경제적 사건입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ccjh1SmY0WlZicUdtc25KYWtUTEl6QnhhNmgxNkhWQ2p0SFY4TG9NSTNJMzBCWl8welNXbnVKd3kwRGpURmUtenlUQmlDRnRzbmc?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-12T10:46:38.978213"
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wQU84dnZOY1dJdEF3OVgtMnJwWVNDbmFUSkRsV3h1eE1KYjZ1Z2RMWHlIbi1LdVh3MEhwcEpjTHBZcTNNaHBzcDlzQkpFbXZmVjI0bUVIM2hSVTM3VzV5aQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-13T08:55:19.546345"
         },
         {
-            "title": "엔비디아 ‘6G 비전 페스트 2026’서 AI 네이티브 6G 비전 제시… 국내 AI-RAN 생태계 협력 확대",
+            "title": "AI 사이버공격, 미 정보기관·군·주정부 덮쳤다…“역사상 처음 보는 위협” - 한겨레",
             "points": [
-                "AI의 거물 엔비디아가 통신 인프라인 6G와 AI를 결합한 'AI 네이티브 6G' 청사진을 제시하며 통신 분야로 영향력을 확장하고 있습니다.",
-                "국내 AI-RAN(무선 접속망) 생태계와의 협력을 본격화함으로써 차세대 통신 표준 경쟁에서 AI의 역할이 핵심으로 부상하고 있음을 보여줍니다."
+                "생성형 AI 기술이 악용되어 국가 핵심 안보 기관과 공공 인프라를 직접 타격한 전례 없는 보안 위협을 다룬 메이저 뉴스입니다.",
+                "AI 기술의 양면성, 특히 사이버 안보 분야에서의 파괴적 위험성과 이에 대한 국가 차원의 방어 대책 필요성을 대두시켰습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlYlNFSHpuVm1XazBSQS1vSUdseFl4aGVqQW1ROGNlWldQQjk3UndoTV9rcWNmYzNlZGMtRDQtNkJ4VEtveWxjeVl4ZkdDQUl3cVhaTE5NSWF1cjgzWFNTLWlydklaMGZPYUdn?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-12T10:46:38.978214"
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JQUlxLS1GYm1JbWZXWVdHRkNLN3hNdzcwNk5TdzRVeko4aWZKUWIyX0piVUplLUxNcjlGeUhWLUlldGwyYk1WXzV2RnFRYWU4U2ZaQ2hWZ0h5YXVzb09tbzFhYjNpVnNVN1IzR0N4SQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-13T08:55:19.546346"
         },
         {
-            "title": "고려대 이성환 교수, '2026 운당학술대상' 받아 … 뇌파로 음성 구현하는 AI·뇌공학 연구 성과 인정",
+            "title": "GPT에 일 시키려고 제미나이를 팀장으로 뽑았다… 경쟁사 모델 섞어 쓰는 ‘AI 분업’ - 조선일보",
             "points": [
-                "인간의 뇌파를 인공지능으로 분석해 음성으로 곧바로 구현하는 '뇌-컴퓨터 인터페이스(BCI)' 분야의 세계적인 학술적 성과를 조명합니다.",
-                "의학, 공학, AI가 융합되어 신체적 제약을 극복하게 만드는 인간 중심 AI 기술의 최전선 트렌드를 잘 보여줍니다."
+                "단일 플랫폼 독점 시대에서 벗어나 서로 다른 빅테크의 생성형 AI를 조합해 활용하는 새로운 기업용 AI 도입 트렌드를 보여줍니다.",
+                "기업들이 비용 효율성과 성능 극대화를 위해 멀티 모델 전략으로 전환하고 있음을 시사하는 산업계의 중요한 변화입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUy1OVE9XZGQwT0Q5ZkEtSkRuMG4wdEU3QWttcUYyR1A2ejZqNzNPOFllY0RNd0NwelFJSFg5LUJjejlzNTYxZTFSM1dUUV9yVXUwaFhMeHl1ZFJuTmxmYTEtX1FtQ0s2Qm5qZi1VX0d4ZlN3VFZHaFZjdHJqODlmM9IBgAFBVV95cUxOUy1OVE9XZGQwT0Q5ZkEtSkRuMG4wdEU3QWttcUYyR1A2ejZqNzNPOFllY0RNd0NwelFJSFg5LUJjejlzNTYxZTFSM1dUUV9yVXUwaFhMeHl1ZFJuTmxmYTEtX1FtQ0s2Qm5qZi1VX0d4ZlN3VFZHaFZjdHJqODlmMw?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-12T10:46:38.978215"
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUpyVWlXQVFucWNVRVlVMmtNMjJESHpEdWJ2VVNma2cwaTZQQm80RHJSWVZCMkRFVlRrbF93OHdtUjdCRmxmcGdINF9QMUhxeFZQcDFuWXZoTm03ZHVtQkRWVUR5Q2ZIcUZGWmdiYzNrb3hMOU1RZXNpeEFCejRxVTFJVQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-13T08:55:19.546347"
         }
     ],
     "World": [
         {
-            "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합) - 연합뉴스",
+            "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"(종합)",
             "points": [
-                "글로벌 안보 및 경제 질서에 직접적인 영향을 미치는 일본의 대규모 방위비 증액 및 증세 정책 변화를 다룸",
-                "아시아-태평양 지역의 군사력 판도 변화와 국가 재정 정책의 전환점을 보여주는 중대한 사안"
+                "글로벌 안보 지형에 직접적인 영향을 미치는 우크라이나 전쟁과 관련하여 미국 차기 행정부의 중재 의지와 외교적 기조 변화를 보여주는 핵심 뉴스입니다.",
+                "국제 정세 및 글로벌 경제 불확실성에 지대한 영향을 미치는 미·러·우 삼각 관계의 중대 기로를 다루고 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec2VrRGJoRUxzcFVHdUl5QklDeGFxdkFSbm1XZHY2ZXg2RFU5YVNfWEJodDZPQ0I3MGx3M1EwV0VSOE9OLW1CUDF6a2g1dU9CZ1kyYWZQdV9oeWs?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Sl9wSW54MFY2QmJXcVhFTFVXU0VqWW4tX0YwMG1lSUtwdlRCWVJLTDVhb01PWF9aQ3p3ZDJYQ0x1VUhTQUxFUjg2aUF1Ykg0QUZkbm8wZUpfYjjSAWBBVV95cUxQRmpqUFdJcFRadmxpX0xKUkJ3ZTVvTTBCYnhIMWJHY1VpZmJGVFRDWTRHYno3TmlYWktVcnFTd2VQdlFhQzZWaEktaUJYNE1HNlU4R0pyekZEdFRqQnVkZGc?oc=5",
             "category": "World",
-            "published": "2026-12-12T10:46:54.954509"
+            "published": "2026-12-13T08:55:32.217757"
         },
         {
-            "title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명 - BBC",
+            "title": "‘트럼프 골프장’서 G20 정상회의 개막…의제·참석자도 트럼프 ‘입맛대로’",
             "points": [
-                "세계 최대 지정학적 리스크인 우크라이나-러시아 전쟁의 중대 분수령이 될 휴전 협상 가능성을 다룸",
-                "미국 정치 변화에 따른 국제 외교 및 글로벌 경제 안보의 판도를 바꿀 수 있는 핵심 뉴스"
+                "국제 외교 무대에서 미국의 정치적 영향력과 다자간 외교의 판도 변화를 상징적으로 보여주는 주요 국제 이벤트입니다.",
+                "세계 경제 및 글로벌 거버넌스의 향방을 가늠할 수 있는 G20 정상회의의 파행 및 의제 변화를 다루고 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY1I2S1NOT1ZlLVZuR2RHLWpqNFRFalcyNjZ2SkdpU1VLSHdYTkc2cXhoRTNvY1h1eFE5Yk9adEJmdThDbzE2eE1qUU9PT0xTTjdLbUZ4TzZaVlNIM2fSAWNBVV95cUxOQndNWkI4dVNqZ1BnU29tOUZqWFB2VzFoTzFQU1BzRG1lY2V3aDBiLTRESHRYd1hBY1pfNXVzXzhDQWRsdjdQQjRZUlZiUDROSHFDYmtLNUtpWnhSbGwzVzVwR0U?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92MHd3b2RhUlZyaktrUEYta0xCZmFDRlBPblNIV2lfMHVsRVNxNTdYWWhVeDFTczRWWktFcjUwUkZHNGN5SWFZYWpHNTBwd0hNTEdtRElaeGZaU3dhcGRHcXpCcTRWRFZfVDB6ZHVnWQ?oc=5",
             "category": "World",
-            "published": "2026-12-12T10:46:54.954516"
+            "published": "2026-12-13T08:55:32.217765"
         },
         {
-            "title": "中, 미중 정상회담 앞두고 미국산 수수 구매 재개 - 연합뉴스TV",
+            "title": "\"일본 방위비 1.5배 증액…장비 구매 예산 증가폭은 못 미쳐\"",
             "points": [
-                "세계 G2인 미·중 간의 무역 관계 변화와 경제 협상 분위기를 가늠할 수 있는 중요한 경제·외교 지표",
-                "글로벌 공급망과 농산물 시장에 미치는 영향이 큰 거시경제적 뉴스"
+                "동북아 안보 균형과 군비 경쟁에 직접적인 파급력을 가지는 일본의 국가 예산 및 안보 정책 대전환을 다룬 보도입니다.",
+                "글로벌 방위 산업 시장의 수요 변화와 인근 국가들의 대응 전략에 큰 영향을 미치는 요인입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSjI1XzhNcFBBWWN1cGYyU3dzUy1GOEtvYlkzUEhmMzh4NENZUDZRS0Mzb1Z6VWx6S2xfWG92c0ZrNmtMZTRkTGw0WnN2OFJDcVY0cXgyblRjVElUUmhLNTluODMwU1U?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aT1FPd1VBTFQtU1JhNUhCalBqVFVqblllQlQtTURHcnlfLXAxNTJEbHJ0MG8zcWxQMGRhcUhna2Nsb29GeDJGOXRLMHNWUW44ZV8xOVlJcDZDRzU0NEo3QWhCX0RLa3c?oc=5",
             "category": "World",
-            "published": "2026-12-12T10:46:54.954517"
+            "published": "2026-12-13T08:55:32.217767"
         },
         {
-            "title": "북한 국적자 24명 美 FBI 공개수배…가상화폐 탈취·IT 위장 취업 - 동아일보",
+            "title": "쿠릴열도 영유권 분쟁 격화… 日 극초음속 미사일 배치에 러시아 ‘핵잠’ 맞불",
             "points": [
-                "미국 연방수사국(FBI)이 국가 차원의 사이버 범죄와 가상화폐 탈취 조직을 정조준한 국제 공조 수사 건",
-                "글로벌 IT 보안 및 암호화폐 시장의 보안 리스크와 직결되는 중대한 사이버 안보 이슈"
+                "러시아와 일본 간의 영토 분쟁과 군사적 긴장감이 최고조에 달했음을 보여주는 중대한 안보 이슈입니다.",
+                "태평양 지역의 군사적 패권 경쟁과 극초음속 무기 도입에 따른 실질적인 안보 위협 변화를 설명합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUW9jVmloWTdDaVBmakE0UTJoelFha1B6TTZ1d2pZaG5XT3N6VmRaWGlOTHVYam9GdjhEUnFvUm4zTTVJU3pXYlZzZWdpckhQcVFmbXB6TVhLcTBqT2dFb1F5TXBGSzB5UW85ZndSUEFPTHfSAWZBVV95cUxPcEpXOXdYc1pUUkNLTlJjTzcySWVMMGJSR1MwWEZfVGpHajAyZktweTVYYVlTWHFoV3BNdk5EaEczQXN4SG5fNWpXWEp6VFZqVzZGMVVGZFRQQkZINmFVbDE1ZmIzTEE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QV04yOTkzR3BCQ0lKek9HYW9OSzI3enU0Zk8xRmE1X2pHUktlS1NwcU9ETWVlMGxlUHBDLVhJWnNsT3FGeHBsUnl6UnBhVk00dks1cmFiMmxFb1c1Zm9Qb3pzRFpKUURIZTZ5ai1iR2dQSW_SAWZBVV95cUxOWE1VcFdPZHhiVUtBLVNyVDRyWTcycUloaHQxalNmOUpVbEdfU0RPbmg0V3RLLXFCWG9Lb2xmNGpudHVGX2xsY1lMOUJaR01CcHQ3aFJNbmRkbllmZnVGeWYtUmVJQWc?oc=5",
             "category": "World",
-            "published": "2026-12-12T10:46:54.954518"
+            "published": "2026-12-13T08:55:32.217770"
         },
         {
-            "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대 - 조선일보",
+            "title": "[경제] 전투기·로켓 넘어 미래 우주 기술로...'에어쇼 차이나'서 주목받는 우주산업 신기술",
             "points": [
-                "중동 정세의 핵심 인물인 네타냐후 총리의 정치적 변화와 이스라엘 내부의 중대한 정치적 전환점을 다룸",
-                "중동 지역의 장기적인 전쟁 종결 가능성과 국제 외교 지형 변화에 미치는 파급력이 큼"
+                "글로벌 패권 경쟁의 핵심인 중국의 첨단 항공우주 기술 발전상과 미래 산업 투자 방향을 조명하는 산업 뉴스입니다.",
+                "세계 우주산업 및 방위산업의 기술 트렌드와 공급망 변화를 가늠할 수 있는 중요한 지표를 제공합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6ZlY2X0xkVWFHVk1tZS1oMW1faU1CTldWdFpENmRwUHFPcnpXdzlET1ZlR19aT3J0Z1hHckFEbFhMdm1TcjlfR2FyOHNnTnFLSU80blZsdjBxRlhMVGdoN00wRVJNOFVWVE5R?oc=5",
             "category": "World",
-            "published": "2026-12-12T10:46:54.954519"
+            "published": "2026-12-13T08:55:32.217772"
         }
     ]
 }
