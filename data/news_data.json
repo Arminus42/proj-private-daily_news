@@ -1,158 +1,158 @@
 {
     "AI_Tech": [
         {
-            "title": "카카오뱅크, 금융 AI 안전성 연구 강화…글로벌 학회 논문 10편 채택",
+            "title": "카카오뱅크, 글로벌 AI 학회 논문 10편 채택…안전성·신뢰성 연구 집중",
             "points": [
-                "국내 대표 핀테크 기업인 카카오뱅크가 글로벌 AI 학회에서 다수의 논문이 채택되며 금융 AI 보안 및 신뢰성 분야의 기술력을 입증했습니다.",
-                "AI가 금융 분야에 전면 도입되는 시점에서 필수적인 '안전성'과 '신뢰성'을 확보하기 위한 핵심 기술적 성과라는 점에서 파급력이 큽니다."
+                "국내 주요 금융 플랫폼인 카카오뱅크가 글로벌 AI 학회에서 논문 10편이 채택되며 기술력을 입증했습니다.",
+                "단순 서비스 도입을 넘어 AI의 핵심 화두인 '안전성'과 '신뢰성' 분야의 학술적 성과를 거두어 금융 AI의 기술 장벽을 높였다는 점에서 중요합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0pkRi1wWE9NT3ZQM2dKaXZ1OFAwcWczSGNabS0wWEpPTk9TbHZvcXFFc01RMm11SHJQZ09kalY2VW16T0Y2SHdFcGtqSUwyTWNXZ1NzQlh0R0xjLVBhemdwUXdkelRnaFRTWTYxSjMxUWRTaS1kb2xaSW9Ib0gxUFdtb2k?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpbnI2OHlvZmJOYTgyclg5MjA2SXlBRXRyNzdGOEFZTFBKbHNWWUlNeUxiTHZQenpzdHBLMUdDeUhIaDI3blRKeXNBNExxMFNzX1RWeXZZWnJKaW5tS2xXd2RGanZtWGJCWTdr0gFvQVVfeXFMUEtFaUt3UEh4QzZDNXZ4Z3ptV2tKbl9aRUI2RzY2VUpWMmNfTFpkZWFPaGZYM3RQQ29OX2lBTFVQbkZWQ1VZM0xSVjJ6b0ZaZ29jMjZyZ3kxOWFDQ0xYaUQxZTJHNHRDb1E4RndaaXV3?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-16T09:21:54.251984"
+            "published": "2026-12-17T01:38:32.316190"
         },
         {
             "title": "서울대 휴머노이드 AI 로봇센터 개소…산학 공동연구·실증 거점",
             "points": [
-                "최고 명문 대학인 서울대가 휴머노이드(인간형) AI 로봇 분야의 산학 공동연구와 실증을 위한 전용 센터를 개소했습니다.",
-                "하드웨어 중심이었던 로봇 산업에 최첨단 AI 브레인을 결합하는 기술적 돌파구를 마련하고, 국내 로봇 생태계의 경쟁력을 높이는 중요한 거점이 될 것입니다."
+                "국내 최고 명문대인 서울대가 휴머노이드 AI 로봇센터를 개소하며 본격적인 로보틱스 연구 거점을 마련했습니다.",
+                "챗GPT 같은 생성형 AI가 물리적인 몸을 얻는 '휴머노이드 로봇' 시대를 앞당기고, 국내 산학 협력 생태계를 강화하는 핵심 기지가 될 전망입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBdEw2OURpRHVmY2hWQUxJZjRkTmJiTHBIOTQxeTF0T21GNlFuVkJubm9Kc3lQUU1YNlNuZ3hEbmxiVjZ3azR5ckFLc3B2MnhWX0hKSnM4THduc29CVTJYaNIBYEFVX3lxTFBBdEw2OURpRHVmY2hWQUxJZjRkTmJiTHBIOTQxeTF0T21GNlFuVkJubm9Kc3lQUU1YNlNuZ3hEbmxiVjZ3azR5ckFLc3B2MnhWX0hKSnM4THduc29CVTJYaA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQ2owaXQxUDYtQmtzc2x6V014MnQySXV3bVVFUkNNTThhY293cW14Y3ZXb2t1LWJ0OFBOZzdUVGtFWlhaM3VnMnZCT2c2OEFYSDl6dlIwRXk3UGPSAWBBVV95cUxQQXRMNjlEaUR1ZmNoVkFMSWY0ZE5iYkxwSDk0MXkxdE9tRjZRblZCbm5vSnN5UFFNWDZTbmd4RG5sYlY2d2s0eXJBS3NwdjJ4Vl9ISkpzOEx3bnNvQlUyWGg?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-16T09:21:54.251993"
+            "published": "2026-12-17T01:38:32.316197"
         },
         {
-            "title": "에피소드컴퍼니, KAIST와 AI 저작권 보호 기술 공동연구",
+            "title": "스스로 연구 경험을 축적하는 AI 에이전트…인공지능의 지식 활용에서 연구 방법론의 지속적 진화로",
             "points": [
-                "국내 최고 과학기술 연구중심 대학인 KAIST와 기업이 손잡고 생성형 AI 시대의 가장 뜨거운 감자 중 하나인 'AI 저작권 보호 기술' 공동연구에 나섰습니다.",
-                "AI 모델이 학습하는 데이터의 권리를 보호하고 건전한 AI 생태계를 조성하기 위한 필수적인 기술적 대안을 제시한다는 가치가 있습니다."
+                "AI가 단순한 지식 검색을 넘어 스스로 가설을 세우고 실험하는 '연구 에이전트' 단계로 진화하고 있음을 보여줍니다.",
+                "인간 과학자의 역할을 보조하거나 대체할 수 있는 고차원적 인공지능 방법론의 패러다임 변화를 다루고 있습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESG5md3NTdmZudGRvaW0wODlDcWtIWXNKYTNDOTlXWVp3djFBY2s5UlJULWhIbUZXT2pjaUNhM3gzQkVTZVNQbk55aE1ZNGhGWVVpaWFMem5BbkZoZDJuRXZORThCbnFteGdR0gFvQVVfeXFMT1Z1TEpycXhwV08xd2VHeEl5OF9XXzl4VnBsMmxGSE9mNVo2eG0wa2xRVVA5ZlhSVEVhVGQxTHM0QWlKTGE5NHFHS1BRNDhvempYSFlYRVd3OXpxU0FpU0dkcFdlMHZhMHR4TGtPSW9j?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmd0E5TzBrNHE5RUw1VlZjVTNJVFE4SDRsN2RXRkRRQlZfWTVGQzJFbUtIMmRiVFBjUkNuTGtURXFSWkRRNzlEWXhzLUNjd25OLUIxNGlJNzR1aFpoRzJBMVdEZDYxblY3?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-16T09:21:54.251994"
+            "published": "2026-12-17T01:38:32.316198"
         },
         {
-            "title": "용인시, 반도체에 양자·AI 기술 접목…지역기업 연구개발 지원 확대",
+            "title": "JW홀딩스, 신약개발에 활용한 AI·로봇 기술 사업화...연구자동화 시장 진출",
             "points": [
-                "국가 반도체 메카인 용인시가 차세대 게임체인저로 꼽히는 '양자 기술'과 'AI'를 반도체 산업에 전면 접목하는 R&D 지원을 발표했습니다.",
-                "초고속 연산이 필요한 반도체 설계 및 제조 공정에 AI와 양자컴퓨팅 개념을 융합함으로써 제조 혁신을 이끌어낼 수 있는 거대한 움직임입니다."
+                "제약 대기업이 자체 개발한 AI와 로봇 기술을 외부로 확장하여 '연구자동화(Lab Automation)' 시장에 진출합니다.",
+                "신약 개발의 병목현상을 해결하기 위해 AI와 로봇이 결합된 바이오 테크의 상용화 가능성을 보여주는 대표적인 사례입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxN05xd0hvaFRySl9xSk9lemd2NHlWdXVQRFV6VzlCaUF3NTc0UVAtWXBnMmQ5MzRsZUFDVWo5UURQNHE1VFZIY05JbFVTcy1zNXhjdkswN29JSTRuZGxDQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVGt4UVZpdnhqV2E0QUwyUnowLWlmX1ctLVIxdm1oYmJQb1poWHB3RVl2eWJMdEs3WXBBcWNLNFN2TkRXUUJlU0JBM1FRMnNRajk4cDU1YlQzMjRXa0E?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-16T09:21:54.251994"
+            "published": "2026-12-17T01:38:32.316199"
         },
         {
-            "title": "수산아이앤티, 생성형 AI 게이트웨이 'AI 제품·서비스 확인서' 획득",
+            "title": "고려대 연구실서 싹튼 AI-바이오 기술, 세계 시장에서 꽃피운다",
             "points": [
-                "수산아이앤티가 공공 및 기업 환경에서 안전하게 생성형 AI를 활용할 수 있도록 돕는 게이트웨이 솔루션으로 공식 인증을 획득했습니다.",
-                "기업들이 사내 정보 유출 우려 없이 안전하게 생성형 AI(ChatGPT 등)를 도입할 수 있게 돕는 실무적이고 필수적인 보안 기술의 상용화 단계라는 점에서 중요합니다."
+                "국내 대학 연구실의 원천 기술이 글로벌 바이오-AI 시장으로 진출하는 쾌거를 이뤘습니다.",
+                "대한민국의 기초 과학 및 AI 융합 연구 역량이 세계적인 경쟁력을 가졌음을 증명하며 산업적 파급력이 큽니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SNmZScmozZC1vQ2tvT2ZQa0lrZGhOV0RwbDBtQk1yWVJmV2p2R3RLVUQtZlFRN1A2bFpWX2pndXhydU1sLWJMcjE5YmJkUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tN200YVM1TWVqN3R5eURVaHV1cFh5eTRoUzFZeEJ5MUNCN1dtT196M0lYb0s4NU41V2JLcTdNY2p4eVJfdUphTDkzUTFjazdUX19VX0xZdmg4YlN4Q2twcmRtclpUWFU3d0ZrTTE5bVJSWHVPS1HSAWZBVV95cUxNM1ZmZVhLQnhrOE5aMzdMazZTcHFtejNENlY5aVhXN180RVZOWXZ6VXBZLTRTek9hTUZ1d3VMYU02N25qN3p6a283Wld2OUhYeURLenZ2MVE0Zkk1N3dWOHBERHJPWkE?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-16T09:21:54.251995"
+            "published": "2026-12-17T01:38:32.316200"
         }
     ],
     "IT_Biz": [
         {
-            "title": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그] - 한국경제",
-            "points": [
-                "국내 주력 산업인 반도체 분야에 초대형 악재가 발생하며 국가 경제 전반에 미칠 파장이 매우 큼",
-                "글로벌 공급망 및 메모리 가격 변동성에 따른 한국 경제의 구조적 리스크를 경고하는 핵심 경제 뉴스"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcU9nRlNBNXYtZEFDYjVBWHpSektqTThsT0dlZVRRUlVaQUhsQmZjTE9GejRUZG5NckM0NGh4NXhfLXprNDZBVnpUYWpBWGZmWng3dHpZd1FJUQ?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-16T09:22:03.385563"
-        },
-        {
             "title": "낸드 이어 D램도 이상 신호… 치솟던 메모리 가격에 ‘균열’ - 조선일보",
             "points": [
-                "메모리 반도체 시장의 가격 변동은 글로벌 IT 산업 및 국내 수출 기업의 실적에 직접적인 영향을 미침",
-                "낸드플래시에 이어 D램까지 이상 신호가 감지되며 호황을 누리던 반도체 사이클의 변곡점을 시사함"
+                "국내 수출의 핵심인 반도체 메모리 가격 변동은 국가 경제 전반에 직결되는 거대한 이슈입니다.",
+                "낸드플래시에 이어 D램에서도 가격 상승세가 꺾이는 등 시장의 수급 변화와 산업 판도의 전환점을 보여줍니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDZDQ0dzLTVhRzMycnB6SUk1WkZZeFNWVWNBMm5kOWZSbHQ5YmNvNjNMdGN1eGNEUENwdzlsOWU4VzZLUkxyS3FsRml6YzMydkVPd1I0OGtGdEJwTGp5R0FBOVJCUmtiNXhRSXFxcHdBRVNyV1E1Q3VtZnRpdWVsQnRrTQ?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-16T09:22:03.385572"
+            "published": "2026-12-17T01:38:41.009113"
         },
         {
             "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다 - 지디넷코리아",
             "points": [
-                "자율주행 기술의 상용화와 글로벌 규제 완화 트렌드를 보여주는 대표적인 모빌리티 산업 뉴스",
-                "테슬라의 완전자율주행(FSD) 유럽 진출이 국내 완성차 업계에 미치는 경쟁 구도 변화와 압박 요인을 분석함"
+                "완전자율주행(FSD)의 해외 규제 통과 및 시장 확대는 글로벌 완성차 업계의 판도를 바꿀 핵심 이벤트입니다.",
+                "테슬라의 자율주행 기술 확산이 현대차 등 국내 완성차 기업에 미치는 전략적 압박과 대응 필요성을 다룹니다."
             ],
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-16T09:22:03.385573"
+            "published": "2026-12-17T01:38:41.009119"
         },
         {
-            "title": "[르포] 텅 빈 운전석, 혼자 움직이는 핸들…국내최초 자율주행택시 타보니 - 국민일보",
+            "title": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그] - 한국경제",
             "points": [
-                "국내에서 본격적으로 상용화 단계에 접어든 자율주행 택시 서비스의 실제 현장을 조명함",
-                "미래 교통 인프라의 변화와 스마트 시티 구축을 위한 기술적 진보를 보여주는 중요한 사례"
+                "국내 반도체 산업이 직면한 대규모 리스크를 분석하여 거시경제적 파급력을 진단합니다.",
+                "글로벌 공급망 변화와 정책적 악재가 국내 IT 대기업 및 경제에 미칠 실질적인 타격을 경고합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LV1VvcjVhRkpKVHJTbDRyeWM1cUVjdU1QQVlZbjVlSG9fSlpRWnJOMFA5Q0d2a3VVQlpTWWtxdUJvT1RZZmY3R29mbnJqUWkzaFJHTl84Y0E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcU9nRlNBNXYtZEFDYjVBWHpSektqTThsT0dlZVRRUlVaQUhsQmZjTE9GejRUZG5NckM0NGh4NXhfLXprNDZBVnpUYWpBWGZmWng3dHpZd1FJUQ?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-16T09:22:03.385573"
+            "published": "2026-12-17T01:38:41.009120"
         },
         {
-            "title": "기후 대응 빠진 G20 ‘도럴 선언’…트럼프 입맛대로 ‘초지능’ 담았다 - 한겨레",
+            "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시장 - 이데일리",
             "points": [
-                "국제 정치 및 경제 질서에서 인공지능(AI)과 '초지능' 이슈가 글로벌 정상회의의 핵심 아젠다로 부상했음을 보여줌",
-                "글로벌 패권 경쟁과 정책 변화가 첨단 기술 산업 전반에 미칠 거시적 영향을 다룸"
+                "클라우드 중심의 AI 서비스에서 온디바이스 및 홈 AI 서버 시장으로의 패러다임 전환을 보여줍니다.",
+                "엔비디아와 삼성 등 글로벌 빅테크들이 주목하는 차세대 하드웨어 및 인프라 시장의 성장 가능성을 제시합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkY0d2RwOEJPQkF4TDctaE9MRUZUaVBWdjhqQXVvMThGcVZDQWI0TUc0ajFVLU9tWVJ1czB3cGIxQjlhdzZjOW1yR1FjbnVxbHJnOHNtb0ljUVZDRnVyN2tBQWlISzdmTGhrMjhrdXZCZmptQmtSZ24tdzdsTGQ3cjBn?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERRNDhENk93eTNPQ2JjM1dqN3ZSVEk3cUFMNnFjRHlfVkhmTmwwUFM5VTIyYW53U2VGM1NwN1A5ZDB3RGNxSGpIOFJULWR5VmJaOTVDaldfeE96TVBxRG56M2VoWHhZSl9TcXRHMVVNZDdIOERMZDVVUmhhOHN5Uw?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-16T09:22:03.385574"
+            "published": "2026-12-17T01:38:41.009122"
+        },
+        {
+            "title": "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결 - 조선일보",
+            "points": [
+                "국내 최대 기업인 삼성전자의 실적 부진에 따른 고강도 자구책 및 경영 쇄신 조치입니다.",
+                "완제품(DX) 부문의 연속 적자와 이에 따른 임원 연봉 동결은 국내 IT·제조업 전반의 위기 관리 기조를 상징합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1ZFZlQyRUhjNEhwVU9iWTA0S25KQ2JkMzJPc3RGMW9MX2pyS1dNemlmQXVIczN0NXdMUXZXeTJ4RDBybm9leDloVUczM2RaQ0w1JjNyMGM0RVV5TUgySWM3TkpsUGN2UmlKaG1TR0d5MHowR1pFYU0zQUhYbHJPR1FiVQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-17T01:38:41.009122"
         }
     ],
     "Economy": [
         {
-            "title": "엔비디아 두 달여 만에 반토막… 다우지수, 올해 상승분 모두 반납 - 조선일보",
+            "title": "“아듀, 아시아나”…38년 역사 접고 ‘통합 대한항공’ - KBS 뉴스",
             "points": [
-                "글로벌 증시를 견인해 온 대장주 엔비디아의 급락과 뉴욕증시의 주요 지수 상승분 반납을 다룬 최고 수준의 경제 파급력을 가진 뉴스입니다.",
-                "AI 랠리의 지속 가능성에 대한 시장의 평가 변화와 글로벌 자산시장의 변동성 확대라는 거대한 경제적 흐름을 보여줍니다."
+                "국내 항공 산업의 판도를 완전히 바꾸는 초대형 메가 카리어 출범 소식으로, 국가 기간산업에 미치는 영향이 매우 큼",
+                "38년 역사의 아시아나항공이 사라지고 통합 대한항공으로 재편되는 역사적인 경제/산업적 전환점"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVucXU2MURGZ0NaNmh5RmZPaXZqUnRnWnkyZElJeTg5c1pBM2lpOHY0WlFjSWo5MFZMeXo1R3RZZ1BYR3EwbFNhSlJDaDZNTE4zRG1VN3BzTDItcF91RTNibjlJLTNSbEpObHQzWktNY0QwMTZSTGwxWmNROFpfMFpYTmlCTlpC?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16V2ttcGJwdE14aEdVSlVySDcxN1RUQWFPWE14cHJveU9TY29lMzNPYUNaRzNuakx0WGlRdEEyZEVSTnFSemhfWmpzcGJUb1E5VTVPakF6VS02RkRLcDhDUXB4Y3A0QQ?oc=5",
             "category": "Economy",
-            "published": "2026-12-16T09:22:13.663108"
+            "published": "2026-12-17T01:38:50.025961"
         },
         {
-            "title": "기업 수익성 역대 최고 찍었지만…반도체 빼면 제조업 영업이익률 5.4% - 한국경제",
+            "title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사 - 연합뉴스TV",
             "points": [
-                "한국 제조업의 착시 효과와 실물 경제의 구조적 명암을 정확히 짚어낸 공신력 있는 분석 기사입니다.",
-                "특정 섹터(반도체) 호황 이면에 가려진 대다수 제조업의 저조한 수익성과 한국 경제의 체질 개선 필요성을 대변합니다."
+                "글로벌 AI 반도체 시장을 독점하고 있는 엔비디아와 CEO를 둘러싼 규제 당국의 고강도 수사로 IT 산업 전반에 파장 예상",
+                "반도체 밀반출 의혹 및 기업 지배구조 관련 리스크가 전 세계 증시와 기술 패권 경쟁에 미치는 영향이 큼"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nbjhVT3g1aXhSNjVfVVBpc1dPQi1aQ2NwTTlIQnk2dm9tcnpxeFdrUy1hQlFIY2VzN0wyT0lHQUxRYnA3Nzl4aU54d1B2N243LTdKUHFXbnNtdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUHE2Vmt5UXJXaGUyZUtJRkViSHFkQzVCMF9VWlhSWDNzUGM1bHdScjV5YmtuUnY5YURBdmx1WWUxMWlmU3VuWTc0aG5PUjBEM1EtV28xdEVUc0U1bFFWaExaU3RtLWs?oc=5",
             "category": "Economy",
-            "published": "2026-12-16T09:22:13.663117"
+            "published": "2026-12-17T01:38:50.025967"
         },
         {
-            "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라 - 한국무역협회-KITA.NET",
+            "title": "내년 GPU 추월하는 ASIC…AI 반도체 '설계의 시대' 열리나 - 연합인포맥스",
             "points": [
-                "국가 대외 경제 건전성과 수출입 기업에 즉각적인 영향을 미치는 핵심 거시경제 지표 변동 소식입니다.",
-                "글로벌 환율 시장의 변동 속에서 국내 금융시장 및 수입 물가에 미치는 파급력이 매우 큽니다."
+                "AI 인프라 시장에서 기존 GPU 중심 구조에서 맞춤형 ASIC으로의 패러다임 전환을 다룬 핵심 기술 분석 기사",
+                "반도체 산업 전체의 투자 방향과 차세대 AI 칩 생태계의 판도를 바꿀 수 있는 중대한 트렌드 제시"
             ],
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS002ejJlcjlqdElqRWhmMUJYRE5hZVFoaXRsZFRHd0t3QVlRRW5jZVQ4cFE2S1BiMnZka1p3UXZaVEFjSzZRSUUxekoyTGh6ekd0eW11QUQ4TkhwWGZKRDJiX3VTSm1hUTJDSm8zaG92WlVRSmlPcVFSU2RuTTRDSk9ZV3B3MkxlM096Q21rNW5NVjl4RDhuQzZZeDFveDZpSnk2YUpUZFVtZWlzUG15eEVHVDBreEt0VVp0dWtjeFp5OUZfVnRZdGk5bmZzUDdsZG9lcGZ3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KZVpOZlNrMkp0SUdfVHAtVXFRQTF4N1BJMUJXVGxaeWJZcmtjTVJFMWxsZFhseGxBNEtNT1VDZVJycTF1STFaQ2VRVWRoUFVKckZVLXJiWlBndkFUR25OdDI1a3VyU1BkWGJQZHMzR24?oc=5",
             "category": "Economy",
-            "published": "2026-12-16T09:22:13.663118"
+            "published": "2026-12-17T01:38:50.025969"
         },
         {
-            "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다 - 지디넷코리아",
+            "title": "미 4개 주, ’고위험 AI’ 개발 중단 소송…“주민 생명 건 러시안룰렛“ - 연합뉴스TV",
             "points": [
-                "글로벌 자율주행 모빌리티 시장의 판도를 바꿀 테슬라의 FSD 유럽 진출 소식입니다.",
-                "국내 완성차 업계(현대차·기아)의 글로벌 경쟁력과 기술 대응에 막대한 압박과 전략적 변화를 요구하는 중요 산업 뉴스입니다."
+                "미국 주요 주 정부들이 고위험 AI 개발을 상대로 직접 소송에 나서며 글로벌 AI 규제 논의가 급물살을 타는 계기",
+                "인공지능 기술의 급격한 발전과 이에 따른 법적·윤리적 규제 충돌이 빅테크 기업들의 향후 사업 전략에 미칠 타격 시사"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvRUR6US1mYjBZZ3ZmRDRTbFBfY0RPbWs1b0lMUTlWYjBzcnEtS3FBeFdyNHdqNUtiOTZhYjVLQU9SLWhGcnhZanZmekVSU05BM2Rfa1VkM0dhaFNKaWt3UldOMHpzS3c?oc=5",
             "category": "Economy",
-            "published": "2026-12-16T09:22:13.663118"
+            "published": "2026-12-17T01:38:50.025970"
         },
         {
-            "title": "부실징후기업 1년 전보다 87곳 증가…부동산업 급증 - KBS 뉴스",
+            "title": "한국산 자동차 부품, EU산 인정 ‘빨간불’…한국차 업계 타격 우려 - KBS 뉴스",
             "points": [
-                "국내 금융 시스템과 부동산 시장의 리스크를 경고하는 공신력 있는 거시경제 지표 뉴스입니다.",
-                "부동산업을 중심으로 한 기업 부실화가 금융권 전반으로 전이될 가능성을 보여주는 핵심 경제 시그널입니다."
+                "한국 주력 수출 산업인 자동차 및 부품 분야에서 EU와의 통상 마찰 및 규정 리스크가 대두된 중요 경제 뉴스",
+                "글로벌 공급망 재편 속에서 국내 완성차 및 부품 업계의 수출 경쟁력과 실적에 직접적인 타격을 줄 수 있는 사안"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jaWREOEhKaFhLeHNOaEhrQmttb250MVQzTzB3c2toUTV6eEdrS3ltTy1hLThmcGF3N2NfSEFXYW9xYzhiTk5wb1NOSHVTOEZzckhjT0FnOTItSGs?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Qzd2U21PQ3NDSjZIajM2RlZ2RGhOaGZwZXhQZW9VZVZFNTh1NzhELXZQRVJ6MGIwTUNwVkptTV9BeDZnLUZnY2RrcTI5MkkxejBMX2ZuYXJPakk?oc=5",
             "category": "Economy",
-            "published": "2026-12-16T09:22:13.663119"
+            "published": "2026-12-17T01:38:50.025970"
         }
     ]
 }
