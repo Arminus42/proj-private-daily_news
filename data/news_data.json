@@ -1,106 +1,158 @@
 {
     "AI_Tech": [
         {
-            "title": "엔비디아, “AI 연구 제한 이해하기 어렵다”…앤트로픽의 클로드 연구 제한에 개방성 논쟁 확산",
+            "title": "남 연구는 막고…AI 신모델 낸 앤트로픽",
             "points": [
-                "글로벌 AI 빅테크인 엔비디아와 앤트로픽 간의 AI 모델 연구 개방성을 둘러싼 중대한 논쟁으로, 향후 AI 연구 생태계의 방향성에 큰 영향을 미치는 메이저 뉴스입니다.",
-                "최첨단 AI 모델의 이용 및 연구 제한이 기술 발전과 보안에 미치는 영향, 그리고 오픈소스 대 폐쇄형 모델 간의 철학적 대립을 보여줍니다."
+                "글로벌 주요 AI 기업인 앤트로픽(Anthropic)이 새로운 AI 모델을 출시하며 기술 경쟁에 불을 지핀 핵심 뉴스입니다.",
+                "규제와 연구 환경의 변화 속에서도 AI 성능의 한계를 돌파하기 위한 빅테크 기업의 신모델 개발 흐름을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNGxIbk9XYTdBLTVtV2RqQXFkSGp0c21IUzRTYjlJVTNudUpkTkFRWTRydXo4NkJPVEtJcEYzSk9CTmk1T2xkQVdHeHc0OWFSMVozdy03aDJBTEF5V0lZalVPdl9DczQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aSURxOFk2V1FkLVhSa0s4aV9DUVFyV3FfaGVOTmhYaXN2Uzg5YVZWR1ZKNzl0dUV3VlotSjlVZTJYMHpEVzdqbk1XTXVUMGFTZFZHUzd6S3I4T0lEMGln0gFfQVVfeXFMT1pJRHE4WTZXUWQtWFJrSzhpX0NRUXJXcV9oZU5OaFhpc3ZTODlhVlZHVko3OXR1RXdWWi1KOVVlMlgwekRXN2puTVdNdVQwYVNkVkdTN3pLcjhPSUQwaWc?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-22T02:27:10.632392"
+            "published": "2026-12-23T00:49:59.671884"
         },
         {
-            "title": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나",
+            "title": "'AI가 바꾸는 금융 일상'...카카오페이, 'AI에이전트' 기술·결제 경쟁력 키운다",
             "points": [
-                "글로벌 AI 선두 주자인 앤트로픽의 보안 및 이용 정책 변화가 한국을 포함한 글로벌 AI 개발 생태계 전반에 실질적인 파장을 일으키고 있는 중요 사안입니다.",
-                "미·중 기술 패권 경쟁의 여파가 서드파티 AI 개발 및 인프라 접근성에 어떤 기술적·지리적 제약을 가하는지 보여주는 핵심 사례입니다."
+                "국내 대표 핀테크 기업 카카오페이와 포스텍이 손잡고 실생활에 밀접한 '금융 AI 에이전트' 공동 연구를 본격화한다는 소식입니다.",
+                "단순한 챗봇을 넘어 개인의 자산 씀씀이를 분석하고 관리해 주는 지능형 비서 기술로, 금융 AI 분야의 실질적인 혁신을 예고합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LZTYzcUlKcUVEN2czMV9UNDd6NnRyLXg0bk1uVmdHdVFaQWN2VE1EMEZlRDlyMlZpQWFhVk4zSzExa3dua1o0RlVTV25aNUZvXzFZV0RuUWN0djZGTUtPVNIBeEFVX3lxTFBvZWx2YVFzZ05hZGVnSmttcGNEeXF5MDc1c1hLMVAxdGN6LWxEaUdLaUtRS0h5dGRhbmpacHY4dkNWZUQ3dlJRYUhHNTBYSVI3Tk1EUUlEYWFsNlg2TGJUV0d3SnM0Zy1nS28zNXYtZzd5bmRvMDdUbg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvOVRCb09GVnBrU2kwdzRwYkJlSUN5Tk1mSDNzNGNEeUtuV0lJUVpZbGhocDI1Q0hlMVZmckRocnVwUEtHcGhCZzV3MmJ6TlB5aXY3Q3ZVLVhETG9xRHpjV09fNThTd9IBakFVX3lxTE5wR2xDa01TNkxqMnBaTlhMVVl5OXVqTjBvVUJtZFZ6OS14V2hvLWNIMV9UT2JfTkFqLXJ4OUQ1cWJPZHJLbFpRZjk5Q2lfN1BlVVpVSldGRWRFQ0xicnNCZ3NYaDFXcUVrcEE?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-22T02:27:10.632403"
+            "published": "2026-12-23T00:49:59.671891"
         },
         {
-            "title": "\"AI 편향 잡고 딥페이크 잡는다\"…과기정통부, 첫 'AI 안전 주간' 개막",
+            "title": "남부발전, AI 자율운전·피지컬 AI 현장실증 성공…‘AX 발전소’ 혁신기술 시연회",
             "points": [
-                "대한민국 정부(과기정통부) 주도로 AI의 부작용을 통제하기 위한 국가적 차원의 첫 대규모 행사가 개최되어, AI 윤리와 안전성 확보의 중요성이 대두되었습니다.",
-                "생성형 AI의 고도화에 따른 딥페이크 악용 방지와 알고리즘 편향성 해결을 위한 제도적·기술적 안전망 구축의 방향성을 제시합니다."
+                "최근 AI 트렌드의 핵심인 '피지컬 AI(Physical AI)'와 자율운전 기술을 산업 현장에 성공적으로 적용한 모범 사례입니다.",
+                "디지털 가상 세계를 넘어 실제 발전소라는 하드웨어 인프라에 AI가 결합해 자율 제어 혁신을 이뤄낸 중요한 기술적 돌파구입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMYTc1czBmWUNBNGcwWkhkMUdMMlFoOW5WVFJpZ2lBRjJTNHNkYmsxQmVtT0otQVVUWDNNb1NjOTF2clI2aWJYY1BBc1g5Y2dNbTZqaWwxT2wtSF9oZjA4RQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VZ0lQZHNvVTFRdG9GTzNZOUtLQWJkUklNRlZfbFdmLUJGWHRVUE9YSGhIdDBXdkE5N0k3SXFNd1NYcjJmX01FeUxld0JPMmdCMjVkNlIxR0gybWROM3lMU2UyRDhjOGQ1OERSXzJoaFAySnVf?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-22T02:27:10.632404"
+            "published": "2026-12-23T00:49:59.671892"
         },
         {
-            "title": "아이옵스, KISTI AI 기술이전 통해 위성 상태감시 제품 ‘SatSentry’ 고도화",
+            "title": "클로드 \"지캐시, 가장 고도화된 암호 기술 사용한 듯\"…한때 25% 급등",
             "points": [
-                "정부출연연구기관(KISTI)의 핵심 AI 원천기술이 민간 기업으로 이전되어 고부가가치 우주·위성 산업에 적용된 대표적인 산·연 협력 성과입니다.",
-                "우주 데이터 분석과 위성 상태 감시라는 고도의 기술 집약적 영역에 인공지능이 성공적으로 결합하여 상용화된 기술적 돌파구를 보여줍니다."
+                "글로벌 AI 챗봇 '클로드'가 특정 암호 기술의 고도화 수준을 분석하고 평가한 내용이 실제 금융 시장과 가상자산 시세에 직접적인 파급력을 미친 사건입니다.",
+                "AI의 분석 능력이 단순한 텍스트 생성을 넘어 시장의 신뢰를 얻고 경제적 움직임을 유도하는 실질적 영향력을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uN00xeXdabDg3OWRCSjVLVE5Oa0EwMXRuUm0wZkRfamRXdzMzbGlpb3lkc2p0TmhTeV9QbGhjcjNERC0ybThyTVczVDRlY214Q2wxeFYteTJ3bUpLQjBUVFo5ODJvQmRR?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKZUs3MmNRRzA4bkFVaFd0N1JCWWR4WDlyNjdOTUNmczFicTE3QXprR2lhdWZBZFN1VnlHeGdpcVdBdXZnUlFtQkwzdTlJcFJlOW1iOUttVlVnN09Wc1JIa3dmbTdoRE1JU016c2RfVVI2ekk?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-22T02:27:10.632405"
+            "published": "2026-12-23T00:49:59.671893"
         },
         {
-            "title": "카카오페이·포스텍, 금융 AI 공동 연구·인재 양성 맞손 - 연합뉴스",
+            "title": "'제1회 AI 안전주간' 개최…산·학·연, 안전연구 협력 확대",
             "points": [
-                "국내 대표 핀테크 빅테크(카카오페이)와 명문 연구중심 대학(포스텍)이 손잡고 실무 중심의 금융 AI 생태계 조성을 위한 대규모 협력에 나선 소식입니다.",
-                "일반 대중 대상의 LLM을 넘어, 고도의 보안과 신뢰성이 요구되는 금융 산업 특화 AI 모델 연구 및 핵심 인재 양성이라는 실질적인 가치를 지닙니다."
+                "전 세계적으로 AI의 급격한 발전과 함께 대두되는 'AI 안전성 및 윤리' 문제를 다루기 위해 국내 산·학·연이 결집한 주요 정책·연구 행사입니다.",
+                "기술의 고도화만큼이나 중요한 AI 안전 연구 및 글로벌 스탠다드에 맞춘 협력 체계를 다진다는 점에서 시의성이 매우 높습니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1X1IxaDRSZDRsclVTaDJ4UHdxMzYzQnZtbUxwczlIU2lWXzYwLUN1NmMtckZtaWZvd2VpYWZ5SlIwTVRKdW5VVHQ1aEdRTXpHcUpORlBmVDl4S1XSAWBBVV95cUxORi12RWZxQm81Y2pUMDF6YmppZ2ttWFdTRlN3WERZc0FIYk5QRC1uczJTQ016bzFaVEo4U002TFdvUWdtRXlXVVJqbm1VN0lSLS11cGpmNTl1NVUwd0toekU?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GY0U2SEd1aDRxREhmSnJ3dE9xUTFGYXFxQUtVdzRwdzk5MW9IS1dfcWJQS3R4X0U1VG8zYUJheXNoY3BKX05VUW50cFhka054N1NVWUdkQ3ZHZjgwaEdpTmtfcDI2Y1pVNmx2Q1hJSU0?oc=5",
             "category": "AI_Tech",
-            "published": "2026-12-22T02:27:10.632406"
+            "published": "2026-12-23T00:49:59.671894"
         }
     ],
     "IT_Biz": [
         {
-            "title": "중 로보택시 6억㎞ 달려 흑자 낼 때…규제에 속도 못낸 韓은 1700만㎞ - 이데일리",
+            "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽 - 매일경제",
             "points": [
-                "자율주행 및 로보택시 산업에서 한국과 중국의 규제 환경 및 상용화 속도 격차를 다룬 거시적 IT 경제 뉴스입니다.",
-                "미래 모빌리티 시장에서 국가별 경쟁력과 규제 혁신의 필요성을 명확히 보여주는 핵심 이슈입니다."
+                "글로벌 AI 선두주자인 오픈AI와 앤트로픽의 초고가 상업화 전략 본격화",
+                "생성형 AI 시장의 수익성 모델 전환 및 빅테크 산업의 판도 변화 시사"
             ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOanU0Qi1MSGd6Q0g4MGdLZ01BZ3pMLW9nN2FmRU1Ta1dsbkJjazBLUGc4NXlnRmV0dUtDSXZfZ3piLV9KWjBJYlg0QzFrd2xZX3NaeGgyNzNIZHFycDdZRUZjc3c4cmxfOENxajNielFqTWYwcFhzRU1YaVB0OGdqVw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SEVzckNpWEdGbUVFdWt0eWowcElEajN4dGozcVI5eEUwdU9MZk1mWjI0VndBdjlHdUlwT2QtTmVFekdBSVNqbzd3bzgxR0txQ2c?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-22T02:27:26.587093"
+            "published": "2026-12-23T00:50:08.865979"
         },
         {
-            "title": "“해커 100만명 매초 문 흔들어”…한국도 뚫린 ‘AI 해킹’ 주범 아르텍스 - 한겨레",
+            "title": "스페이스X, 사상 첫 1·2단 로켓 ‘더블 캐치’ 성공…완전 재사용 시대 성큼 - 조선일보",
             "points": [
-                "인공지능(AI) 기술이 고도화됨에 따라 사이버 보안 위협 또한 AI 기반으로 진화하고 있음을 보여주는 중대한 보안 이슈입니다.",
-                "국내외 인프라를 위협하는 AI 해킹 트렌드와 이에 대응하는 국가적·산업적 보안 대책의 시급성을 다룹니다."
+                "우주 발사체 회수 기술의 혁신적인 진전으로 우주 탐사 비용 대폭 절감 기대",
+                "민간 주도 우주 항공 산업의 완전 재사용 시대 개막을 알리는 역사적 이벤트"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2RXMDVhdFBjNWJUWHZ6ajFIMEVTMXR2b3NtVWZ0TV9MbU83Qy1fQ0hxSVZSTXFNbEZ2RWRwNElmdFY0UG9HaXJjMnNXVjFmOHZXb0RIQlR0cDRYNVdMS0o1UWlwSkhCMXlZUlRQRUhHakp3M1dwWjZyWVk3TERkd2Rn?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFJJRXU5WjZhaGlBTlJjX3JESmlWOFI0STNZRTBHdkpTaF9lZXhMZWVyMGlwWHR0eVJEdnVsM0o1RUpYeGZVdGZyX3FMeHZ4OUdNLWpncmp3RDRMYTI0X0g3UWNWdjZsLWpEa1Z5Z2s0dnBkdEtLYnhQNVU0RFd0SEhVUQ?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-22T02:27:26.587101"
+            "published": "2026-12-23T00:50:08.865987"
         },
         {
             "title": "골칫덩이 천연가스·폐수까지 탐낸다… AI가 바꾼 美 산업지도 - 조선일보",
             "points": [
-                "AI 인프라(데이터센터 등) 확장이 에너지 및 자원 산업 구조 자체를 어떻게 바꾸고 있는지 분석한 글로벌 심층 기사입니다.",
-                "AI 산업 성장이 전통 에너지와 환경 산업에 미치는 실질적인 파급 효과를 다룹니다."
+                "급증하는 AI 데이터센터 전력 수요로 인해 미국 전통 에너지 및 인프라 산업 재편",
+                "친환경 에너지 트렌드와 AI 기술 확산이 맞물리며 발생하는 거시경제적 변화"
             ],
             "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT19VbDEtMlFRWHh2aUlqcmc5YW8tZlF1SklQRDFxbFdiUXdxTVVrMURCZXNKYl9XclU1MEZ6amhZVTNWNDg0OGtNLWQ4aUExd1R3emVyNTliTU9rU2NYNENWbVA3UUxiYWJZQzVYMXA3NEkyOG11XzlOYUllX0FEX2JmZ2xwSkZy?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-22T02:27:26.587102"
+            "published": "2026-12-23T00:50:08.865988"
         },
         {
-            "title": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도 - 조선일보",
+            "title": "[비즈톡톡] 스마트폰 안 바꾸는 소비자들… 삼성·애플·구글, ‘갈아타기 장벽’ 낮춘다 - Chosunbiz",
             "points": [
-                "글로벌 스마트폰 제조 및 공급망(Supply Chain) 재편의 핵심인 인도 시장의 급부상을 다룬 글로벌 경제/IT 뉴스입니다.",
-                "중국 중심의 IT 하드웨어 생산 기지가 인도 등 신흥국으로 이동하는 거대한 산업 지형 변화를 보여줍니다."
+                "스마트폰 교체 주기 장기화에 대응하기 위한 글로벌 제조사들의 생태계 개방 전략",
+                "OS 간 이동 편의성 개선을 통한 모바일 시장 점유율 경쟁 심화"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0w0Um9ZbFBZeDdvTm0yQUNIaTJ5VjJINnJaQXhJeXRQTTZVS1MxeW5JVlVXR2F3bndkME9DSmp2WWtaaElvdUlBbzJTYWxFWVV0SHVfRDRCSEJCVmN6SVBTYUhVODc0RldsWUhfQWVZSXUtbFkwM3pWYjZuQ19vc05mNWJVX3pF?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1N0VE1EakNJWDFmclctMGNQQ0ZJaWtlMzJkVUlUWWxHREJkNWx3eFU2cmNrVFhCWWJOWExMbGdGSDFrLS1aZGViS215cUs0ZURYQVhyaXdrTWxKU2RtU21XeEJaQlduTnhya2ZEQzlET3J1N3UxeVpfMElxWWVES0N3?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-22T02:27:26.587103"
+            "published": "2026-12-23T00:50:08.865989"
         },
         {
-            "title": "‘딸깍’마저 사라졌다… 마우스 대신 말로 일하는 시대 - 조선일보",
+            "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로 - AI타임스",
             "points": [
-                "생성형 AI와 음성 인식 기술의 발달로 컴퓨터 인터페이스(UI/UX) 패러다임이 근본적으로 변화하고 있음을 보여주는 혁신 서비스 관련 뉴스입니다.",
-                "키보드와 마우스 중심의 전통적 컴퓨팅 환경에서 음성 중심의 AI 에이전트 시대로의 전환을 조명합니다."
+                "주요 AI 모델의 성능 향상과 동시에 비용 동결을 선언하며 가격 경쟁력 확보",
+                "기업용 AI 서비스 시장에서의 실질적 도입 장벽을 낮추는 기술적 진보"
             ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbGQzVDc5aTNPRnpqLUpfQnJxVElZZWRkWnRmOGtuQ2tSdHNxVFlLYXpKaE1BMXlzaG1pbHhsdmZud0xUa3VJNEd3bG9Jb19Cczd6eDJoWFJvaDA0NWU5aHB0ZldaSUh6SktBRXFVZ1VPRTBNSzBXbUFaOHVrSTJVT1NtWQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXaFJCSExsUS10NnlHLXRCT0FjMndEbzdGcUFVTnpFR3daYlNSb1JzVTVNUmpiZmxWR251SEtiOWhSZnhHcXU2SjUzRkpSa3dWeUtxMlE5SGZ4c3NxYVFDaHdXN1ZlWTdPLVE?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-22T02:27:26.587104"
+            "published": "2026-12-23T00:50:08.865989"
+        }
+    ],
+    "World": [
+        {
+            "title": "트럼프, 이스라엘 새 총리 손 꼭 잡고…“좋은 사람, 강인한 인물” - 한겨레",
+            "points": [
+                "미국 대통령과 이스라엘 총리의 만남은 중동 정세의 판도를 바꿀 수 있는 핵심적인 외교적 사안임",
+                "향후 미국 정부의 대중동 정책 및 안보 전략 방향성을 가늠할 수 있는 상징적인 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEJiZUxTVU0tSXhIMlZ1VmtCbVVFTTFkMHJFSlViQTZFYWNBc1E0NjRnNU5oNUpFRTg1NzVXcEdrbDVCVS03MFhaelBhOFhfRXVNNHFwMTZWNXQxV2lobW5jMVAxRnRQdGh1dGhsNTBZRUVKYWpVQXRkbkNQNGM3TUpn?oc=5",
+            "category": "World",
+            "published": "2026-12-23T00:50:26.778842"
+        },
+        {
+            "title": "상·하원 장악 미 민주당, 1월부터 줄줄이 이란전 송곳 청문회 예고…“헤그세스, 나와라” - 경향신문",
+            "points": [
+                "미국 의회가 행정부의 대외 군사 행동에 대한 견제를 본격화하며 정국에 큰 파장을 예고함",
+                "이란과의 군사적 긴장 고조와 맞물려 미국의 안보 및 외교 정책에 직접적인 영향을 미칠 사안임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWY0VYamhacTFpNHlXckhSNmVvUjgyR2x5YThCb2RxQ29WZlpfT0FyTW9YOVVPUGZ1dXNfbnM5VGdPZWxRSHBBV3V2NzI3LWxURndERWdobU9sd9IBX0FVX3lxTFBBaHA3cE1qN29KSjdaVm5sczJ5N3FBenBXVzNzS1o2bzRPYXFRcVhmemdmZ0pFWE9qaW1tV201MXFrT0RZNFN0bWszczVjZmZaQ1FtU2ZOMGxOSlpGd1NF?oc=5",
+            "category": "World",
+            "published": "2026-12-23T00:50:26.778849"
+        },
+        {
+            "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\" - 연합뉴스",
+            "points": [
+                "러시아와 우크라이나 간 전쟁 상황 속에서 휴전과 관련된 크렘린궁의 공식 입장을 다룬 중대 뉴스임",
+                "향후 전황 변화 및 평화 협상 가능성을 가늠하는 데 중요한 지표가 되는 사안임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMENFUUdmbnJwTEpYMmtqQkJfVXFNcGd1NUJ0R3ltdGZPSGd0Zk5yQlJXTDdlaGF6SFAtNVZqWUNuWHh6U1dOT1BGZzdnbWtYc1RJNnFJT05wNVXSAWBBVV95cUxQVExMSF9oaTlqeURDRU42RGg3UEI2eC1PYmdDaHlfQVNfZzcySDZmRmw1aXp4OHJKV1NDcThqNERfT29odTkzV1ZlQ2lzVm81VzVFOFpsekp6eTZIZk03cG8?oc=5",
+            "category": "World",
+            "published": "2026-12-23T00:50:26.778851"
+        },
+        {
+            "title": "유엔 65년 만에 '임시 사무총장' 체제… 안보리 상임이사국, 차기 총장 합의 무산 - 뉴스핌",
+            "points": [
+                "국제 외교의 중심인 유엔에서 65년 만에 임시 사무총장 체제가 도입되는 역사적인 사건임",
+                "안보리 상임이사국 간의 갈등과 국제 질서의 분열 양상을 명확히 보여주는 중대 사안임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tYXhtQ1dwZUtsRUs4RHAyTHZUUDhvcU9pOGpJeGx5OG4xZ2g3bElrVE5wUzcydWphajhCNHdKa3J1a0k0R0VRTXpDX2FPMDVZdldaTVI4amdLZ3V5?oc=5",
+            "category": "World",
+            "published": "2026-12-23T00:50:26.778851"
+        },
+        {
+            "title": "러, 쿠르스크에 북한군 참전 기념물‥\"전략적 동맹 확인\" - MBC 뉴스",
+            "points": [
+                "북한군의 해외 파병과 러·북 간의 군사적 밀착 관계가 공식화되었음을 보여주는 외교·안보적 핵심 뉴스임",
+                "한반도 안보와 국제 정세에 미치는 파급력이 매우 큰 전략적 사안임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lcWFONVpTV2VKbXNPT0l2NHBnLTZuY1hEY0FZRWVhZkVKUjlodnJkeUZtbENUTzAxd2Ntc20xbURoVkV2VXJXNzFuLTZRVXp3M3FGUV93emJWdHZTSHQzRHMySzVKQ21QeDlQcnRyeEN2RUZBQ2fSAXZBVV95cUxOeDlNTVhDVlBDZ0duSDZTS3BvX2ViUWtObU1HYkFpRXI2V09qTHZITmlsRjBaaERKQ1d6aDlSLThvM2RidTRja1F3VDNvZ3hmMElpSlBwTEFNYnFDX2F5UmxoZGpra3VlcUFQNk1iR1k0eHpCc3J3?oc=5",
+            "category": "World",
+            "published": "2026-12-23T00:50:26.778852"
         }
     ]
 }
