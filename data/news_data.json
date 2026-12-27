@@ -1,158 +1,158 @@
 {
+    "AI_Tech": [
+        {
+            "title": "서울대 슈타이네거 교수, ‘클로드’ 사용 중단...미공개 연구 활용 의혹 및 국내서도 미공개 연구 AI 유출 의혹",
+            "points": [
+                "글로벌 AI 모델(앤스로픽의 클로드 등)을 학술 연구에 활용하는 과정에서 미공개 데이터와 연구 결과물이 유출될 수 있다는 보안 및 윤리적 딜레마를 수면 위로 끌어올린 핵심 사건입니다.",
+                "AI가 연구개발의 핵심 도구로 자리 잡은 시점에서, 학계와 빅테크 기업 간의 데이터 보안 및 지식재산권 보호 기준을 재정립하게 만드는 파급력 있는 뉴스입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHSE1TT3plenREWWtQZkZGajdLekxkdkVMSkRsY3VidlY1TlpCWjFNTnBXY1dTdF96ZE45Vk5NMHhVZXlMb1N5V2dyTWR2aE9uNEZwekVTWjlKQ09VQVlmVTd3?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-27T00:11:23.066012"
+        },
+        {
+            "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+            "points": [
+                "글로벌 AI 생태계에서 미국 빅테크 독점에 대응하기 위한 유럽의 대표적 AI 기업(코히어와 알레프 알파) 간의 대형 합병으로, 독자적인 '소버린 AI(주권형 인공지능)' 구축 가속화를 보여줍니다.",
+                "오픈AI나 구글 중심의 판도에서 지역별, 국가별 맞춤형 기업용 AI 인프라가 어떻게 확장되고 있는지 보여주는 중요한 기술·비즈니스적 전환점입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTdjFPNlBuMkxrdDdoU0hsblBBZEdCRWlVUUdUVG90aS1GOF9RQ0d4R1l1dHdSVVlkUjc2RlNHX21EaFF1MXNaWXBxU2VaSGU0anF2MVQtWksxMm1iSldUMURZcWFDeGs?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-27T00:11:23.066022"
+        },
+        {
+            "title": "미 반도체 수출통제 강화…“中과 AI 기술 격차 2개월 더 벌릴 것”",
+            "points": [
+                "미국의 대중국 반도체 수출 통제가 글로벌 AI 하드웨어 공급망과 기술 패권 경쟁에 미치는 직접적인 영향을 분석한 거시적 주요 뉴스입니다.",
+                "NVIDIA 등 AI 가속기 칩 공급과 직결되어 있어 전 세계 AI 인프라 구축 속도와 비용 구조에 막대한 파급력을 갖는 사안입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRWloTVN5RW4xU1FHU0Ezc1Z6YXhRSHVkVll6ZGdtclpKcXFQbW4tTkNDVHJWazZ0eVVhYU8zZVB3aWYxMi14eXZSRnhuNlZ2dmxDNmJmdFg5UWljcE5Yd3BVUGs?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-27T00:11:23.066023"
+        },
+        {
+            "title": "가설 세우기부터 논문 초안까지 AI가 거든다…과기정통부, ‘과학 AI-Lab’ 첫 공개",
+            "points": [
+                "단순 챗봇을 넘어 과학적 가설 검증과 논문 작성 등 연구개발(R&D) 전주기를 자동화·지능화하는 국내 정부 주도의 혁신적인 AI 인프라 공개 소식입니다.",
+                "AI가 인간의 연구 조수 역할을 넘어 과학적 발견의 속도를 극적으로 10배 이상 끌어올리는 'AI for Science' 트렌드의 핵심을 보여줍니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CYVhCMC0zOE91SENEVjgxeVNxNEF1eE5UMHpZMmNrX1FFSEJTRzdSME4wdGo2WUdPUmVyczlDWERzWGdfaUJXODFsaENXWkhwWHFoeGlYSF9tODVzTzBtU2FpYjFaSWNKX0xUbNIBcEFVX3lxTFBZN3dZT2ZmdnF3dE9pVmRMTGtTTEktLW9GckNvVFVhLUtvY3JOd3ZTUGswdUZvc0VNOTJOckxSdVlyZml6V3VBUUZoWjRRLVFKbjJlMkxOWngzZFlhN2ZJU2ZDSUd1T0dLS0w2SzVPbmM?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-27T00:11:23.066024"
+        },
+        {
+            "title": "삼성전자, AI 연구개발 조직 잇단 재편…선행 연구부터 사업화까지 다시 짠다",
+            "points": [
+                "국내 최대 빅테크 기업인 삼성전자가 급변하는 글로벌 생성형 AI 시장에 대응하기 위해 선행 연구와 사업화 조직을 통합·재편하는 전사적 전략 변화입니다.",
+                "초거대 AI 기술 확보를 넘어 이를 실제 디바이스와 서비스 상용화로 직결시키려는 국내 빅테크의 치열한 생존 전략을 대변합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOcDhXWGktMFo5ZUlUNkd6NFlMdXFPV3pfR1dwTzd3eE92a1g0LVlsaWdCc1VmX1hXNHNiMWotcjM3cFlaNlVDcnMtMWRwYW5WMmc4U3B2MWpPRlBXaWx2LXNVX280NFdZYzlBbHo1cDVsTlVidWJqTkx2aUpISzFhMVhYY2lXdEdSeW1qd3AwMlotTXRNcmRqNHAwdjVYVGNnRDZwS0hDU2VlR3UzQXpvMGJuOHladFBoZ0ZmTENFQmRLV0YtUGlfQXRNcFZlekgwTGgzV2tIZEV6LVhZSXNtbURoLW1ZR0xZSDFLenlkRmRneFlyaDlyOEx0UjNpN0xrLVBOLTVTNEdqay1xaVVTcHBIMFBFcHRlSFVlX0poa2FzRkVFelhfWDNuZ2pNOFY4aXlIaDhR?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-27T00:11:23.066024"
+        }
+    ],
     "IT_Biz": [
         {
-            "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽 - 매일경제",
+            "title": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제 - 매일경제",
             "points": [
-                "글로벌 AI 시장을 주도하는 오픈AI와 앤트로픽의 상업화 전략 변화를 보여주는 핵심 뉴스입니다.",
-                "초고가 구독 모델 도입을 통해 AI 산업의 수익성 창출 방식과 빅테크 간 경쟁 구도에 큰 파장을 미치고 있습니다."
+                "글로벌 AI 반도체 시장을 주도하는 엔비디아의 핵심 파트너십과 대규모 투자 건으로 IT 산업 전체의 판도를 보여주는 메이저 뉴스",
+                "334조 원이라는 압도적인 규모의 자금 집행을 통해 향후 AI 인프라 확장에 대한 강력한 시그널을 제시"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SEVzckNpWEdGbUVFdWt0eWowcElEajN4dGozcVI5eEUwdU9MZk1mWjI0VndBdjlHdUlwT2QtTmVFekdBSVNqbzd3bzgxR0txQ2c?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lbENiLUQ3MTl4NWdnV0J0bjhwZ25wYTl1VkYtTC05NUdDUFcxQTl2OVhlbjhpa0FaYjBWbFdkYnlDVWVFZElPYy1QTy16dw?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-26T00:41:50.072737"
+            "published": "2026-12-27T00:11:31.741379"
         },
         {
             "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 - 이데일리",
             "points": [
-                "소프트뱅크의 대규모 AI 인프라 투자 전략에 제동이 걸린 글로벌 경제 및 테크 분야의 중대 사건입니다.",
-                "미국 AI 데이터센터 시장과 빅딜의 향방, 그리고 글로벌 AI 자금 흐름에 직접적인 영향을 주는 소식입니다."
+                "소프트뱅크 손정의 회장의 700조 원 규모 AI 투자 전략에 제동이 걸린 글로벌 경제 및 빅테크 핵심 이슈",
+                "AI 데이터센터 자회사 상장 보류를 통해 거대 자본이 투입되는 AI 인프라 시장의 규제 및 시장 상황을 명확히 대변"
             ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3V1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-26T00:41:50.072747"
+            "published": "2026-12-27T00:11:31.741386"
         },
         {
-            "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 - 조선일보",
+            "title": "차주 집까지 스스로 달려갔다…테슬라 ‘사이버캡’ 개인에 첫 인도 - 매일경제",
             "points": [
-                "글로벌 로보틱스 산업의 공급망과 핵심 기술 패권을 둘러싼 미·중 기술 갈등을 보여주는 중대한 정책 변화입니다.",
-                "전 세계 로봇 제조 및 관련 IT·제조업계 전반에 구조적인 타격과 공급망 재편을 예고하는 소식입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-26T00:41:50.072748"
-        },
-        {
-            "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
-            "points": [
-                "국내 대표 클라우드 서비스 기업인 네이버클라우드에서 발생한 대규모 사이버 보안 사고입니다.",
-                "국내 IT 인프라의 보안 취약성 점검 및 정부 기관(KISA)의 공식 조사 착수로 이어져 업계 전반의 보안 경각심을 높이는 핵심 뉴스입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
-            "category": "IT_Biz",
-            "published": "2026-12-26T00:41:50.072749"
-        },
-        {
-            "title": "“집까지 보낼테니 알아서 받으세요”…테슬라 자율주행 사이버캡, 개인에 첫 판매 - 매일경제",
-            "points": [
-                "테슬라의 완전 자율주행(FSD) 및 로보택시 서비스가 실제 상용화 단계로 진입했음을 알리는 이벤틉니다.",
-                "미래 모빌리티 산업과 자율주행 규제 환경에 거대한 변화를 촉발할 수 있는 혁신적 서비스의 시작점입니다."
+                "자율주행 및 모빌리티 산업의 패러다임을 바꿀 테슬라의 사이버캡이 실제 개인 사용자에게 인도된 역사적인 사건",
+                "레벨 4 이상으로 추정되는 완전 자율주행 상용화가 실험실을 벗어나 실생활에 적용되기 시작했음을 증명"
             ],
             "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5",
             "category": "IT_Biz",
-            "published": "2026-12-26T00:41:50.072750"
+            "published": "2026-12-27T00:11:31.741387"
+        },
+        {
+            "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다 - 조선일보",
+            "points": [
+                "미·중 기술 패권 전쟁 속에서 엔비디아의 핵심 파트너사를 통한 AI 반도체 불법 우회 수출 경로가 드러난 중대 지정학적 뉴스",
+                "글로벌 반도체 공급망 통제와 안보 문제에 직접적인 파장을 일으키는 고강도 규제 이슈"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGhNS2dWTkhpWW1CeFVzOTQ1WFNRUHoyYW9LRThQQ181RHBIREM0QkpkODAtZGhERFM5MFU1Wlpidk9HSWlEN1MwWnI0MGtaT2xrY1NWM2syeGVCMXFGTkJaUjVYNFdnck56RklDeVd2QVJDMEoxa0R1SDFFUWtoUG9odw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-27T00:11:31.741387"
+        },
+        {
+            "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’ - 매일경제",
+            "points": [
+                "AI 가속기(GPU) 공급 부족 현상 해소 조짐과 함께 글로벌 메모리 반도체 시장(삼성전자, SK하이닉스)에 던지는 엔비디아의 전략적 메시지",
+                "글로벌 AI 하드웨어 생태계의 주도권 변화와 메모리 반도체 시장의 구조적 전환점을 보여주는 지표"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-27T00:11:31.741388"
         }
     ],
     "Economy": [
         {
-            "title": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐 - 한겨레",
+            "title": "반도체 슈퍼사이클 덕 5년 만에 역전된 韓美 무역통계…트럼프 뿔났다 - 매일경제",
             "points": [
-                "미·중 간의 반도체 패권 경쟁과 전면적인 무역 갈등을 심화시킬 수 있는 핵심 정책 변화입니다.",
-                "글로벌 공급망과 국내 반도체 산업 전반에 막대한 파급력을 미칠 중대한 사안입니다."
+                "반도체 슈퍼사이클 영향으로 한미 무역 통계가 5년 만에 역전되며 글로벌 통상 환경에 큰 파장을 일으키고 있음",
+                "미국의 대중국 반도체 규제 및 트럼프 행정부의 정책적 대응에 직접적인 영향을 미치는 거시 경제 뉴스임"
             ],
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udkk4elF0V0RUUG1UT1FkNzRYa3Q2S3BGcE4xTWt1VmZvLVZCOWlqS2VCQ0pVWDJiQ2cySlZud2ZNYjJwUERmcldHY2ZBQTllNG1CNml4LW11aVBNZ2QyaldhSUdfbGFxYnZqRjBVOA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ZDFScWhaR1RuZk9uOEZ3Zlg1b1R5UGV6bUZkdEhUemFuVmMzVENLN1NMNktIWjlIWFRELVNpLUJodTVFVGowV19WRUJocnp0TkE?oc=5",
             "category": "Economy",
-            "published": "2026-12-26T00:41:59.808448"
+            "published": "2026-12-27T00:11:41.729490"
         },
         {
-            "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 - Chosunbiz",
+            "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대” - 전자신문",
             "points": [
-                "반도체 산업의 사이클과 가격 변동이 전 세계 거시경제와 인플레이션에 미치는 영향을 다룬 핵심 경제 분석입니다.",
-                "글로벌 통화 정책 및 금리 결정에 직접적인 변수로 작용하는 중요 소식입니다."
+                "미국의 반도체 수출 통제 정책이 글로벌 AI 기술 패권 경쟁에 미치는 직접적인 영향을 분석한 핵심 기사",
+                "미·중 간 기술 격차 확대 및 글로벌 반도체 공급망 재편에 중대한 시사점을 제공함"
             ],
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5",
             "category": "Economy",
-            "published": "2026-12-26T00:41:59.808457"
+            "published": "2026-12-27T00:11:41.729498"
         },
         {
-            "title": "아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경] - 뉴스1",
+            "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 - 마켓인",
             "points": [
-                "글로벌 완성차 업계의 로보틱스 기술 상용화와 혁신 서비스 출시에 대한 시장의 기대를 보여줍니다.",
-                "미래 모빌리티 산업의 기술적 진보와 투자 방향을 가늠할 수 있는 대표적인 산업 뉴스입니다."
+                "국내 최대 기업인 삼성전자의 외국인 지분율이 금융위기 수준인 17년 만에 최저치를 기록하며 국내 증시에 큰 충격을 준 사건",
+                "한국 증시 전반의 투자 심리와 외국인 자금 이탈 우려를 보여주는 대표적인 거시 경제 지표임"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9US1JUeHFTQlVMSTkyeTNibnNXYWFvZ2l0azZLMlBianNhN2E2TGxKc1NBenBzeUNkelhjcFo2UjVfUWJ4SDNETnJyZlVldTJ2TWpDVzV4X1VqTzVaZlBv?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
             "category": "Economy",
-            "published": "2026-12-26T00:41:59.808458"
+            "published": "2026-12-27T00:11:41.729499"
         },
         {
-            "title": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려” - KBS 뉴스",
+            "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소 - 매일경제",
             "points": [
-                "빅테크 기업의 새로운 하드웨어(AI 안경) 혁신과 이에 대응하는 각국 정부의 규제 충돌을 보여줍니다.",
-                "글로벌 IT 시장의 법적·윤리적 프레임워크에 큰 영향을 줄 수 있는 사안입니다."
+                "인공지능(AI) 기술 확산이 국가 거시경제(GDP) 성장과 산업별 고용 구조에 미치는 장기적 영향을 다룬 대규모 경제 분석",
+                "기술 혁신이 가져올 산업 생산성 향상과 고용 재편이라는 전 세계적 화두를 다룸"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZU0xUk5xWllPbzN0bk9lMWluOEJuMzBQT1BSekdFWjBsdGVxNU9jNUs4aExkYXJBRmRxNzNuSDFsd0piem1XWG9sa0NxNjVkLUpNUHNEekxpWlU?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xal9VRHhfeVpBdXFfeXpTVTZNQURVb2xMUUgzcFR3TTZnSVR5YlBDOC04b1ZwTUhhX1hnZ2tOMUJhYnlwUUxWZHZiRldsLW9rdExHTA?oc=5",
             "category": "Economy",
-            "published": "2026-12-26T00:41:59.808458"
+            "published": "2026-12-27T00:11:41.729499"
         },
         {
-            "title": "[사이언스영상] 스타십 통째로 돌아왔다…로켓 재사용 시대 '성큼' - DongA Science",
+            "title": "EU, 러시아산 LNG에 빗장…운반선 유럽 입항 서둘러 - 연합뉴스",
             "points": [
-                "우주 산업의 판도를 바꿀 수 있는 대형 발사체 기술의 혁신적인 진전입니다.",
-                "우주 물류 및 상업화 비용을 혁신적으로 절감하는 재사용 로켓 시대의 도래를 알리는 핵심 소식입니다."
+                "유럽연합(EU)의 러시아산 액화천연가스(LNG) 제재 본격화로 글로벌 에너지 시장과 해운 물류망에 즉각적인 변화 발생",
+                "국제 에너지 가격 및 글로벌 공급망 재편에 지대한 영향을 미치는 지정학적 경제 뉴스임"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SEV5Njlkbm1xVFhKSEs3M0ZVUHozbmE4Yzd3R3FZRmpMd2x0amFLRTg4U0dTbERDUGVhOHdPeWtQRDNTcGdBd3AycGtFbXJjX3B0Rw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QM1dGN2hJRGxib3BKakRPZ1BBWDJOZC1sNEhjakhXUTVWbEs1cXVPQXBpRVdaVDNVd3JqZGxBbjNlWWw4d0ZfQWdSa0lrTl9VN2NKcGt1Zy11cG_SAWBBVV95cUxQMzI2UktWSzZHT3lhLV9lWjRsRUptZFlvWTJTUTVxZHZ1UDhHdlp6bm85VTNGTWJsMWtnZjdlSXFwVEVfZTQ4UDN3QTk5QU9JZXZZQ2pRVG1TRE9UODJ0QWY?oc=5",
             "category": "Economy",
-            "published": "2026-12-26T00:41:59.808459"
-        }
-    ],
-    "World": [
-        {
-            "title": "성탄절 휴전 끝난 지 1시간 만에…러, 키이우에 탄도미사일 공격 - 경향신문",
-            "points": [
-                "러시아와 우크라이나 간의 휴전 이후 재개된 실질적인 무력 충돌로 국제 안보에 직접적인 영향을 미치는 중대 사안임",
-                "수도 키이우를 겨냥한 탄도미사일 공격으로 전쟁의 장기화 및 확전 가능성을 보여주는 핵심 뉴스임"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uOThVVmNseVNRTUhiRWlqc0E0UExGSkdVQm9BVUdqT3hqcXBxd2xZWFZtRVMzSjJTNF9WOFRVeXI2MTlGWlV5SktZNk1IMWpFTzVFSnI2SkFHZ9IBX0FVX3lxTE1pWm5IU1VncGp2VEFScmtPYXZTTTEwQWZWSDhBS2F1cW9ZcEtFT3dNbWNEdGw1ZTZPUjYxeXhMOFhjQ3FoSXZIb1NWNzdoTlpDV2xMMGFZejJkNXhBZFNZ?oc=5",
-            "category": "World",
-            "published": "2026-12-26T00:42:10.413077"
-        },
-        {
-            "title": "핀란드 \"영공서 격추한 비행체, 러 순항미사일 가능성 매우 높아\" - 연합뉴스TV",
-            "points": [
-                "북유럽 국가 핀란드의 영공 침범 사건으로 나토(NATO)와 러시아 간의 긴장감을 급격히 고조시키는 중대 사건임",
-                "러시아제 순항미사일로 판명될 경우 주변 유럽 국가들의 안보태세 및 군사적 대응 변화에 결정적인 영향을 미침"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wVmdKWThrWkZiM1VKVlptcXNGZUZWODA4WHBUbzBueEdHN3JOcV9lenRYWVlsbkFmQkVZaVhjN2Q2QVhGU09aUjBOdl9OTXVaamVsSDFxRDZUNld4UDd0MkdwTFVqSHc?oc=5",
-            "category": "World",
-            "published": "2026-12-26T00:42:10.413085"
-        },
-        {
-            "title": "유엔, 올해 신규 대북 인도지원 제재 면제 10건 승인…작년의 '10배' - VOA 한국어 홈페이지",
-            "points": [
-                "유엔(UN) 차원에서 대북 제재와 관련된 공식적인 기조 변화를 보여주는 외교적·정치적으로 비중 있는 사안임",
-                "작년 대비 10배에 달하는 대북 인도지원 제재 면제 승인은 국제사회의 대북 제재 예외 적용 흐름을 파악하는 핵심 지표임"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVpKcTRWRGoxd2cyb19VeHpYSHhVdXVTQ3dCYWlpaEo2dGpTREJQUjlCbklZWkZfZDl5b3Z2eW5pN0txdElKRng2MDdPV21GckI5eDJieFFEUFhhV0w1cDdpTmhLWUN2Z2N2Rm1XSzd2MVA4T3VaWnBBNEZadEhBQtIBgwFBVV95cUxQeW5LeV9YSWotV0szT3pTSlkzR0NWVS1xSUdKOTlreWQ3LXJ3bTV1cUxtMklFbEF2ZkRJdlJnTTVSb0g2cEpYUFlvcTFHYzZiMlJ6ZFJQeEhCRWtpT1pXaHRTd0o1ZzZnNHIydU51RGJfTFBWUlVHbnpfczJJNEJqcnB3RQ?oc=5",
-            "category": "World",
-            "published": "2026-12-26T00:42:10.413086"
-        },
-        {
-            "title": "교황, 성탄 미사서 AI 위험성 또 경고‥전쟁도 비판 - MBC 뉴스",
-            "points": [
-                "로마 교황청의 공식 성탄 미사 메시지로 전 세계 종교계 및 글로벌 사회에 미치는 상징적 영향력이 매우 큼",
-                "인공지능(AI) 기술의 급격한 발전이 가져올 윤리적·사회적 위험성을 정조준하여 글로벌 규제 논의에 불을 지핌"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRVZxdFNScGV1bUw4SV9tU3dCUWtES1NMZUI2NXl2ZTZvbUczWkdMTXBsazdWR2dqVTNqVmNBcXNQVXIwQzVNdFMzcDZITF90UnEtVmZPQWJCWDFCa2dwZlljM0hHTk9uS1NBM1JxZnRjMVF0RUHSAXZBVV95cUxNSnozT1VGWjJPM0JiOEtyUzhnUkw1UGV5WnF5Zk96LW1tVjk4MTR1cGR1UURkSlh3TTQ5S3ZsMl8tRV96eVI0RTZzZ1FlVDNDNUkwV2RWNFF4cVVCZkkyRnhHOGhtRHhDdTlwR0JBWDFNSDhKOW53?oc=5",
-            "category": "World",
-            "published": "2026-12-26T00:42:10.413087"
-        },
-        {
-            "title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질 - 한겨레",
-            "points": [
-                "미국의 차기 대선 주자이자 주요 정치 인사인 도널드 트럼프의 중남미 외교·안보 정책 기조를 보여주는 중대 발언임",
-                "쿠바에 대한 군사행동 가능성 시사는 향후 미주 지역의 지정학적 리스크와 국제 외교 판도에 막대한 파장을 일으킬 사안임"
-            ],
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbHZhdTBqbXFhMXdaNWR5S2poMXIyWTlmVU9GYUJXTzBkQUF1bmdoQjdOSkxTQVFkNzJiNm1WazRpNzF5Y1VPeXFicXl5cUpEZ3ZFdUNzSVRkM09CNVFkck1YSjhpSHljc010RGczVQ?oc=5",
-            "category": "World",
-            "published": "2026-12-26T00:42:10.413088"
+            "published": "2026-12-27T00:11:41.729500"
         }
     ]
 }
