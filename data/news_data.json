@@ -1,158 +1,54 @@
 {
-    "AI_Tech": [
-        {
-            "title": "AI가 인터넷 암호 풀까…구글도 제미나이 수학 연구 제한",
-            "points": [
-                "글로벌 빅테크인 구글이 최신 AI 모델 '제미나이'의 고도화된 수학 및 암호학 연구 기능을 스스로 제한한 사건으로, AI의 보안 위협 가능성을 시사하는 중대한 소식입니다.",
-                "AI의 발전 속도가 보안 영역까지 위협할 만큼 고도화되고 있으며, 기술 통제와 윤리적 가이드라인 마련이 시급해졌음을 보여줍니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tRVdKREJfdEtaVTV4TmJzVlpxa1NkRWc0OTlJTFcybTlIcmkzSGl5Ukg0NGZLUnVDQnM4dnk0dDdGUW1TQy01X2FTNVlCdw?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-28T00:20:42.451948"
-        },
-        {
-            "title": "앤트로픽, 클로드가 쓴 암호 기술 연구 노트 222건 공개",
-            "points": [
-                "생성형 AI 선두 주자인 앤트로픽이 자사 AI '클로드'를 활용해 작성한 대규모 암호 기술 연구 노트를 전격 공개하며 기술력을 과시했습니다.",
-                " 단순 대화형 서비스를 넘어 고도의 전문 연구 영역에서 AI가 실질적인 연구 파트너이자 주체로 활약하고 있음을 증명하는 혁신적 사례입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kbVdRQlQ2Z01uTU85VmdjUlJka3kxNW1QNEFZaDRONXRNTS0tTXRObk5DWXlQT0Rqdmc1MlJHckJiWnRJb01OQ3ktOUhEb0hHc1IweldIeEU3dVhhM0E?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-28T00:20:42.451960"
-        },
-        {
-            "title": "中 AI 기업들, 美 앤트로픽 접근 차단…'기술 독점' 반발",
-            "points": [
-                "미국의 주요 AI 기업인 앤트로픽에 대해 중국 AI 기업들이 접근을 차단하며 미·중 간 AI 기술 패권 경쟁이 더욱 심화되고 있음을 보여줍니다.",
-                "글로벌 AI 기술 생태계가 블록화되고 있으며, 독점적 기술에 대응하는 국가 간·기업 간 전략적 대립이 가속화되는 중요한 전환점입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4aDZaUGlxaDNHWWpYU2IyUGRDQS1ESmdvdk16YUJ3VmlJNnoxV3dFRHRWUjNiczR5Q0VhbVNWaDVmT0hVcTVSUVphVVpYT0lpWWFFN0NCM3dLSlVIX1d6QtIBeEFVX3lxTE9yeWNoQ0dUOHdDTUxvWEtJMzlLemdqSjRYa3phcGpKQ1cxSDR3YkMyZGktbU00dU4ySTQ2OVVyY05EdnhHamF0cE9iWXo1dzFUNkozX2pHamZyY0dXU0JHa1pheTd4ZU91ZHZRR0RWbHJ5X2FpUFRjQg?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-28T00:20:42.451961"
-        },
-        {
-            "title": "릴리 AI 신약 생태계 확장…국내 제약바이오 7곳 '튠랩' 합류",
-            "points": [
-                "글로벌 제약사인 일라이 릴리가 주도하는 AI 신약 개발 생태계에 국내 유수의 제약바이오 기업들이 대거 합류하며 글로벌 협력이 가화되는 소식입니다.",
-                "제약·바이오 산업에서 AI를 통한 실험 자동화와 신약 개발 기간 단축이 거스를 수 없는 세계적 표준(Standard)으로 자리 잡았음을 보여줍니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSHpTaFU5bUswNk1XaGpnX29iNzk1cXdJbTdCUndrQm9hYjQtRTBDN2ltY1dTUFJQV2Q0Vmx5TFNlZngtM2xwVU9KM2I5a3YzbVZ3Z0hR?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-28T00:20:42.451961"
-        },
-        {
-            "title": "서울대·HD현대, 158억4000만원 투자로 조선해양 AI 혁신",
-            "points": [
-                "국내 최고 대학인 서울대와 글로벌 조선 빅테크인 HD현대가 거액을 투자해 전통 중공업 산업에 본격적인 AI 융합을 추진하는 대규모 프로젝트입니다.",
-                "IT 소프트웨어에 국한되던 AI 기술이 조선·해양 같은 전통 제조업의 핵심 공정까지 깊숙이 침투하여 산업 전반의 디지털 전환(DX)을 이끄는 모범 사례입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DUzdLdWZpT3VVVXM4WWc4NXpGWERaenc3TTVjTEh3bS1CRno3MUNMYTVsdUV0emRsTHZwOHNmZXpKN3ZfMHI2X2M0WWVLQlU5ckoxUWR1aEdHVEVrX2RGX3dLT3NsZUxHUTdWSTRwWmg2a0U?oc=5",
-            "category": "AI_Tech",
-            "published": "2026-12-28T00:20:42.451962"
-        }
-    ],
     "Economy": [
         {
-            "title": "[속보] 트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 - 한겨레",
+            "title": "삼성전자, 4Q 영업익 127조 '…전망…내년 매출 1천조 눈앞",
             "points": [
-                "글로벌 반도체 공급망과 패권 경쟁에 직접적인 영향을 미치는 미국 대외 정책의 급격한 변화를 다룸",
-                "반도체 수출 통제법에 대한 트럼프의 거부권 행사는 국내외 IT 및 반도체 산업 전체의 판도를 바꿀 수 있는 중대한 이슈임"
+                "국내 최대 기업인 삼성전자의 사상 최대 실적 전망으로 국내 증시 및 경제 전반에 지대한 영향력을 미치는 핵심 뉴스입니다.",
+                "반도체 호황 등에 힘입은 천문학적 규모의 실적 개선은 관련 IT 산업 및 협력업체 생태계 전반의 판도를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYTJ4SlB6Yk1zeklTdzMxSmVCLTN6QUd1S0ZyWnc0b1NuVHVCa2dDTHhpUEd5ZDBWLWJnLUh3Y0FsVEc0ei1TQ2pIVVdHSUQ4bW1NeGZKR3pZQVQyUDVSdjhRWmhSbERSTld0dm9EeHk?oc=5",
             "category": "Economy",
-            "published": "2026-12-28T00:20:54.163955"
+            "published": "2026-12-29T03:18:00.706884"
         },
         {
-            "title": "[2026 재계결산①] 삼성, 위기론 딛고 사상 최대 실적 - 연합인포맥스",
+            "title": "국민성장펀드 첫해 34조7000억원… 대기업엔 저금리 대출, 중소·중견엔 직접투자",
             "points": [
-                "국내 최대 기업인 삼성전자의 연간 실적 결산을 통해 국내 경제 및 증시의 흐름을 대변함",
-                "위기론을 극복하고 사상 최대 실적을 기록한 배경과 향후 경제적 파급 효과를 분석함"
+                "정부 주도의 대규모 대형 금융 정책으로 국내 산업 구조 재편과 투자 시장에 막대한 파급력을 가집니다.",
+                "대기업 저금리 지원 및 중소·중견기업 직접 투자를 통해 국가 경제 전반의 생산적 금융 생태계를 조성하는 핵심 정책입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZENOcHlycHB5R05NbWhjNDlKekxqZ0t0cEpRY2JaNE1RQk9BRk02bkFNVnY1Z0ZnN21tVlN0S0c2emVyYlEwSTJRQVhFLUlPdkxLTkZLOXRneE51cXpGTHBJOEdpQ29pczFIM3dGbnI?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUdGQUIzR3hKZ2NwWlpRWE5TZFdYSFdOekJkWXVFWWNiTk1yLVJuX1BYUHhqRVNwclgzMGtKWUQ0aGJIN2l3OGpVU3FuUlBaM2lEQWgxVVVkUHRzRVM4Z0hKellKZF9RZUVuR3NfS2RuQmZwZFdKbHJKdmgzRHdLb1JnT2JCOXBPMHg0?oc=5",
             "category": "Economy",
-            "published": "2026-12-28T00:20:54.163963"
+            "published": "2026-12-29T03:18:00.706892"
         },
         {
-            "title": "삼성에 1위 뺏길라…SK하이닉스, HBM4E 양산 앞당겼다｜Global Money Club - 중앙일보",
+            "title": "자율주행차 이제 전국으로 달린다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
             "points": [
-                "글로벌 AI 인프라의 핵심인 HBM(고대역폭 메모리) 시장에서 국내 양대 메모리 반도체 기업 간의 치열한 경쟁을 다룸",
-                "HBM4E 양산 일정 단축은 차세대 AI 반도체 시장의 주도권 향방을 결정할 수 있는 핵심 이벤트임"
+                "국가 단위의 모빌리티 규제 완화 및 인프라 확대로 관련 산업의 상용화를 앞당기는 중요한 전환점입니다.",
+                "전국 단위 자율주행 서비스 확대를 통해 물류, 교통, IT 서비스 등 관련 산업 판도에 실질적인 변화를 가져옵니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrLU0wUlpYLUtoMWdzZ3psdHMyWjBNUThnMXVqOFNCZUtEZzBxaWlobWJRMzduYlFMUUJ1cDRZY1N4NW1LN1ZYYmNVMHloMkN1bXVpeTVKZ1llZ00?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUtsTjdjLXI4dGFKTFFGWFkxX3lwMVpFVVc2OHNRZWpVa3g2aTRFbG5wak9UYU9KYmE2cVRRVjBOMExVaGNCRDkxMXJOTFJ5WDd6X2x5bVpzeUJ3NUtfRzJiaktkaDJjQVdRdDlYM3IxTnFrUkRoNFBjWFZwRjBna21YdHdweGhGVnU4?oc=5",
             "category": "Economy",
-            "published": "2026-12-28T00:20:54.163964"
+            "published": "2026-12-29T03:18:00.706893"
         },
         {
-            "title": "북한 해커들, 챗GPT·제미나이 등 미국 AI로 4억 달러 훔쳤다 - 문화일보",
+            "title": "이 대통령 \"인공지능, 핵무기 비교하기도‥안보자산화 대비해야\" - MBC 뉴스",
             "points": [
-                "생성형 AI 기술의 급격한 확산에 따른 부작용과 국가 간 사이버 안보 위협을 심층적으로 다룸",
-                "최첨단 AI 도구가 악용되어 대규모 금융 범죄에 사용된 사례로 글로벌 보안 및 AI 규제 논의에 큰 파장을 일으킴"
+                "인공지능(AI) 기술이 단순 산업을 넘어 국가 안보 자산의 핵심으로 격상되고 있음을 보여주는 중대한 발언입니다.",
+                "글로벌 기술 패권 경쟁 속에서 국가 차원의 AI 인프라 구축과 안보적 대비책 마련이라는 정책적 방향성을 제시합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OUNCUUFuaWlNc1htLUZnczZGdE1zWWhJYXhuVXNtTldOT1BTaWVPVkZLTVVwbHNJVEg5ZjZLMWhyQzZrT2pjaGxjX0UtWHJp?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KclRVLTJLNlZTT3luSjIzaXN5QlRPNTlnTGttRlRvUEhOdVEtS0dmdkh5djBkVFE3WkJJMzdOcHJJY3pKR09Ba0dVMXRaNUFXU3U0NWo0SU5CNDM3SE4yejFxS0dxSXBDb19fa0JXRE5FOFR3WHhfNnFn0gF6QVVfeXFMUEw1VUNFS3ZxdW40WWdpVTBlUWc3TzQzRDFIbkxrekNNcWlYSXI0WHRBWFVMUlJuTndicVJZWFlRWXFlMUc1dlpGVnR3bTRHcVJVQkxONXNlOXQydV8xeGtmRFdFc2ZYekhTLV9xMXRfZEZJaGtVNkRfaHc?oc=5",
             "category": "Economy",
-            "published": "2026-12-28T00:20:54.163965"
+            "published": "2026-12-29T03:18:00.706894"
         },
         {
-            "title": "외국인 올해 코스피에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 그대로 샀다 - 조선일보",
+            "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부] - 한국경제",
             "points": [
-                "한 해 동안 국내 증시를 관통한 외국인과 개인 투자자의 거대한 수급 이동 흐름을 요약함",
-                "232조 원이라는 역대급 자금 이탈과 동학개미운동의 양상을 통해 한국 자본시장의 구조적 특징을 보여줌"
+                "국내 차세대 AI 반도체 스타트업에 대한 대기업의 대규모 투자 검토 건으로, 국내 시스템 반도체 경쟁력을 바꿀 수 있는 핵심 소식입니다.",
+                "AI 연산에 특화된 NPU(신경망처리장치) 분야의 기술 혁신과 국내 독자적인 반도체 생태계 확장 가능성을 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FtbTY0bFIxOERnYzhhbTJSRHlWY1o2X1l6STk4QVpmZEJ4b0tfOUpEZklFZC1zNEdhX19CUHd3cUEzRFBfM1dCUkdUajRZT25WNlpGbTg1eE9PNjFYOGtIZXdzdTh6MHFnRkZHR0dqS0JZenhTUkJYYWoyN1EwWQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZThNZEdZRGVpcG5pQ0pCNnVlSWNvekNjaExMNDZqUlNRT1h3OEhiSTZTUVFIR0kzUXZxRWp4R3d4TE5MY01nSUtWUzJVR2ZwNWFTbjFsOTR1Zw?oc=5",
             "category": "Economy",
-            "published": "2026-12-28T00:20:54.163965"
-        }
-    ],
-    "World": [
-        {
-            "title": "“전쟁은 이제 충분하다”…트럼프 ‘쿠바 공격’ 움직임에 마가 내부서도 반발 - 한겨레",
-            "points": [
-                "미국의 차기 행정부 핵심 인사들의 외교·안보 정책 방향과 이에 대한 내부 정치적 갈등을 보여주는 중대한 지정학적 이슈입니다.",
-                "트럼프 진영 내부의 이견 발생은 향후 미국의 라틴 아메리카 정책 및 글로벌 외교 판도에 큰 변화를 예고합니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nYV9POXdMTTY3Q29RelBJRWdhUnJQREZyS2hnS3J4Y1F6LU1QdDJuLWdaMkwwUDBsWE5JVGdEX01NV3lHd1NRWU5rdWdUaDl4eVZBZFhWLTIzalhCbG9Dd1A0dy15LUpIV3BnWFFrQQ?oc=5",
-            "category": "World",
-            "published": "2026-12-28T00:21:07.765603"
-        },
-        {
-            "title": "젤렌스키 \"자체 개발 탄도미사일로 러 본토 군수시설 첫 타격\" - 한국일보",
-            "points": [
-                "우크라이나가 자체 개발한 무기로 러시아 본토를 직접 타격한 전황의 중대한 전환점을 보여주는 뉴스입니다.",
-                "러·우 전쟁의 장기화 속에서 양측의 군사적 타격 반경이 확대되며 글로벌 안보 지형에 미치는 파장이 큽니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96OW5VM3Y1NFVOenNzYXI0eTBZd1FuRlFfc1N5N25PR291OHFHTUl1dFBsVUV3dVpSc0xhY3RMekdwazVfNzRjQXBkei14OTA3Vk1oeHZVV1hQRmRUU1JNdkZBU0hoeVlGUWpHWjNn0gFzQVVfeXFMT3d3NDhGQ2dhd2c3bF80UW1FSWE4UU9qd2s0RXBDeHI2V0tfLWNsQWVWLW43VFVXc0preW1RY1pjMWVaeDRfakdBdmNrR25NWG84MGVMWUFmMlBFSG5MXzhzd0oxNEtsVVVFeXktSWlYaXQyWQ?oc=5",
-            "category": "World",
-            "published": "2026-12-28T00:21:07.765610"
-        },
-        {
-            "title": "핀란드 “영공 침범 러 미사일 추정 물체 격추” 나토 긴장감 고조 - 동아일보",
-            "points": [
-                "나토 회원국의 영공이 침범당하고 미사일이 격추됨에 따라 러시아와 나토 간의 군사적 긴장감이 최고조에 달한 사건입니다.",
-                "유럽 안보 질서 전반에 직접적인 영향을 미치며 국제 사회의 즉각적인 대응을 이끌어내고 있습니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2dUJWVVBvNkM3SXpITFVUYVNhbktJY3Y1NFFXWktBX01aNjBtTGN5aS1WaWxjMXgwRE14QTZyUnJ1V3VkOFRhaUF2UlpoSzZiQjlaX1prN2ZSUlhwWE5lNV9pWE1zQVltTGpBOVhUWlFPZmfSAWZBVV95cUxNczlnLWpFcHpGZGM5ZTktMzF5QjdHRkx2cDBvR3ozVy0wRHB1aFppRnM4ZUZBWlZ6cW8xODdqN0JnbzN5RzBZaUVWdGN6d2ZFSHB5SzdTVndhQ3lFZzRKcHlpMVVraUE?oc=5",
-            "category": "World",
-            "published": "2026-12-28T00:21:07.765611"
-        },
-        {
-            "title": "\"中, 대만 공격 불가피\"…트럼프, 美 반도체 수출통제법에 '불만' - 한국경제",
-            "points": [
-                "미국의 반도체 수출 통제 정책과 대중국 견제 전략에 대한 트럼프 진영의 시각 변화를 보여주는 핵심 경제·외교 뉴스입니다.",
-                "글로벌 반도체 공급망과 대만 해협을 둘러싼 지정학적 리스크가 전 세계 산업계에 미치는 파급력이 매우 큽니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZGRNZUFLWWc1YlEwaHk4bmdoSnlJZkxpOHE2S2FQd011a0V1TWNNbWVJWlkzTW9GT0dCZENTU0VWTFR0RXdCVEd5R0UwZ3VXWW5HUkxVaDgzZw?oc=5",
-            "category": "World",
-            "published": "2026-12-28T00:21:07.765612"
-        },
-        {
-            "title": "美밴스·베선트, 이란에 직접협상 제안 서한…이란은 무응답 - 연합뉴스",
-            "points": [
-                "미국 새 행정부 핵심 인사들이 중동의 핵심 갈등 지역인 이란에 대해 직접 외교 공세에 나선 중요한 외교적 움직임입니다.",
-                "중동 지역의 정세 안정 여부와 글로벌 에너지 시장에 직결되는 중대한 외교적 분기점입니다."
-            ],
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fd0dJNGhNa3VHaTloTkxMeTZ3eU1iOGhValN5aFkwU3lLRXpfSGhBZXNsU1A4eXQ4Wnc3LXRJOHVHVVNpTlljUGl1alg0VmxJcTZOVVRubXAtRjjSAWBBVV95cUxOOEZQUTBndm14MDhIN0hYZDV4alh3TW4tUmxsZ1J2aE14OEtmeUItUlB1Ynp5ZkcwSmpPV25wZC0wRFlFZkNUb3k0V3hETXpray1PdXBPS0xTMkcyVVFJdzI?oc=5",
-            "category": "World",
-            "published": "2026-12-28T00:21:07.765612"
+            "published": "2026-12-29T03:18:00.706895"
         }
     ]
 }
