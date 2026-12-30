@@ -1,54 +1,106 @@
 {
-    "Economy": [
+    "AI_Tech": [
         {
-            "title": "삼성전자, 4Q 영업익 127조 '…전망…내년 매출 1천조 눈앞",
+            "title": "한화시스템, 233억 원 규모 ‘LLM 기반 자율전투체계 AI 에이전트’ 기술 개발 착수",
             "points": [
-                "국내 최대 기업인 삼성전자의 사상 최대 실적 전망으로 국내 증시 및 경제 전반에 지대한 영향력을 미치는 핵심 뉴스입니다.",
-                "반도체 호황 등에 힘입은 천문학적 규모의 실적 개선은 관련 IT 산업 및 협력업체 생태계 전반의 판도를 보여줍니다."
+                "국내 대기업인 한화시스템이 233억 원 규모의 대규모 국방 AI 프로젝트에 착수하여 주목도가 매우 높습니다.",
+                "전장에 대형언어모델(LLM) 기반의 AI 에이전트를 도입해 군집 자율전투체계를 구축하는 국방 기술의 중요한 도약점입니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYTJ4SlB6Yk1zeklTdzMxSmVCLTN6QUd1S0ZyWnc0b1NuVHVCa2dDTHhpUEd5ZDBWLWJnLUh3Y0FsVEc0ei1TQ2pIVVdHSUQ4bW1NeGZKR3pZQVQyUDVSdjhRWmhSbERSTld0dm9EeHk?oc=5",
-            "category": "Economy",
-            "published": "2026-12-29T03:18:00.706884"
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUN211ZXd0a1ZQeTFBVVBEaFBNdXktbzl2NUdRU01WTEluSjZjTmVzWlhnTXFpSHpGLWZndWVYNmtjV0tMdXZuTm1mQVJmcFZobVpHdzduU1I5UkFnM0dpQzM4STk4cFU?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-30T01:42:57.262265"
         },
         {
-            "title": "국민성장펀드 첫해 34조7000억원… 대기업엔 저금리 대출, 중소·중견엔 직접투자",
+            "title": "'5W 생성형 AI'부터 로봇 양산 기술까지…딥엑스, CES서 꺼낼 세 장의 카드",
             "points": [
-                "정부 주도의 대규모 대형 금융 정책으로 국내 산업 구조 재편과 투자 시장에 막대한 파급력을 가집니다.",
-                "대기업 저금리 지원 및 중소·중견기업 직접 투자를 통해 국가 경제 전반의 생산적 금융 생태계를 조성하는 핵심 정책입니다."
+                "글로벌 무대인 CES를 겨냥한 혁신적인 AI 반도체 및 생성형 AI 응용 기술 공개 소식입니다.",
+                "엣지 AI와 로봇 양산을 연결하는 실질적인 하드웨어 기술적 돌파구를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUdGQUIzR3hKZ2NwWlpRWE5TZFdYSFdOekJkWXVFWWNiTk1yLVJuX1BYUHhqRVNwclgzMGtKWUQ0aGJIN2l3OGpVU3FuUlBaM2lEQWgxVVVkUHRzRVM4Z0hKellKZF9RZUVuR3NfS2RuQmZwZFdKbHJKdmgzRHdLb1JnT2JCOXBPMHg0?oc=5",
-            "category": "Economy",
-            "published": "2026-12-29T03:18:00.706892"
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MMDRrN1FxQTI5QzVTNUttbU5CTHdmWllXajhFdGVybWplb2tPUTU0SVY1c3lxQmRZUGJfalFxaU9BMzZjVkY4RTk0a3pnX0hnc1lFdFUxWUhKZw?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-30T01:42:57.262274"
         },
         {
-            "title": "자율주행차 이제 전국으로 달린다 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+            "title": "\"참 잘하네\" 칭찬일까 비꼼일까…삼성전자, 속뜻 읽는 AI 기술 특허출원",
             "points": [
-                "국가 단위의 모빌리티 규제 완화 및 인프라 확대로 관련 산업의 상용화를 앞당기는 중요한 전환점입니다.",
-                "전국 단위 자율주행 서비스 확대를 통해 물류, 교통, IT 서비스 등 관련 산업 판도에 실질적인 변화를 가져옵니다."
+                "글로벌 빅테크인 삼성전자가 인간의 복잡한 감정과 반어법까지 이해하는 고도화된 자연어처리(NLP) AI 특허를 출원했습니다.",
+                "단순 텍스트 처리를 넘어 인간의 뉘앙스를 파악하는 AI 인지 능력의 기술적 진화를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUtsTjdjLXI4dGFKTFFGWFkxX3lwMVpFVVc2OHNRZWpVa3g2aTRFbG5wak9UYU9KYmE2cVRRVjBOMExVaGNCRDkxMXJOTFJ5WDd6X2x5bVpzeUJ3NUtfRzJiaktkaDJjQVdRdDlYM3IxTnFrUkRoNFBjWFZwRjBna21YdHdweGhGVnU4?oc=5",
-            "category": "Economy",
-            "published": "2026-12-29T03:18:00.706893"
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOTBJbWE1Y0NqeHMzUEJXbHpTMzJBanJIdTVFeC1haVpWYmpndEdMV1N3ZV9tcm9jUGJFb1Baem1JVWZ3RTVRQktnUFJzU0NFSnNJakhEZjdhdjc5dUFkb0pQbGZuVHJL?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-30T01:42:57.262275"
         },
         {
-            "title": "이 대통령 \"인공지능, 핵무기 비교하기도‥안보자산화 대비해야\" - MBC 뉴스",
+            "title": "MIT와 마이크로소프트의 공동 연구: AI 도입이 주니어 프로그래머 채용에 미친 영향",
             "points": [
-                "인공지능(AI) 기술이 단순 산업을 넘어 국가 안보 자산의 핵심으로 격상되고 있음을 보여주는 중대한 발언입니다.",
-                "글로벌 기술 패권 경쟁 속에서 국가 차원의 AI 인프라 구축과 안보적 대비책 마련이라는 정책적 방향성을 제시합니다."
+                "세계 최고 명문 대학 MIT와 글로벌 빅테크 마이크로소프트(MS)가 공동으로 진행한 신뢰도 높은 연구 결과입니다.",
+                "생성형 AI 도구의 도입이 노동 시장, 특히 개발자 채용 트렌드에 미치는 경제적·사회적 파급력을 명확히 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KclRVLTJLNlZTT3luSjIzaXN5QlRPNTlnTGttRlRvUEhOdVEtS0dmdkh5djBkVFE3WkJJMzdOcHJJY3pKR09Ba0dVMXRaNUFXU3U0NWo0SU5CNDM3SE4yejFxS0dxSXBDb19fa0JXRE5FOFR3WHhfNnFn0gF6QVVfeXFMUEw1VUNFS3ZxdW40WWdpVTBlUWc3TzQzRDFIbkxrekNNcWlYSXI0WHRBWFVMUlJuTndicVJZWFlRWXFlMUc1dlpGVnR3bTRHcVJVQkxONXNlOXQydV8xeGtmRFdFc2ZYekhTLV9xMXRfZEZJaGtVNkRfaHc?oc=5",
-            "category": "Economy",
-            "published": "2026-12-29T03:18:00.706894"
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDQ0pxVmdmQ1lpa3JJMjZ5LVNidG9tdGxXRHE2aTF0cE9CUTNlT3lpUUxhZlV5S1BhN2RXbll5NUI?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-30T01:42:57.262276"
         },
         {
-            "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부] - 한국경제",
+            "title": "심플랫폼, 국가과학AI연구센터 AI 연구 플랫폼 구축 나선다",
             "points": [
-                "국내 차세대 AI 반도체 스타트업에 대한 대기업의 대규모 투자 검토 건으로, 국내 시스템 반도체 경쟁력을 바꿀 수 있는 핵심 소식입니다.",
-                "AI 연산에 특화된 NPU(신경망처리장치) 분야의 기술 혁신과 국내 독자적인 반도체 생태계 확장 가능성을 보여줍니다."
+                "국가 차원의 핵심 연구 기관인 국가과학AI연구센터의 인프라를 구축하는 중요한 프로젝트입니다.",
+                "국내 과학 기술 분야의 AI 연구 가속화를 위한 기반 기술 플랫폼을 다진다는 점에서 파급력이 큽니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZThNZEdZRGVpcG5pQ0pCNnVlSWNvekNjaExMNDZqUlNRT1h3OEhiSTZTUVFIR0kzUXZxRWp4R3d4TE5MY01nSUtWUzJVR2ZwNWFTbjFsOTR1Zw?oc=5",
-            "category": "Economy",
-            "published": "2026-12-29T03:18:00.706895"
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lVHJuTU9mcDlLd2h0dEo2anE0b3BVZW9OakFEaHJQYXR1bmg2ZFU5dzFVakNnRW5SQWxpeWZVckVDSUFBbEtQTk1EZjVJd0dnbmRHUGw2SnBJeE1PNktz?oc=5",
+            "category": "AI_Tech",
+            "published": "2026-12-30T01:42:57.262277"
+        }
+    ],
+    "IT_Biz": [
+        {
+            "title": "AI 개발 속도 늦춘다더니… 오픈AI·앤트로픽·구글, 올해 AI 모델 70개 이상 출시 - Chosunbiz",
+            "points": [
+                "글로벌 빅테크 기업들이 AI 개발 속도 조절 발언과 달리 올해 70개 이상의 신규 모델 출시를 예고하며 치열한 패권 경쟁을 지속하고 있음을 보여주는 거시적인 산업 동향입니다.",
+                "생성형 AI 시장의 공급 과잉 및 기술 고도화 속도를 가늠할 수 있는 핵심 지표로 IT 산업 전반에 큰 파급력을 가집니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcV9SbV8wSjF0QzF1Yjl0MmFuMmFGVlhDNkxOQkd4RG9ZRkRYRmJBcDBTRVV6cXRubzkyYVNuMkNmZjZlQ3FuOWdWWmc4YXRJVjFWWks0a0hNbzJsR2F3ZndmcUloX1ZTbUROSE9SNVRXU1VTUE1zV1p1ZWRJb19kZi1R0gGWAUFVX3lxTE91MWN3TXRpQkhTcnNmajVPdTRBMkhlY3NrZjhIX1BrVGk1OXd5aUpFOExfaDJiaU5UT2l4NE5NWTdlOWRGd3ZJRUo0T1pXVWdaSTM4ZVRyNkNYbnRFajZjSWt6TDlQY3gxVFZTelZLRHFPYXg5RWhGUjJhVlQwS05pamZyUGoxQ0hhZ3l1b0dneEJhcU1NUQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-30T01:43:07.569406"
+        },
+        {
+            "title": "60돌 맞은 CES 2027, 中 참전 확대에 판 커진다… AI 가전·로봇 기술 경쟁 - Chosunbiz",
+            "points": [
+                "세계 최대 IT·가전 전시회 CES의 규모 확대와 중국 기업들의 대거 참전을 통해 향후 글로벌 가전 및 로봇 시장의 기술 패권 경쟁 구도를 미리 보여줍니다.",
+                "AI와 실물 하드웨어가 결합된 AI 가전 및 차세대 로봇 기술의 트렌드를 주도할 핵심 행사 관련 메이저 소식입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVURZdmhXNTBvWDVOS18xRlJreGJ0emlRSHg5MWlyQ2hnNm9rZ0o1UlByU0JMWjRhQkpXREg1dVJpMG9kLUI3aVF4Y3lXZFZLYUZVQU1vUVU1VzZiSXRycTItM3Z5OGMxejJhNlIwLW8wdU1EVnFmcERvQ1FxYUhhelZ30gGWAUFVX3lxTE1tcmhseE9lWDF4ZnY2bHNSTGd4T2swMHNqR290MHRlbVB4elJaR1RsV3B2Zld6emVXUl9ZMW5fVi1mSEFiVjl2WHZadFBOdHNjTnNFUnV1bmFpTVBOdlNFOEJNZFh3ZnJKckRROXhCNFRJUTlVOGp2ZXFhN1N0NUNiTmhtdnJ5UGlreG5hV0ZvSDZNWloyZw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-30T01:43:07.569416"
+        },
+        {
+            "title": "[단독] 한국이 6900억 들이는데…AI칩 주인은 엔비디아? [김주완의 AX 인사이드] - 한국경제",
+            "points": [
+                "국가 차원의 거대 예산이 투입되는 AI 인프라 구축 사업에서 해외 빅테크(엔비디아) 의존도가 심화되는 구조적 문제를 지적한 경제·산업적 비중이 큰 기사입니다.",
+                "국내 AI 생태계의 자립성과 막대한 재정 투자 대비 실효성에 대한 심도 있는 분석을 제공합니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NTlSckZBeVN2ZmlTeEJqdHBqZXVlOUhXOXJ2cDh2a1M0eVJYTkwycGZhTU1kX2tlbE93ZnVEVFdWVlFKMTVFR01tRVdNZUhkNk1SSGFiUlVmUQ?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-30T01:43:07.569417"
+        },
+        {
+            "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한 힘 - 이데일리",
+            "points": [
+                "글로벌 가전·IT 리딩 기업인 삼성전자가 차세대 먹거리인 휴머노이드 및 로봇 핵심 부품(로봇손) 원천 특허를 확보한 중요 산업 뉴스입니다.",
+                "기존 로봇 관절의 한계를 극복하는 혁신적인 설계로 향후 로봇 산업의 기술 경쟁력에 큰 영향을 미칠 수 있습니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDg4UG9PZm1CU1dNMzQtTFFMQ2xfTVJiZ2RMX05ZT19ia3lNVEFtWXFMNVdkMTYzTHd1QUg5emJrYXdmN2R6MTFlRU4zZ3JYX2pwQkdZOHZLYWhtcm1VWVRFTG1QRG81dGdTTmpHcDg1RDk1Q2VjVmdlN0I0ZFY4cw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-30T01:43:07.569418"
+        },
+        {
+            "title": "가상 도로 3만번 달리며 운전 배운 AI…KAIST 연구진, 엔비디아 대회서 혁신상 - 조선일보",
+            "points": [
+                "국내 연구진(KAIST)이 글로벌 최고 권위의 엔비디아 주관 AI 자율주행 경진대회에서 혁신상을 수상하며 국가적 기술력을 입증한 성과입니다.",
+                "시뮬레이션 환경을 활용한 효율적인 자율주행 AI 학습 방법론을 제시하여 미래 모빌리티 산업에 기여할 수 있는 주요 R&D 소식입니다."
+            ],
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXQ0RV9BSFEyTUU1YVJlczlkWUdUbkVRbjdDM3UyTlBfVGNqVjJuZ3NIOE55N0xfNnBUbmlyV0cxbGZ6TF9RYXZQMDJmNFB6U3ZZTE1hakJMR0RKZ3ZOWG5hblotRTcwbWxjNU4yUkxqaWVVX3M0azBoQmhnQkZlcEdOaw?oc=5",
+            "category": "IT_Biz",
+            "published": "2026-12-30T01:43:07.569419"
         }
     ]
 }
