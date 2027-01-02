@@ -1,158 +1,210 @@
 {
     "AI_Tech": [
         {
-            "title": "중국, 미국 AI 개발 기술 탈취하면 4개월 만에 따라잡을 수도 - 조선일보",
+            "title": "중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아",
             "points": [
-                "미국의 주요 AI 연구 기관에서 발표한 보고서로, 글로벌 AI 패권 경쟁의 핵심 안보 및 기술적 리스크를 다룬 중대 메이저 뉴스입니다.",
-                "미중 기술 경쟁에서 AI 모델 가중치 탈취나 모방이 초래할 수 있는 안보적 위협과, 획기적인 기술 추격 속도의 위험성을 경고하고 있습니다."
+                "미·중 간 AI 패권 경쟁에서 핵심 기술 유출의 심각성을 다룬 메이저 안보·기술 이슈입니다.",
+                "핵심 가중치 모델이 없더라도 학습 기법만 습득하면 빠르게 격차를 좁힐 수 있어 글로벌 AI 안보에 큰 파장을 예고합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEMyY01PYVNtMWZMYktSNkgycHlQbWMyendhRU92T0tpNUt5Zl9BVWlXZHlVenVXbW5QVk9qdXBaM195Z04wdGdlellEMkFFZG9HallCSVB0ZF9kMXZWc1JvdFhpemtGWFFHcTdXbTBfSmFxV3FER3RPTERfcS1jLWg0bw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWGthdDV2S3ppREZ0LWx2dE1xM3NwNXZwVU1oSFFleEstTHFfSzFTSmRuVzRKVE16OXNEOHhVa0lGNXJSLTQ1WVF5YjlCeU9UdkRBNmxTenZaaF9UZFAtS0RQYlZoT19WdGc?oc=5",
             "category": "AI_Tech",
-            "published": "2027-01-01T01:43:05.204191"
+            "published": "2027-01-02T01:44:13.653924"
         },
         {
-            "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개 - 인공지능신문",
+            "title": "천문학적 비용에 직면한 글로벌 AI 기업들, 생존의 열쇠는 결국 신뢰성이다",
             "points": [
-                "주요 AI 혁신 기업인 문샷 AI가 과학 연구 전용 에이전트 모델을 전격 공개하며 AI의 활용 범위를 고도화한 메이저 성과입니다.",
-                "단순 챗봇을 넘어 복잡한 논문 분석과 신약·단백질 구조 설계 등 바이오·제약 분야의 실질적 과학 난제를 해결하는 에이전트 AI의 기술적 도약을 보여줍니다."
+                "글로벌 빅테크 기업들이 직면한 인프라 투자 비용 압박과 이를 극복할 돌파구로 '신뢰성'을 지목한 중요 분석입니다.",
+                "천문학적인 자금이 투입되는 현 AI 시장에서 모델의 정확도와 환각 현상 극복이 곧 기업의 생존을 결정함을 시사합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWXZURkFuQWZBcWRGUWpUdWdwMHpYMkJhalNMSzNMdEI5cVY1RVlPNk9VMkpmcXdpZEpnbUFSbUJ1ZjhiYlRFNHJFRnkySG85cE1VeW95LW9CbXdsSnA1dV8ya2VLMEk?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sQk1XcWxoZGpFTE12RFU1NkwwRk9YblFCRE1WaHBTNURMS2dzcVNBX2xEYlBtVTFLTnh0ZmlVLTc3NDlYX24yd0JJdlY4UHE0U2ZHYll1VmVHZjFWYkdYTlJVd3lTeTNiOW10cmlVVUw?oc=5",
             "category": "AI_Tech",
-            "published": "2027-01-01T01:43:05.204198"
+            "published": "2027-01-02T01:44:13.653933"
         },
         {
-            "title": "GIST 김선동 교수, ‘에이전트 AI’ 아마존 연구상 - 동아일보",
+            "title": "인공지능이 수백 년 묵은 난제를 해결하면서 수학자들은 자신들의 역할이 위태로워질 것을 우려하고 있다.",
             "points": [
-                "글로벌 빅테크 기업인 아마존이 주관하는 연구상 수상 소식으로, 국내 학계의 최신 AI 기술 경쟁력을 보여주는 중요 뉴스입니다.",
-                "스스로 판단하고 행동하는 자율형 인공지능인 '에이전트 AI' 분야에서 학술적·기술적 돌파구를 마련한 핵심 연구 성과를 조명합니다."
+                "AI가 단순 텍스트 생성을 넘어 고차원 수학 난제를 해결하며 학계의 패러다임을 뒤흔들고 있음을 보여줍니다.",
+                "AGI(인공일반지능) 시대로 향하는 길목에서 과학 및 수학 연구 영역까지 AI가 깊숙이 파고드는 혁신적 돌파구를 의미합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kY0RWbk1uWmxBU1V4VE96UnlBdVdQb3B0UmpMNWVfalZPOXBtV1I4R3M1VDByVDBxWnhzejV0TUtEdzBPek5KN1dvOEFfSGdPUXd1RDZMMWJNSjFvejZ3UEpTYkpHZktwYmM5Nnc1dTdCY2hCQ2l2ZlJDWHlOZ9IBZkFVX3lxTE16T040dmVvTGlpTjNrNEQybjB4TVBOWFZST1pDTHVpY1Y2SXR1a2FieHlYUi1PTnNxcU5iNzFEZWNkZGNhd3UyT1gwTUN5bGtNNFJSb0RSRTVNRzdNTzIzVE9OcmQwdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDAxQkxrcVAyVGJybEN5a3Bpak8tX0Jhc1kxTzlnT0VaS3NndEVZRWJfQTJ5dFU4b3ZYa0ZhNVQ4OEFNOTUybVlJMW9pU2ZjcktkREFTVmlZZUpxSEwzbGF4T0JBOXljQ1BaeV9oSjk3bl9UVi1XdWhvd1JOcXdTV29FWkp5N0l2dnJ3?oc=5",
             "category": "AI_Tech",
-            "published": "2027-01-01T01:43:05.204199"
+            "published": "2027-01-02T01:44:13.653934"
         },
         {
-            "title": "[단독] 크래프톤, 로봇 ‘손놀림’은 정교하게… ‘두뇌’는 가볍게 - 시사위크",
+            "title": "'AI 논문 검증' 확산에…과학계, '후속 검증할 인간 과학자 부족'",
             "points": [
-                "국내 대표 빅테크 기업인 크래프톤이 AI와 로보틱스를 융합한 차세대 기술 개발에 본격 나선 메이저 행보입니다.",
-                "로봇이 복잡하고 섬세한 물리적 작업을 수행할 수 있도록 정교한 제어 기술과 경량화된 AI 두뇌를 결합하여 실생활 및 산업 현장 적용 가능성을 높였습니다."
+                "생성형 AI로 인해 급증하는 학술 논문을 검증하는 과정에서 발생하는 과학계의 구조적 한계를 다룬 중요 기사입니다.",
+                "AI 기술 발전의 속도를 인간의 검증 능력이 따라가지 못하는 '지식 생산의 병목 현상'이라는 심각한 과제를 보여줍니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mVF9nYTZ6UDFIdzlvdXlrcFpFYTRvUzV2a2pWS05qczRuVGRPaEtuRzAtLUdjV25NMWN4YlVfNkcxUFJzZXkxT0FHd0d1SW9KTDQxZGdlaTRCcWh6NnhoVG55MlQ3WVlRand30gFvQVVfeXFMT3I1VnZLT25DRDk5R2xTZkh0dHVWSUdQSGdvMTdzZDNBV3JBOUVnV0lFZVpfYThXT00yR1FjanZEVGxlZURubkxUT1hIa1JjQkMzR3ZwMl9fdzF0dkQtaGZHNDhfSGwybVhrVXNVZUpr?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aXozeWtPblhMcEVNeXk2YlJKa0ZXbng5STZrRGJBczRUR0FSakJZeFp0Qjh3SjlOZXpwNGI1Q3dZWUhDNzVxdG93OUJSakFkYk8wUw?oc=5",
             "category": "AI_Tech",
-            "published": "2027-01-01T01:43:05.204200"
+            "published": "2027-01-02T01:44:13.653935"
         },
         {
-            "title": "드제이, 'ACCV 2026'서 AI 다중 객체 추적 연구 논문 발표 - 머니투데이",
+            "title": "스팀 4분기 신작 1일 평균 161편, 55%가 '생성형 AI 활용'",
             "points": [
-                "권위 있는 국제 컴퓨터 비전 학회(ACCV)에서 채택된 AI 논문 발표 소식으로, 국내 기술력을 세계에 알리는 핵심 뉴스입니다.",
-                "영상의 실시간 분석과 감지를 위한 '다중 객체 추적' 인공지능 알고리즘의 성능을 극적으로 끌어올린 기술적 진보를 다루고 있습니다."
+                "세계 최대 게임 플랫폼인 스팀의 신작 절반 이상이 생성형 AI를 활용하고 있음을 보여주는 거대한 트렌드 리포트입니다.",
+                "게임 제작 공정에서 AI가 주류 생산 도구로 완전히 자리 잡았으며, 콘텐츠 산업 전반의 효율성 혁명이 일어나고 있음을 증명합니다."
             ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zWHRmUkN4RlJ3NHhiLUhIdkhwazFjRFlkaW1DRTQ1SnhJdVF2ejFHOTBwRXZJbUx1MUJEQ1BfdzZMM3FDWXBwTHk1V3BmX0F3bTE4VTdPelBkTk5iSXRWU3FQTnkwS2Q3djJlTtIBckFVX3lxTFAxMWN1SWJwbEpuZlVHMkd0YlpFN1RWS29IdkZkdmFlRTdlbC1rUFRqeFFpNm9fM0gxVkRBT3cxRDFvNVZFT2lxd0I5RXc2ekpaNGZ1elcxTFdybTVWcFpMb1NGbHprMGVsTlVmbnYyS3JJUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5heXROdmtFYnFIdFlZYmwtMlVVVjlpZkxxakpoeElxYU9NVElCUHBsNl8wNEdPaUhta3NHQVlwZ0ZRY0tNdF9hUHlNdkRNNXQta1BtVzd1WTDSAVtBVV95cUxOdU83S3ppNTRWc3dxc1lTMWpZZ3c4bGtBQTF5VVBaMVhEdnppNjBXVVVFeXBUdEUzVGd3UkFzMkFORV9XTExzWV9FY0ZzUjZ0QzhXckNSNGJMQUVJ?oc=5",
             "category": "AI_Tech",
-            "published": "2027-01-01T01:43:05.204200"
+            "published": "2027-01-02T01:44:13.653936"
         }
     ],
     "IT_Biz": [
         {
-            "title": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드] - 한국경제",
+            "title": "[주력산업 2027] 전기차 부진 메꿀 美 ESS 호황… 부활 가능성 커진 K-배터리 - Chosunbiz",
             "points": [
-                "국내 AI 인프라 수급에 직결되는 GPU 구매와 관련하여 미국 정부의 정책 변화 리스크를 다룬 중대한 단독 보도입니다.",
-                "국가 간 기술 통제 및 AI 자원 확보 경쟁에서 한국이 직면한 지정학적·경제적 리스크를 명확히 보여줍니다."
+                "미국 ESS(에너지저장장치) 시장의 급성장으로 국내 배터리 업계의 새로운 돌파구가 마련됨을 다룬 거시 경제 뉴스",
+                "전기차 캐즘(일시적 수요 둔화)을 극복하고 K-배터리의 부활 가능성을 보여주는 산업적 파급력이 큰 기사"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYUVoSV9TbEEtcllRd19pdWpDVGtfRUYxZ0o2UVFjREE0a1U4ZFZ6bkEyOHkyUWFmOHMzR3BOUXhrcTA1M1RrQXZsY1pJazVuR05QdXBnaTdkdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObjVIUHp3aEhPaWxHVUFlcEZoNG9nbm5ubzdQMTBfWTlTdWlkWlJKNFliei1XUzJ1SzhrUkdjNjBvQUpKX0lueE9OYjVuZjVXanhaWEJYRlI2WF9vTWhDYVA0ZXZEbTVTUDFHQWl4cHZ5MmtXQ3VTZ0t0NlJyRUEtZ3N6N0jSAZgBQVVfeXFMTXpOdjFFdEFxYkM5b05MVkVTYUNfVUQ4YU5jVjR4bHJ1SWxmQXpwQzZwOGxvaWRoMHZ5d0MwNnJkQi1jeUtFU3pDQWZpaU9PVTRGRDJQenBlNk5tTWhVMEpOVk5kaUtVbjdkWklrMUtYcVFfV3FVNHhsWXlUNE9yVHdxSlZIdmsyXzVTUXh5YUk1UU5jQXMwMlU?oc=5",
             "category": "IT_Biz",
-            "published": "2027-01-01T01:43:15.360188"
+            "published": "2027-01-02T01:44:22.397914"
         },
         {
-            "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\" - MBC 뉴스",
+            "title": "머스크의 반격…'그록 5' 지능지수(AAII) 세계 4위, 구글 제쳤다 - 이데일리",
             "points": [
-                "글로벌 빅테크 기업의 핵심 AI 리더가 직접 AI의 안전성과 통제 불능 가능성에 대해 경고한 발언으로 전 세계적인 파급력이 큽니다.",
-                "급격한 AI 발전 속도에 따른 기술적 통제 한계와 이에 대한 업계의 실존적 우려를 대변합니다."
+                "일론 머스크의 xAI가 개발한 '그록 5'가 글로벌 AI 벤치마크에서 구글을 제치고 상위권에 진입한 주요 AI 산업 소식",
+                "오픈AI, 구글, xAI 간의 글로벌 생성형 AI 패권 경쟁 구도에 큰 변화를 시사하는 핵심 뉴스"
             ],
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQWhhdGxTMTlubnh1UjZlaDlIVnd2RnpobTF4OWxUcURpbzlaSjNvWVhnQVNuNC1NRWQ0eEU0Ukt2aGJhMXNZWGxfMjRGMkFUQ2MxTXdLVHliVldiQ0ljYmNGTVVzYkdaLUdQUXJFYjZ5UmltV0HSAXZBVV95cUxOYmNEN1ZtQ1pwMHc0dXF5ZXMxcGNMbXlua2ZBaTlZU1RWWUp2SjNKV015RUJGeGxsWXpwcnhuUk1WNDBOQXIybmd6ZkVHWTUwTzJSMlNRR0ZWbzdFNnZZZWdUT0xQN2tCc2J1QUppeGN3VncyY1BR?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2N5TktRLVRpOU1rUm54T3dzWlcya1JJZVJtZ2YzUnJUVkc3R1VLRkNMVUdhWlNLSWI0OV9wWEgzU3FlOThLYlpQdkxKTDFjUXNDUzF5M1UyenU5UEZ2eUNUVnhnaDJwd2tqMEQ5bDdWeVpqRGJneWt2THl1cnMxMA?oc=5",
             "category": "IT_Biz",
-            "published": "2027-01-01T01:43:15.360196"
+            "published": "2027-01-02T01:44:22.397923"
         },
         {
-            "title": "[단독] 앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다 - 머니투데이",
+            "title": "현장 데이터 풍부한 제조강국 …\"韓 피지컬AI, 세계1등 가능\" [초기술강국 α 알파코리아] - 매일경제",
             "points": [
-                "글로벌 생성형 AI 서비스의 국내 이용자 데이터 수집 및 규제 준수 여부를 다룬 중요 규제 이슈입니다.",
-                "정부 기관(개보위)이 직접 나서 글로벌 AI 기업의 국내 프라이버시 정책을 검증한다는 점에서 산업 전반에 시사하는 바가 큽니다."
+                "최근 글로벌 IT 및 로봇 산업의 핵심 트렌드인 '피지컬 AI' 분야에서 한국 제조 산업의 경쟁력을 분석한 심층 기사",
+                "국내 제조업의 풍부한 현장 데이터를 기반으로 한 AI·로봇 융합 산업의 미래 성장 가능성을 제시"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VaVNSal9EZGNnSVgtQklJTWhRZ0o1YzZPdkZvTjUzZzAwbUtDT2dLY2t2M0Y1YmduNHRnNzdqc0FzQ3Z2TVFnZzI2UzRWZjAxbWgyWDRjQkNYZ21keVlFbkNGdDNRcWvSAWxBVV95cUxOTjZKUnEzV0dKWkhTUldTV2lFVGtYRFNpcVZsNXlHanltSlp5ZkFFWFZfaUJnUGtJd09RT0Y3OXpISzI3VGxPUmpOUzJkVWJBTTNrZEZUZlctVGhOUlZXOUdGVWRRY1NSVGlUSzM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IVHpIMUpKWkRMT2NEcG1zc1UxNWdSWW1IT1NNMDZtWEFkVVhDUEloQzJCOERxU0NJRldDeS1aU0ZhRkI0WFRHZmxQVGd5dEtfYXlzdUZB?oc=5",
             "category": "IT_Biz",
-            "published": "2027-01-01T01:43:15.360196"
+            "published": "2027-01-02T01:44:22.397924"
         },
         {
-            "title": "K-탐사 로봇, 블루 오리진 로켓 타고 국내 첫 달 주행 도전한다 - 조선일보",
+            "title": "한물갔던 휴대폰 제왕들 … AI·SW로 '제2 전성기' - 매일경제",
             "points": [
-                "국내 우주탐사 기술이 민간 우주기업(블루 오리진)의 로켓을 통해 실제 달 주행에 도전하는 국가적 차원의 굵직한 우주 산업 뉴스입니다.",
-                "한국의 우주 항공 및 로봇 공학 기술의 글로벌 협력과 실증 단계를 보여주는 상징적 사건입니다."
+                "스마트폰 하드웨어 중심에서 AI와 소프트웨어 중심으로 재편되는 글로벌 모바일 시장의 트렌드 변화를 조명",
+                "과거의 전통적인 강자들이 AI 기술을 결합해 어떻게 새로운 비즈니스 기회를 창출하고 있는지 보여주는 산업 분석 기사"
             ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGFEdUhHSi1WdzVDdEU2ZWVac2xmSlVibGFKREtaVnl2T0QtWHowckFoQWFSVm5yQTFPZmJYVGN4b216bVdLR3NlY2IxU19iUThUN0pTVWpvTzBSYXhtQ04zYVVTamd4WVZON0M5RkN4WVVON2tRNUtMZ3htWFoxMGlaQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2amxmS3dyN3RFSkl0enE1dmE4a2tGWGlYT0JNY1dHY1pZVUZkVDFieUJMT3pwY0ZZcTRqQnhsVnhFYnQ2WnhsYWRTMGdueDctM2c?oc=5",
             "category": "IT_Biz",
-            "published": "2027-01-01T01:43:15.360197"
+            "published": "2027-01-02T01:44:22.397925"
         },
         {
-            "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라 - 전자신문",
+            "title": "\"벌써 이 정도?\" 앞서가는 중국…사람 없이 운전도, 밥 배달도 '척척' - 네이트",
             "points": [
-                "글로벌 빅테크 및 선도 AI 기업들을 겨냥한 지능형 사이버 공격과 기술 탈취 시도가 급증하고 있음을 보여주는 보안 뉴스입니다.",
-                "AI 모델의 핵심 자산과 소스코드 보호가 국가적·기업적 핵심 안보 과제로 부상했음을 시사합니다."
+                "중국 시장을 중심으로 상용화 단계에 접어든 자율주행 및 무인 배달 서비스의 실태를 다룬 기술 동향 뉴스",
+                "글로벌 모빌리티 및 로보틱스 서비스의 상용화 속도와 기술 수준을 가늠할 수 있는 중요한 지표"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04X1ktcGx0X0VRME04ZXk3eEpSc0tsRF9EaVlQLXFIdWFFNzRaUFRWOFp6LWZ3MDZmTW9PMWRKRzh4M25Sd2M2NFhlLWFnUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0R3VlalNqRThOckV4cVhOVUoyVjhTRDJBMHcyd08xQmFEMHMxWjRoM2ZPUXdOT2hZUm1lemtrcjU3djM3ajF5cEx0ZVo5S2p0VU40?oc=5",
             "category": "IT_Biz",
-            "published": "2027-01-01T01:43:15.360197"
+            "published": "2027-01-02T01:44:22.397925"
+        }
+    ],
+    "Economy": [
+        {
+            "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
+            "points": [
+                "한국의 반도체 수출 급증으로 국가 경제 순위 및 글로벌 입지에 직접적인 영향을 미치는 중대 사안임",
+                "국가 경제 전반의 수출 구조와 글로벌 무역 순위 변동을 보여주는 핵심 지표 변화임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+            "category": "Economy",
+            "published": "2027-01-02T01:44:30.576903"
+        },
+        {
+            "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개 - 전자신문",
+            "points": [
+                "글로벌 빅테크 기업 테슬라의 차세대 로봇 기술 공개로 로봇 산업 전체의 트렌드를 주도함",
+                "인공지능과 하드웨어 융합을 통한 제조업 및 노동 시장의 패러다임 변화를 예고함"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+            "category": "Economy",
+            "published": "2027-01-02T01:44:30.576912"
+        },
+        {
+            "title": "전기차 세제 혜택 올해 1/3 줄어든다…하이브리드차 감면 종료 - 매일일보",
+            "points": [
+                "정부의 세제 정책 변화로 인해 국내 친환경차 시장 전체의 수요와 판매량에 지대한 영향을 미침",
+                "완성차 업체들의 판매 전략 및 소비자의 구매 패턴 변화를 이끌어내는 주요 경제 정책임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbXVCUlVWYjNPcUxDLTBpdHZoR1k0eFdBdk1sdVB1bTQyTmttRUZIRjFldjZrQ3F4bkNCVEF6dXhIYVRtOEpJbldaVjRHUWxONmlzNEMzZUJXOXV5TkpjUURYZmg?oc=5",
+            "category": "Economy",
+            "published": "2027-01-02T01:44:30.576913"
+        },
+        {
+            "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI' - YTN",
+            "points": [
+                "새해 글로벌 금융시장의 핵심 변수인 금리와 AI 산업의 향방을 종합적으로 진단함",
+                "증권가와 투자자들의 거시경제 전망 및 자본시장 흐름을 파악하는 데 필수적인 정보임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9udXpqYWFReWhNTjFzMENLTnotZi1HQ2lvd1ZDVlN3RURUdzJQVnVnazlzV1NXTGN4cUdiX3NyOUozRkNBTmZwWUdDZzVjWkdxVUJIRWVkWjBCc1pNanc?oc=5",
+            "category": "Economy",
+            "published": "2027-01-02T01:44:30.576914"
+        },
+        {
+            "title": "트럼프가 서명 거부한 반도체 수출 규제 법안, 그래도 법이 된다고? - 네이버페이 머니스토리",
+            "points": [
+                "글로벌 반도체 공급망과 미·중 무역 갈등에 직접적인 파장을 미치는 외교·경제적 이슈임",
+                "국가 간 반도체 패권 경쟁 및 수출 규제 법안의 향방을 다룬 거시적 중요 뉴스임"
+            ],
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByRUtIYnM4Y1lGd00zMFk4VFpjZHZicnhHcEFwOHFMeDdXNmp4bjd6VVFRYk9XbVJPV0ZJbWpkekhQZXdLVDJoWkpSTGRnTmZoZDk1VHNCc3E?oc=5",
+            "category": "Economy",
+            "published": "2027-01-02T01:44:30.576914"
         }
     ],
     "World": [
         {
-            "title": "국제유가, 트럼프 이란공습 재개 검토설에 급등…WTI 6%↑ - 연합뉴스TV",
+            "title": "[속보] 미국·이스라엘, 이란 대규모 공격 재개…테헤란 등 폭발음 - 한겨레",
             "points": [
-                "글로벌 에너지 시장과 물가에 직접적인 충격을 주는 지정학적 리스크 발생을 다룸",
-                "미국의 중동 정책 변화가 국제 유가 및 세계 경제에 미치는 파급력을 보여줌"
+                "중동 지역의 지정학적 리스크를 극대화하는 중대한 군사적 충돌 발생",
+                "글로벌 안보 및 국제 경제(유가 등)에 직접적인 파급력을 미치는 중대 뉴스"
             ],
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUndEZ3BISnZWMnkyb2RBbVVubjJlQjYtV0VhT0pSTTkzeWRmSzM0ZXRuMDBuY0E2Y2JWRHlRcnM0U3Q1d0xyYVREQVdZYWViSGpVR1VmTktlUHBTcm5yODJkS09YZ0E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktDQ1FlQlNHakFxcHB4anp2dmZ5U0xRREU5cTNLUlZpSG1kRmV1UE00S20zUnBQOGpWbmhkNGx5ZU5CU19UMjNJSDhhcVExMGFaLWxhQ09hcTk1SFFSb3Z5ZVcxcnJTbGo0cE1SMG9Ha2x5Y2RRZ01wd283STZrZWp3?oc=5",
             "category": "World",
-            "published": "2027-01-01T01:43:32.451403"
+            "published": "2027-01-02T01:44:39.894573"
         },
         {
-            "title": "美 “中, 산둥반도에 두번째 전략핵잠 기지 구축” - 동아일보",
+            "title": "\"美, 쿠바 2차 공습 대비 군사장비 배치…정권 붕괴 비상계획도\" - 연합뉴스",
             "points": [
-                "미·중 패권 경쟁 및 동아시아 안보 지형에 중대한 변화를 시사하는 군사 전략 뉴스",
-                "중국의 군사력 확장과 이에 대한 미국의 감시 체계 강화 등 거시적 안보 이슈를 다룸"
+                "미국의 중남미 외교 및 안보 정책의 급격한 변화를 시사하는 중대 사안",
+                "쿠바 정권 붕괴 가능성과 군사적 개입 준비 등 국제 사회의 이목이 집중되는 뉴스"
             ],
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IZkZOOTM1ZmE3UVppc050ZnJlaklMS1hELW5KNEhVbEQxUENIdUs3VEo5OG9RUW9vNUszQVh3LUlZWFpIRzBvSzMzTjJEUHZmUi1DWVZNYlRGVEREV1J2Mi1iSXRZWmVSQ0djdHlxNDJiY1HSAWZBVV95cUxQR05PS0k1RlRSYlJqbms2YndQV2d5M0ZwTjlSamhTNTBuMlk5eFA3WFlRcGE4aW5UVkYtVkZlZ2xKTk0tUVp2ZXk0MGtzOWN0X1ZMTXd0OFB3UW92VXBocTFpem1ERGc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aWlEX3FYQ2JJVGg4TG56ZWRuSFgyVUpZMktKZGhnLXFQZ2Zzd09GNmM5cmZYSHFiUGk2V00xeXlVaVQycEZQV2owMTkzZFVDSXA4c0c2cm11LWfSAWBBVV95cUxOQ044LXdZT1dxMkZHNUd5R1lRUU5FWnpmWTBVSVdsNjJtY2ExRzBSOTlqemxzb0FaN3BPWlVhYk51UlU0RmZRdnV1aWpyR1djWUFESllFRW5oOVRDbFA2Sng?oc=5",
             "category": "World",
-            "published": "2027-01-01T01:43:32.451411"
+            "published": "2027-01-02T01:44:39.894581"
         },
         {
-            "title": "시진핑 신년사 “대만 동포 통일대업 참여 희망” 표현 완곡해져 - 한겨레",
+            "title": "러·우 '추가 포로 교환'...휴전 위반 주장에도 새해 휴전 이어가 - BBC",
             "points": [
-                "세계 경제와 안보의 최대 화두 중 하나인 양안 관계(중국-대만)의 기조 변화를 분석한 보도",
-                "중국 최고 지도자의 신년사를 통해 향후 대외 정책 및 외교적 스탠스의 변화를 가늠할 수 있음"
+                "장기화된 러시아-우크라이나 전쟁 속에서 지속되는 인도적 조치 및 휴전 동향",
+                "국제 사회가 주목하는 전쟁 당사국 간의 실질적인 협상 및 접촉면 변화를 보여줌"
             ],
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00S0xXNDNvMGhnNTZkX0gyaWtyNC1DNWpna0hneVFVOGpkd190MHJobjVrdVZtUkd3OE1TaGYtbDc4RkhuRXFfUUR1Um1qc2xtelNlU0pDVG5Qb1VKMXROM29xTmVJRUYzd1FEbw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vU3RyS3NMaGNBYm5WQjBrenJHbnRPWXlCcDZyY1JZczJXOHVFbmRfUnRDRXYtdU03SXRfQ2hpMXJVd0k3eURsY3ZvNmVBVWJpU09NaUVNcWZDUGEwOGfSAWNBVV95cUxNQThGNzJpM2Npb1luTjZEMHJrREN6RjhKbkZFcjZaRkJzUjRWNTVBVTB2VEV2M2loZ0tVTFpFMGtHUFJ2a0FVUmRuNmtDSkVvMDF2UGlqcERwSUxzVUY2bXBiV3M?oc=5",
             "category": "World",
-            "published": "2027-01-01T01:43:32.451412"
+            "published": "2027-01-02T01:44:39.894582"
         },
         {
-            "title": "美 전투기 얻으려 러시아 미사일 반출한 튀르키예… 방산 협력 재개하나 - Chosunbiz",
+            "title": "\"미국 기세 이제 막 시작됐다\"…트럼프, 새해 첫 메시지 - 한국경제",
             "points": [
-                "나토(NATO) 회원국과 러시아, 미국 간의 복잡한 외교 및 방산 역학 관계를 보여줌",
-                "국제 무기 거래와 첨단 전투기 도입을 둘러싼 지정학적 이해관계를 심층적으로 다룸"
+                "미국 정치의 판도를 뒤흔드는 트럼프의 향후 정책 방향과 정치적 행보를 가늠하는 핵심 메시지",
+                "글로벌 경제 및 외교 정책에 지대한 영향을 미칠 차기 행정부의 기조를 반영"
             ],
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV205N3VJQjdVU21BRlJqbEFOc3ZEV2Zfa28yNFBORjZEWk9JNWdTcVpmLUt4WVZwa2ZsZjI0RF9ZQVdjUjJqcUhsdll5WXZLdFZhYzJ3UlhiMjdTcUFlckJORkRyelYzc2JLMjR1ckNwcFVvUnp1ek9sejgzWDFXbnp6Y0tTWE1DWDAtN0pDRDhzM2hwcFRFdHh2QTFHZ9IBsgFBVV95cUxQVGRrZWtkTUM3QW1keW9Fay1KSnNZRU5RUzYzQ3JicFJWZFFCelVhVUI4eDFmSjM2cFNJSXlWN29BY2JPUEJKNS1Ya1NDQ2NDZ0ZWUmVzWDBwMG5TWDh1SFVKTG9BLXVYY1NjNXZ1UEFPbi0xZTY1NkZraFktXzJleEc3SUotOGlNVXp3NEN5Rm9DMWt4WFZmdDFsTHJtTnpBZFkyUmhINUVBMXFDNmxiS1ZB?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Yam84b182bHcxVHlETk8xY2FFX3o5WWx3U3o5WjVkb3oySjZwc3VpRzhWdklLSTFKV1pYaVBrOUZqTE4wUGJhbGlHaktBYnhJWTFadT1mZExiUQ?oc=5",
             "category": "World",
-            "published": "2027-01-01T01:43:32.451412"
+            "published": "2027-01-02T01:44:39.894582"
         },
         {
-            "title": "美·中, 우주 무기 실험 진행 중… 현실로 다가온 ‘스타워즈’ - 조선일보",
+            "title": "北 “탄도미사일 요격 성공” 주장… 신형 지대공미사일 생산시설 공개 - Chosunbiz",
             "points": [
-                "우주 공간이 새로운 안보 경쟁 및 군비 경쟁의 무대로 급부상하고 있음을 보여주는 미래 지향적 이슈",
-                "국방 및 첨단 기술 산업의 판도를 바꿀 우주 안보 정책의 현실화를 다룸"
+                "북한의 군사력 고도화 및 무기 체계 생산 능력과 관련된 중대 안보 뉴스",
+                "한반도 및 동북아 정세에 직접적인 긴장감을 높이는 군사적 동향"
             ],
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVZDb28yMXBia2xNQ2FqTFpaR3pxajNyWkpMWmtlbmY5ODVwVVZONnc1R1R3NlkwNnp5SVhwVDZmVlVzUVlsY2dSYy1Db3NjallWSVU1NF9INmRrN19xQ3BXd0RmN0xnVEc4Uk5PVEJkejM0MnFWTVZ0bVhUNU84WjJFcw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3BBU3NzTUZTVjNDcHBWWXM2MlFGMXZldEp4UmtSbTR5Ujlnc3Jsa19Ld1lSZHhBSTVXQ1cyY0tFd3dKeGtHbXdCaS12T0JScFdrZkJuOXhrNW5mV1lyOVNpWmFHLWozU2s3OXI2ZUFtYzlPVjFRRXMwUzRnR0hpZC1IMNIBlwFBVV95cUxPdExFWFZTc2dpT1BLdHNWWWVUVWtkMkdkQ2c0YmtGRzRQUm1CUi04emszMlZxU3kwRS13aTUxRU0xVndDc1EtZ29UTWJXVUJkYk96V0RXMEFfMXpaNjhhelNPdnNRX0JBM0REM080dllRVXZyZ2VIMlVndlUxYzJOWlJrcm1KVnZhekV0QkI4bEY2aFdWLWc0?oc=5",
             "category": "World",
-            "published": "2027-01-01T01:43:32.451413"
+            "published": "2027-01-02T01:44:39.894583"
         }
     ]
 }
